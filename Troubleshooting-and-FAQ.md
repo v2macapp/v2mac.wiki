@@ -6,7 +6,7 @@
 The DMG is not notarized. Click **Open Anyway** in System Settings → Privacy & Security, run `xattr -dr com.apple.quarantine /Applications/V2Mac.app`, or install with Homebrew.
 
 **Connected, but nothing loads ("No answer through this server")**
-The core runs but the server does not pass traffic. Test the group's real delay (⌘T) and pick a server that answers, or turn on [automatic server selection](Connecting#automatic-server-selection). Check the log panel (⇧⌘L) for the core's error. On filtered networks, try **TLS fragment** in Settings → Connection.
+The core runs but the server does not pass traffic. Test the group's real delay (⌘T) and pick a server that answers, or turn on [automatic server selection](Connecting#automatic-server-selection). Check the log panel (⇧⌘L) for the core's error. On filtered networks, click **Find Settings…** under TLS fragment in Settings → Connection, and for servers behind Cloudflare try [Find Clean IP](Servers-and-Subscriptions#finding-a-clean-cloudflare-ip).
 
 **"Port 10808 is in use"**
 Another app (or another proxy client) holds the port. The notification offers **Use Port N**, or change the port in Settings → Proxy.
@@ -33,7 +33,7 @@ Another app changed the system proxy settings. Turn **System Proxy** off and on 
 Ad-hoc builds (DMG, Homebrew) ask once per app session. Apple-signed builds use a helper you approve once.
 
 **Subscription update fails**
-Try the other route (**Update via Proxy** while connected). Clash YAML and sing-box subscriptions are not supported; ask the provider for a V2Ray/Xray link.
+Try the other route (**Update via Proxy** while connected). Clash YAML and sing-box subscriptions work; if one reports no servers, its servers are of a kind V2Mac cannot use (TUIC, WireGuard).
 
 **Reporting a bug**
 Open an [issue](https://github.com/LordVersA/v2mac/issues/new) with your macOS version, V2Mac version (Settings → About) and the log (Copy All in the log panel). Remove server addresses and keys first.
@@ -50,7 +50,7 @@ Yes, from links and in the server editor, with TCP, WebSocket, gRPC, HTTPUpgrade
 Turn on **TUN**.
 
 **Can I use it as a Proxifier replacement?**
-Yes. Rules by app and host, Proxifier `.ppx` import and Block QUIC. See [Routing](Routing).
+Yes. Rules by app and host, import from Proxifier, Clash, sing-box, v2rayN and Shadowrocket, and Block QUIC. See [Routing](Routing).
 
 **Can other devices on my network use it?**
 Yes: Settings → Proxy → **Allow connections from LAN**, ideally with a username and password. Point the other device at your Mac's LAN address and port.

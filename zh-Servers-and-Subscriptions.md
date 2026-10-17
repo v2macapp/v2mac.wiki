@@ -23,7 +23,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription 对话框" width="480"></p>
 
-支持的订阅内容：分享链接列表、该列表的 base64，或 Xray JSON（单个配置、配置数组或单个 outbound）。Clash YAML 和 sing-box JSON 不受支持，会给出明确提示。
+支持的订阅内容：分享链接列表、该列表的 base64，或 Xray JSON（单个配置、配置数组或单个 outbound）。Clash / Mihomo YAML 和 sing-box JSON 也可以使用，无论是订阅、粘贴的文本还是拖入的文件：会读取其中的 VLESS、VMess、Trojan、Shadowsocks、Hysteria2、SOCKS 和 HTTP 服务器，其余（TUIC、WireGuard）会被跳过并计数。
 
 每个订阅可以有自己的名称、颜色（用于图标、标签和圆点）和 User-Agent。
 
@@ -53,6 +53,16 @@
 右键菜单或检查器中的 **Copy Share Link** 和 **Show QR Code**。编辑过的服务器如能用链接表示，会生成新链接；完整 JSON 配置没有链接。
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="服务器二维码" width="328"></p>
+
+## 查找优选 Cloudflare IP
+
+对于位于 Cloudflare CDN 之后的服务器（基于 WebSocket、gRPC、XHTTP 或 HTTPUpgrade 且使用域名的 VLESS、VMess 或 Trojan），右键点击服务器并选择 **Find Clean IP…**。
+
+1. 在服务器端口上 ping 200 个随机 Cloudflare 地址。
+2. 通过服务器本身测试最快的 16 个，服务器域名仍用作 SNI 和 Host。
+3. 选择一个地址并点击 **Add as New Server**。它会以“<服务器> · <地址>”添加到 Custom Configs；原服务器保持不变。
+
+如果都不通，可能是服务器已宕机或其域名被封锁；也可以试试 TLS 分片的 [Find Settings](zh-Settings-Reference)。
 
 ## 延迟与速度测试
 

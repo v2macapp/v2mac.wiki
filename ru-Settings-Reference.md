@@ -36,7 +36,7 @@
 | Режим: Global, Bypass regions, Direct, Rules Only | Global |
 | Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
 | Региональные пакеты: включение, Update Now, интервал | Не включены |
-| Open Rule Editor… (свои правила, Block QUIC, Rule Builder, импорт Proxifier) | — |
+| Open Rule Editor… (свои правила, Block QUIC, Rule Builder, импорт правил) | — |
 
 См. [Маршрутизация](ru-Routing).
 
@@ -73,6 +73,8 @@
 | TLS fragment: что делить, размер части, пауза | Выкл; 100-200 байт, 10-20 мс |
 | Noise packets: размер, пауза | Выкл; 10-20 байт, 10-16 мс |
 | Custom DNS: серверы, IPv4/IPv6 | Выкл; DoH Cloudflare и Google |
+
+**Find Settings…** под TLS fragment проверяет восемь настроек фрагментации, а также без неё, на активном сервере, каждую дважды через тестовое ядро. Предлагается самая быстрая из прошедших (без фрагментации, если она почти так же быстра); **Use These Settings** применяет её.
 
 ## Notifications
 

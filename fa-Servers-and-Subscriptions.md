@@ -25,7 +25,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="پنجرهٔ Add Subscription" width="480"></p>
 
-محتوای اشتراک می‌تواند فهرست لینک‌ها، base64 آن فهرست، یا JSON ایکس‌ری (یک کانفیگ، آرایه‌ای از کانفیگ‌ها یا یک outbound) باشد. Clash YAML و JSON سینگ‌باکس پشتیبانی نمی‌شوند و پیام مشخص می‌دهند.
+محتوای اشتراک می‌تواند فهرست لینک‌ها، base64 آن فهرست، یا JSON ایکس‌ری (یک کانفیگ، آرایه‌ای از کانفیگ‌ها یا یک outbound) باشد. Clash / Mihomo YAML و JSON سینگ‌باکس هم کار می‌کنند، چه به‌صورت اشتراک، چه متن چسبانده‌شده یا فایل کشیده‌شده: سرورهای VLESS، VMess، Trojan، Shadowsocks، Hysteria2، SOCKS و HTTP آن‌ها خوانده می‌شوند و بقیه (TUIC، WireGuard) کنار گذاشته و شمرده می‌شوند.
 
 هر اشتراک می‌تواند نام، رنگ (آیکن، برچسب و نقطه‌ها را رنگ می‌کند) و User-Agent خودش را داشته باشد.
 
@@ -55,6 +55,16 @@
 **Copy Share Link** و **Show QR Code** در منوی کلیک راست یا inspector. سرورهای ویرایش‌شده اگر لینکی بتواند توصیفشان کند لینک تازه می‌گیرند؛ کانفیگ‌های کامل JSON لینک ندارند.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="کد QR سرور" width="328"></p>
+
+## یافتن IP تمیز Cloudflare
+
+برای سرورهای پشت CDN کلادفلر (VLESS، VMess یا Trojan روی WebSocket، gRPC، XHTTP یا HTTPUpgrade با نام دامنه)، روی سرور راست‌کلیک کنید و **Find Clean IP…** را بزنید.
+
+1. ۲۰۰ آدرس تصادفی کلادفلر روی پورت سرور پینگ می‌شوند.
+2. ۱۶ آدرس سریع‌تر از طریق خود سرور امتحان می‌شوند و دامنهٔ سرور به‌عنوان SNI و Host باقی می‌ماند.
+3. یک آدرس را انتخاب کنید و **Add as New Server** را بزنید. به Custom Configs با نام «<سرور> · <آدرس>» اضافه می‌شود؛ سرور اصلی دست نمی‌خورد.
+
+اگر هیچ‌کدام رد نشد، شاید سرور از کار افتاده یا دامنه‌اش مسدود باشد؛ [Find Settings](fa-Settings-Reference) را هم برای TLS fragment امتحان کنید.
 
 ## تست تأخیر و سرعت
 

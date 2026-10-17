@@ -8,7 +8,7 @@
 DMG نوتاریز نشده. در System Settings → Privacy & Security روی **Open Anyway** بزنید، `xattr -dr com.apple.quarantine /Applications/V2Mac.app` را اجرا کنید یا با Homebrew نصب کنید.
 
 **وصل است ولی چیزی باز نمی‌شود («No answer through this server»)**
-هسته اجرا می‌شود ولی سرور ترافیک را عبور نمی‌دهد. تأخیر واقعی گروه را تست کنید (⌘T) و سروری که جواب می‌دهد را انتخاب کنید، یا [انتخاب خودکار سرور](fa-Connecting) را روشن کنید. خطای هسته را در پنل لاگ (⇧⌘L) ببینید. روی شبکه‌های فیلترشده **TLS fragment** را در Settings → Connection امتحان کنید.
+هسته اجرا می‌شود ولی سرور ترافیک را عبور نمی‌دهد. تأخیر واقعی گروه را تست کنید (⌘T) و سروری که جواب می‌دهد را انتخاب کنید، یا [انتخاب خودکار سرور](fa-Connecting) را روشن کنید. خطای هسته را در پنل لاگ (⇧⌘L) ببینید. روی شبکه‌های فیلترشده در Settings → Connection زیر TLS fragment روی **Find Settings…** بزنید، و برای سرورهای پشت کلادفلر [Find Clean IP](fa-Servers-and-Subscriptions) را امتحان کنید.
 
 **«Port 10808 is in use»**
 برنامهٔ دیگری (یا کلاینت پراکسی دیگری) پورت را گرفته. اعلان **Use Port N** را پیشنهاد می‌دهد، یا پورت را در Settings → Proxy عوض کنید.
@@ -35,7 +35,7 @@ DMG نوتاریز نشده. در System Settings → Privacy & Security روی 
 نسخه‌های ad-hoc (DMG، Homebrew) در هر بار اجرای برنامه یک بار می‌پرسند. نسخه‌های امضاشده توسط اپل از helper‌ای استفاده می‌کنند که یک بار تأییدش می‌کنید.
 
 **به‌روزرسانی اشتراک شکست می‌خورد**
-مسیر دیگر را امتحان کنید (**Update via Proxy** هنگام اتصال). اشتراک‌های Clash YAML و سینگ‌باکس پشتیبانی نمی‌شوند؛ از ارائه‌دهنده لینک V2Ray/Xray بخواهید.
+مسیر دیگر را امتحان کنید (**Update via Proxy** هنگام اتصال). اشتراک‌های Clash YAML و سینگ‌باکس کار می‌کنند؛ اگر یکی بگوید سروری ندارد، سرورهایش از نوعی هستند که V2Mac نمی‌تواند استفاده کند (TUIC، WireGuard).
 
 **گزارش مشکل**
 یک [issue](https://github.com/LordVersA/v2mac/issues/new) با نسخهٔ macOS، نسخهٔ V2Mac (Settings → About) و لاگ (Copy All در پنل لاگ) باز کنید. اول آدرس سرورها و کلیدها را پاک کنید.
@@ -52,7 +52,7 @@ DMG نوتاریز نشده. در System Settings → Privacy & Security روی 
 **TUN** را روشن کنید.
 
 **می‌توانم به‌جای Proxifier از آن استفاده کنم؟**
-بله. قوانین برنامه و میزبان، وارد کردن `.ppx` از Proxifier و Block QUIC. [مسیریابی](fa-Routing) را ببینید.
+بله. قوانین برنامه و میزبان، وارد کردن از Proxifier، Clash، sing-box، v2rayN و Shadowrocket، و Block QUIC. [مسیریابی](fa-Routing) را ببینید.
 
 **دستگاه‌های دیگر شبکه می‌توانند از آن استفاده کنند؟**
 بله: Settings → Proxy → **Allow connections from LAN**، بهتر است با نام کاربری و رمز. دستگاه دیگر را روی آدرس LAN مک و پورت تنظیم کنید.

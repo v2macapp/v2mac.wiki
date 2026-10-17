@@ -38,7 +38,7 @@ Settings → Routing → **Traffic that matches no rule** может перео�
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="Редактор правил, простой вид" width="720"></p>
 
 - **Simple:** по строке на приложение или хост с меню Proxy / Direct / Block. **Apps** и **Hosts** управляют сохранёнными группами; **Discovered** собирает новые приложения и хосты из трафика, готовые к маршрутизации одним щелчком; выделите несколько строк для массового изменения; **Add…** добавляет установленные приложения или домены. Изменения сохраняются сами.
-- **Advanced:** упорядоченный список правил с **Add Rule**, **Rule Builder**, **Import Proxifier Profile** и переключателем **Block QUIC**. Нажмите **Apply**; работающее подключение перезапустится.
+- **Advanced:** упорядоченный список правил с **Add Rule**, **Rule Builder**, **Import Rules** и переключателем **Block QUIC**. Нажмите **Apply**; работающее подключение перезапустится.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="Редактор правил, расширенный вид" width="720"></p>
 
@@ -72,15 +72,25 @@ Settings → Routing → **Traffic that matches no rule** может перео�
 
 Всё, что не является правилом, перечисляется под редактором и пропускается. Несуществующий список `geosite:` не даёт ядру запуститься; журнал называет его.
 
-### Импорт из Proxifier
+### Импорт из других приложений
 
-V2Mac читает профили Proxifier, так что переезд не требует переписывать правила.
+V2Mac читает правила других приложений, так что переезд не требует переписывать их: Proxifier (`.ppx`), Clash / Mihomo (`.yaml`), sing-box (`.json`), экспорт правил v2rayN / v2rayNG / Xray (`.json`) и Shadowrocket / Surge (`.conf`). Формат определяется сам.
 
-1. Откройте редактор правил и нажмите **Import…** (вид Simple) или **Import Proxifier Profile…** (вид Advanced).
-2. Выберите файл `.ppx` (Proxifier хранит каждый профиль в файле `.ppx`).
+1. Откройте редактор правил и нажмите **Import…** (вид Simple) или **Import Rules…** (вид Advanced).
+2. Выберите файл.
 3. Проверьте список и нажмите **Import**. До этого ничего не меняется.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Проверка импорта профиля Proxifier: пять правил, одно пропущенное и включение Block QUIC" width="720"></p>
+
+#### Clash, Shadowrocket и Surge
+
+Каждая строка `TYPE,value,POLICY` становится частью правила: `DIRECT` → **Direct**, `REJECT` → **Block**, любая другая политика (группа прокси) → **Proxy**. Идущие подряд строки с одной политикой становятся одним правилом с её именем. Читаются `DOMAIN`, `DOMAIN-SUFFIX`, `DOMAIN-KEYWORD`, `DOMAIN-REGEX`, `IP-CIDR`, `GEOIP`, `GEOSITE` и `PROCESS-NAME`; `MATCH` / `FINAL` остаётся режиму маршрутизации. `RULE-SET`, `AND`/`OR` и правила по портам пропускаются и называются при проверке.
+
+#### sing-box и v2rayN
+
+Каждое правило маршрута становится одним правилом; действие задаёт его outbound (`direct`, `block`/`reject`, всё остальное — **Proxy**). Из v2rayN сохраняются имя и состояние вкл/выкл. Правила, которые также ограничивают порт, сеть или inbound, пропускаются, чтобы не импортировать их шире, чем они были; наборы правил тоже.
+
+#### Proxifier
 
 | В Proxifier | В V2Mac |
 |---|---|

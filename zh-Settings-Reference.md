@@ -36,7 +36,7 @@
 | 模式：Global、Bypass regions、Direct、Rules Only | Global |
 | Traffic that matches no rule：Follow mode、Proxy、Direct、Block | Follow mode |
 | 地区包：启用、Update Now、自动更新间隔 | 未启用 |
-| Open Rule Editor…（自定义规则、Block QUIC、Rule Builder、导入 Proxifier） | — |
+| Open Rule Editor…（自定义规则、Block QUIC、Rule Builder、导入规则） | — |
 
 见[路由](zh-Routing)。
 
@@ -73,6 +73,8 @@
 | TLS fragment：分片方式、片大小、间隔 | 关；100-200 字节，10-20 ms |
 | Noise packets：大小、间隔 | 关；10-20 字节，10-16 ms |
 | Custom DNS：服务器、IPv4/IPv6 | 关；Cloudflare 和 Google DoH |
+
+TLS fragment 下的 **Find Settings…** 会针对当前服务器测试八种分片设置以及不分片，每种通过测试核心测试两次。它会推荐能通过的最快设置（若不分片几乎一样快则推荐不分片）；**Use These Settings** 会应用该设置。
 
 ## Notifications
 

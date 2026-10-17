@@ -23,7 +23,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription dialog" width="480"></p>
 
-Supported subscription bodies: a list of share links, base64 of such a list, or Xray JSON (one config, an array of configs, or a single outbound). Clash YAML and sing-box JSON are not supported and say so.
+Supported subscription bodies: a list of share links, base64 of such a list, or Xray JSON (one config, an array of configs, or a single outbound). Clash / Mihomo YAML and sing-box JSON work too, as a subscription, pasted text or a dropped file: their VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS and HTTP servers are read, the rest (TUIC, WireGuard) are skipped and counted.
 
 Each subscription can have its own name, colour (tints its icon, tags and dots) and User-Agent.
 
@@ -53,6 +53,16 @@ Star a server from its context menu or the inspector. **Favorites** in the sideb
 **Copy Share Link** and **Show QR Code** in the context menu or inspector. Edited servers get a new link when one can describe them; full JSON configs have none.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="Server QR code" width="328"></p>
+
+## Finding a clean Cloudflare IP
+
+For servers behind Cloudflare's CDN (VLESS, VMess or Trojan over WebSocket, gRPC, XHTTP or HTTPUpgrade, with a domain name), right-click the server and choose **Find Clean IP…**.
+
+1. 200 random Cloudflare addresses are pinged on the server's port.
+2. The 16 fastest are tried through the server itself, with its domain kept as SNI and Host.
+3. Pick an address and click **Add as New Server**. It goes to Custom Configs as "<server> · <address>"; the original server is left as it is.
+
+If nothing gets through, the server may be down or its domain blocked; try [Find Settings](Settings-Reference#connection) for TLS fragment too.
 
 ## Latency and speed tests
 

@@ -36,7 +36,7 @@ Open with ⌘, or **Settings…** in the menu bar panel. Changing the port, LAN 
 | Mode: Global, Bypass regions, Direct, Rules Only | Global |
 | Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
 | Region packs: enable, Update Now, auto-update interval | None enabled |
-| Open Rule Editor… (custom rules, Block QUIC, Rule Builder, Proxifier import) | — |
+| Open Rule Editor… (custom rules, Block QUIC, Rule Builder, rule import) | — |
 
 See [Routing](Routing).
 
@@ -73,6 +73,8 @@ See [Routing](Routing).
 | TLS fragment: split, piece size, pause | Off; 100-200 bytes, 10-20 ms |
 | Noise packets: size, pause | Off; 10-20 bytes, 10-16 ms |
 | Custom DNS: servers, IPv4/IPv6 | Off; Cloudflare and Google DoH |
+
+**Find Settings…** under TLS fragment tries eight fragment settings, and none, against the active server, each twice through a test core. It offers the fastest that got through (no fragment when that is almost as fast); **Use These Settings** applies it.
 
 ## Notifications
 

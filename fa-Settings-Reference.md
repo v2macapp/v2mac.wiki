@@ -38,7 +38,7 @@
 | حالت: Global، Bypass regions، Direct، Rules Only | Global |
 | Traffic that matches no rule: Follow mode، Proxy، Direct، Block | Follow mode |
 | بسته‌های منطقه‌ای: فعال‌سازی، Update Now، بازهٔ به‌روزرسانی | هیچ |
-| Open Rule Editor… (قوانین سفارشی، Block QUIC، Rule Builder، وارد کردن از Proxifier) | — |
+| Open Rule Editor… (قوانین سفارشی، Block QUIC، Rule Builder، وارد کردن قوانین) | — |
 
 [مسیریابی](fa-Routing) را ببینید.
 
@@ -75,6 +75,8 @@
 | TLS fragment: نوع تقسیم، اندازهٔ تکه، مکث | خاموش؛ 100-200 بایت، 10-20 میلی‌ثانیه |
 | Noise packets: اندازه، مکث | خاموش؛ 10-20 بایت، 10-16 میلی‌ثانیه |
 | Custom DNS: سرورها، IPv4/IPv6 | خاموش؛ DoH کلادفلر و گوگل |
+
+**Find Settings…** زیر TLS fragment هشت تنظیم فرگمنت، و حالت بدون فرگمنت، را روی سرور فعال امتحان می‌کند، هر کدام دو بار با یک هستهٔ آزمایشی. سریع‌ترینی که رد شد پیشنهاد می‌شود (اگر بدون فرگمنت تقریباً همان‌قدر سریع باشد، همان)؛ **Use These Settings** آن را اعمال می‌کند.
 
 ## Notifications
 

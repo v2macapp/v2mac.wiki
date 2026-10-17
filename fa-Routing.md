@@ -40,7 +40,7 @@ Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="ویرایشگر قوانین، نمای ساده" width="720"></p>
 
 - **Simple:** برای هر برنامه یا میزبان یک ردیف با منوی Proxy / Direct / Block. **Apps** و **Hosts** گروه‌های ذخیره‌شده را مدیریت می‌کنند؛ **Discovered** برنامه‌ها و میزبان‌های تازه در ترافیک را جمع می‌کند تا با یک کلیک مسیریابی شوند؛ چند ردیف را برای تغییر گروهی انتخاب کنید؛ **Add…** برنامهٔ نصب‌شده یا دامنه اضافه می‌کند. تغییرات خودکار ذخیره می‌شوند.
-- **Advanced:** فهرست مرتب قوانین با **Add Rule**، **Rule Builder**، **Import Proxifier Profile** و کلید **Block QUIC**. روی **Apply** بزنید؛ اتصال فعال دوباره راه می‌افتد.
+- **Advanced:** فهرست مرتب قوانین با **Add Rule**، **Rule Builder**، **Import Rules** و کلید **Block QUIC**. روی **Apply** بزنید؛ اتصال فعال دوباره راه می‌افتد.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="ویرایشگر قوانین، نمای پیشرفته" width="720"></p>
 
@@ -74,15 +74,25 @@ Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد
 
 هر چیزی که قانون نباشد زیر ویرایشگر فهرست و نادیده گرفته می‌شود. فهرست `geosite:` ناموجود هسته را متوقف می‌کند؛ لاگ نامش را می‌گوید.
 
-### وارد کردن از Proxifier
+### وارد کردن از برنامه‌های دیگر
 
-V2Mac پروفایل‌های Proxifier را می‌خواند، پس بدون تایپ دوبارهٔ قوانین مهاجرت می‌کنید.
+V2Mac قوانین برنامه‌های دیگر را می‌خواند، پس بدون تایپ دوباره مهاجرت می‌کنید: Proxifier (`.ppx`)، Clash / Mihomo (`.yaml`)، sing-box (`.json`)، خروجی قوانین v2rayN / v2rayNG / Xray (`.json`) و Shadowrocket / Surge (`.conf`). قالب فایل خودکار تشخیص داده می‌شود.
 
-1. ویرایشگر قوانین را باز کنید و روی **Import…** (نمای Simple) یا **Import Proxifier Profile…** (نمای Advanced) بزنید.
-2. فایل `.ppx` را انتخاب کنید (Proxifier هر پروفایل را به‌صورت فایل `.ppx` نگه می‌دارد).
+1. ویرایشگر قوانین را باز کنید و روی **Import…** (نمای Simple) یا **Import Rules…** (نمای Advanced) بزنید.
+2. فایل را انتخاب کنید.
 3. بازبینی را بررسی کنید و **Import** را بزنید. پیش از آن چیزی تغییر نمی‌کند.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="بازبینی وارد کردن پروفایل Proxifier: پنج قانون، یک قانون کنارگذاشته و روشن شدن Block QUIC" width="720"></p>
+
+#### Clash، Shadowrocket و Surge
+
+هر خط `TYPE,value,POLICY` بخشی از یک قانون می‌شود: `DIRECT` ← **Direct**، `REJECT` ← **Block**، هر policy دیگر (یک گروه پراکسی) ← **Proxy**. خطوط پشت‌سرهم با policy یکسان یک قانون به نام همان policy می‌شوند. `DOMAIN`، `DOMAIN-SUFFIX`، `DOMAIN-KEYWORD`، `DOMAIN-REGEX`، `IP-CIDR`، `GEOIP`، `GEOSITE` و `PROCESS-NAME` خوانده می‌شوند؛ `MATCH` / `FINAL` به حالت مسیریابی سپرده می‌شود. `RULE-SET`، `AND`/`OR` و قوانین پورت کنار گذاشته و در بازبینی نام برده می‌شوند.
+
+#### sing-box و v2rayN
+
+هر قانون مسیر یک قانون می‌شود و outbound آن عمل را تعیین می‌کند (`direct`، `block`/`reject`، و بقیه **Proxy**). v2rayN نام و وضعیت روشن/خاموش هر قانون را نگه می‌دارد. قوانینی که پورت، شبکه یا inbound را هم محدود می‌کنند کنار گذاشته می‌شوند تا گسترده‌تر از اصلشان وارد نشوند؛ rule setها هم همین‌طور.
+
+#### Proxifier
 
 | در Proxifier | در V2Mac |
 |---|---|

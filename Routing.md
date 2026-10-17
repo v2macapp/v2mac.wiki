@@ -38,7 +38,7 @@ So a Proxy rule beats a bypassed country, and a Direct rule above a broad Proxy 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="Rule Editor, Simple view" width="720"></p>
 
 - **Simple:** one row per app or host with a Proxy / Direct / Block menu. **Apps** and **Hosts** manage saved groups; **Discovered** collects new apps and hosts seen in your traffic, ready to route with one click; select several rows for a bulk change; **Add…** picks installed apps or adds domains. Changes save automatically.
-- **Advanced:** the ordered rule list with **Add Rule**, **Rule Builder**, **Import Proxifier Profile** and the **Block QUIC** switch. Click **Apply**; a running connection restarts.
+- **Advanced:** the ordered rule list with **Add Rule**, **Rule Builder**, **Import Rules** and the **Block QUIC** switch. Click **Apply**; a running connection restarts.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="Rule Editor, Advanced view" width="720"></p>
 
@@ -72,15 +72,25 @@ Separate entries with new lines, commas, spaces or `;`. Lines starting with `#`,
 
 Anything that is not a rule is listed under the editor and skipped. A `geosite:` list that does not exist stops the core; the log names it.
 
-### Import from Proxifier
+### Import from other apps
 
-V2Mac reads Proxifier profiles, so you can move over without retyping rules.
+V2Mac reads the rules of other apps, so you can move over without retyping them: Proxifier (`.ppx`), Clash / Mihomo (`.yaml`), sing-box (`.json`), v2rayN / v2rayNG / Xray rule exports (`.json`) and Shadowrocket / Surge (`.conf`). The format is recognised by itself.
 
-1. Open the Rule Editor and click **Import…** (Simple view) or **Import Proxifier Profile…** (Advanced view).
-2. Pick your `.ppx` file (Proxifier keeps each profile as a `.ppx` file).
+1. Open the Rule Editor and click **Import…** (Simple view) or **Import Rules…** (Advanced view).
+2. Pick the file.
 3. Check the review and click **Import**. Nothing changes before that.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Import Proxifier profile review: five rules, one skipped rule and Block QUIC" width="720"></p>
+
+#### Clash, Shadowrocket and Surge
+
+Each `TYPE,value,POLICY` line becomes part of a rule: `DIRECT` → **Direct**, `REJECT` → **Block**, any other policy (a proxy group) → **Proxy**. Lines in a row with the same policy become one rule named after it. `DOMAIN`, `DOMAIN-SUFFIX`, `DOMAIN-KEYWORD`, `DOMAIN-REGEX`, `IP-CIDR`, `GEOIP`, `GEOSITE` and `PROCESS-NAME` are read; `MATCH` / `FINAL` is left to the routing mode. `RULE-SET`, `AND`/`OR` and port rules are skipped and named in the review.
+
+#### sing-box and v2rayN
+
+Each route rule becomes one rule; its outbound decides the action (`direct`, `block`/`reject`, anything else is **Proxy**). v2rayN keeps each rule's name and on/off state. Rules that also limit a port, a network or the inbound are skipped rather than imported wider than they were, and so are rule sets.
+
+#### Proxifier
 
 | In Proxifier | In V2Mac |
 |---|---|

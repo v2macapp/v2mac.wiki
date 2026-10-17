@@ -6,7 +6,7 @@
 DMG 未经公证。在 系统设置 → 隐私与安全性 中点击 **仍要打开**，运行 `xattr -dr com.apple.quarantine /Applications/V2Mac.app`，或用 Homebrew 安装。
 
 **已连接但打不开网页（“No answer through this server”）**
-内核在运行，但服务器不通。测试分组的真实延迟（⌘T）并选择有响应的服务器，或开启[自动选择服务器](zh-Connecting)。在日志面板（⇧⌘L）查看内核错误。在受限网络上，可尝试 Settings → Connection 中的 **TLS fragment**。
+内核在运行，但服务器不通。测试分组的真实延迟（⌘T）并选择有响应的服务器，或开启[自动选择服务器](zh-Connecting)。在日志面板（⇧⌘L）查看内核错误。在受限网络上，可点击 Settings → Connection 中 TLS fragment 下的 **Find Settings…**；对于 Cloudflare 后的服务器，可尝试 [Find Clean IP](zh-Servers-and-Subscriptions)。
 
 **“Port 10808 is in use”**
 其他应用（或其他代理客户端）占用了端口。通知中提供 **Use Port N**，也可在 Settings → Proxy 修改端口。
@@ -33,7 +33,7 @@ Kill Switch 会一直阻断，直到 V2Mac 解除。打开 V2Mac 点击 **Allow 
 ad-hoc 版本（DMG、Homebrew）每次应用会话询问一次。Apple 签名版本使用只需批准一次的助手。
 
 **订阅更新失败**
-尝试另一条路线（连接时用 **Update via Proxy**）。不支持 Clash YAML 和 sing-box 订阅；请向服务商索取 V2Ray/Xray 链接。
+尝试另一条路线（连接时用 **Update via Proxy**）。Clash YAML 和 sing-box 订阅可以使用；如果提示没有服务器，说明其中的服务器类型 V2Mac 无法使用（TUIC、WireGuard）。
 
 **报告问题**
 提交 [issue](https://github.com/LordVersA/v2mac/issues/new)，附上 macOS 版本、V2Mac 版本（Settings → About）和日志（日志面板中的 Copy All）。请先删除服务器地址和密钥。
@@ -50,7 +50,7 @@ ad-hoc 版本（DMG、Homebrew）每次应用会话询问一次。Apple 签名�
 打开 **TUN**。
 
 **能替代 Proxifier 吗？**
-可以。支持按应用和主机的规则、导入 Proxifier `.ppx` 和 Block QUIC。见[路由](zh-Routing)。
+可以。支持按应用和主机的规则、从 Proxifier、Clash、sing-box、v2rayN 和 Shadowrocket 导入，以及 Block QUIC。见[路由](zh-Routing)。
 
 **局域网中的其他设备能使用吗？**
 可以：Settings → Proxy → **Allow connections from LAN**，最好设置用户名和密码。将其他设备指向你 Mac 的局域网地址和端口。

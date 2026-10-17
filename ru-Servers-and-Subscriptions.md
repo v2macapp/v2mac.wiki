@@ -23,7 +23,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Окно Add Subscription" width="480"></p>
 
-Поддерживаемое содержимое подписки: список ссылок, его base64 или JSON Xray (один конфиг, массив конфигов или один outbound). Clash YAML и JSON sing-box не поддерживаются, о чём выводится сообщение.
+Поддерживаемое содержимое подписки: список ссылок, его base64 или JSON Xray (один конфиг, массив конфигов или один outbound). Clash / Mihomo YAML и JSON sing-box тоже работают — как подписка, вставленный текст или перетащенный файл: читаются их серверы VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS и HTTP, остальные (TUIC, WireGuard) пропускаются и подсчитываются.
 
 У каждой подписки может быть своё имя, цвет (иконка, метки, точки) и User-Agent.
 
@@ -53,6 +53,16 @@
 **Copy Share Link** и **Show QR Code** в контекстном меню или инспекторе. Отредактированные серверы получают новую ссылку, если её можно составить; у полных JSON-конфигов ссылки нет.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="QR-код сервера" width="328"></p>
+
+## Поиск чистого IP Cloudflare
+
+Для серверов за CDN Cloudflare (VLESS, VMess или Trojan поверх WebSocket, gRPC, XHTTP или HTTPUpgrade, с доменным именем) щёлкните сервер правой кнопкой и выберите **Find Clean IP…**.
+
+1. Пингуются 200 случайных адресов Cloudflare на порту сервера.
+2. 16 самых быстрых проверяются через сам сервер, его домен остаётся в SNI и Host.
+3. Выберите адрес и нажмите **Add as New Server**. Он добавляется в Custom Configs как «<сервер> · <адрес>»; исходный сервер не меняется.
+
+Если ничего не проходит, сервер может быть недоступен или его домен заблокирован; попробуйте также [Find Settings](ru-Settings-Reference) для фрагментации TLS.
 
 ## Тесты задержки и скорости
 

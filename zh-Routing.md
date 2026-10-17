@@ -38,7 +38,7 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="规则编辑器简单视图" width="720"></p>
 
 - **Simple：** 每个应用或主机一行，带 Proxy / Direct / Block 菜单。**Apps** 和 **Hosts** 管理已保存的分组；**Discovered** 收集流量中新出现的应用和主机，一键即可设置路由；可多选批量修改；**Add…** 选择已安装应用或添加域名。修改自动保存。
-- **Advanced：** 有序规则列表，带 **Add Rule**、**Rule Builder**、**Import Proxifier Profile** 和 **Block QUIC** 开关。点击 **Apply**，运行中的连接会重启。
+- **Advanced：** 有序规则列表，带 **Add Rule**、**Rule Builder**、**Import Rules** 和 **Block QUIC** 开关。点击 **Apply**，运行中的连接会重启。
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="规则编辑器高级视图" width="720"></p>
 
@@ -72,15 +72,25 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 不是规则的内容会列在编辑器下方并被跳过。不存在的 `geosite:` 列表会导致内核无法启动；日志会给出名称。
 
-### 从 Proxifier 导入
+### 从其他应用导入
 
-V2Mac 可以读取 Proxifier 配置，迁移时无需重新输入规则。
+V2Mac 可以读取其他应用的规则，迁移时无需重新输入：Proxifier（`.ppx`）、Clash / Mihomo（`.yaml`）、sing-box（`.json`）、v2rayN / v2rayNG / Xray 导出的规则（`.json`）以及 Shadowrocket / Surge（`.conf`）。格式会自动识别。
 
-1. 打开规则编辑器，点击 **Import…**（Simple 视图）或 **Import Proxifier Profile…**（Advanced 视图）。
-2. 选择 `.ppx` 文件（Proxifier 将每个配置保存为 `.ppx` 文件）。
+1. 打开规则编辑器，点击 **Import…**（Simple 视图）或 **Import Rules…**（Advanced 视图）。
+2. 选择文件。
 3. 检查预览后点击 **Import**。在此之前不会有任何改动。
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="导入 Proxifier 配置预览：五条规则、一条被跳过的规则以及将开启 Block QUIC" width="720"></p>
+
+#### Clash、Shadowrocket 和 Surge
+
+每行 `TYPE,value,POLICY` 成为规则的一部分：`DIRECT` → **Direct**，`REJECT` → **Block**，其他策略（代理组）→ **Proxy**。连续且策略相同的行合并为一条以该策略命名的规则。支持 `DOMAIN`、`DOMAIN-SUFFIX`、`DOMAIN-KEYWORD`、`DOMAIN-REGEX`、`IP-CIDR`、`GEOIP`、`GEOSITE` 和 `PROCESS-NAME`；`MATCH` / `FINAL` 交给路由模式。`RULE-SET`、`AND`/`OR` 和端口规则会被跳过，并在预览中列出。
+
+#### sing-box 和 v2rayN
+
+每条路由规则成为一条规则，由其 outbound 决定动作（`direct`、`block`/`reject`，其余为 **Proxy**）。v2rayN 会保留每条规则的名称和开关状态。同时限制端口、网络或入站的规则会被跳过，以免导入后范围变宽；规则集同样跳过。
+
+#### Proxifier
 
 | Proxifier 中 | V2Mac 中 |
 |---|---|
