@@ -66,7 +66,7 @@ If nothing gets through, the server may be down or its domain blocked; try [Find
 
 ## Latency and speed tests
 
-- **Real delay** (⌘T): an HTTP request through each server to the test URL (default `https://www.wikipedia.org`, timeout 8 s, 32 at a time). This is the number that matters.
+- **Real delay** (⌘T): an HTTP request through each server to the test URL (default `https://www.wikipedia.org`, timeout 8 s, 32 at a time). The first request opens the connection; the second one is timed, so the number is one round trip, like other clients show.
 - **TCP ping:** only checks that the server's port answers. Shows "n/a" for UDP servers (Hysteria2, WireGuard, mKCP) and full configs.
 - **Speed:** a download test through the server.
 
