@@ -1,0 +1,128 @@
+# Справочник настроек
+
+Откройте через ⌘, или **Settings…** в панели строки меню. Изменение порта, доступа из LAN, учётных данных, режима маршрутизации, уровня журнала, фрагментации, шума или DNS во время подключения перезапускает его.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="Обзор всех вкладок настроек" width="560"></p>
+
+## General
+
+| Настройка | По умолчанию |
+|---|---|
+| Язык: как в системе, English, فارسی, 简体中文, Русский (нужен перезапуск) | Как в системе |
+| Launch at login | Выкл |
+| Reconnect on launch | Вкл |
+| Restart core after sleep or network change | Вкл |
+| Count traffic usage | Вкл |
+| Check for app updates | Вкл |
+| Privileged helper: статус, Enable Helper…, Open Login Items, Remove Helper | Не зарегистрирован |
+| Store secrets in Apple Keychain | Выкл (зашифрованный локальный файл) |
+| Backup: Export Backup…, Restore Backup… | — |
+
+## Proxy
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="Настройки прокси" width="560"></p>
+
+| Настройка | По умолчанию |
+|---|---|
+| Порт (SOCKS5 и HTTP) | 10808 |
+| Set as system proxy | Выкл |
+| Имя пользователя / пароль (необязательно) | Пусто |
+| Allow connections from LAN (показывает адрес в LAN; предупреждает без пароля) | Выкл |
+
+## Routing
+
+| Настройка | По умолчанию |
+|---|---|
+| Режим: Global, Bypass regions, Direct, Rules Only | Global |
+| Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
+| Региональные пакеты: включение, Update Now, интервал | Не включены |
+| Свои правила, Block QUIC, Rule Builder, Import Proxifier Profile | Пусто |
+
+См. [Маршрутизация](ru-Routing).
+
+## Subscriptions
+
+| Настройка | По умолчанию |
+|---|---|
+| Auto-update subscriptions | Вкл |
+| Маршрут автообновления: Without proxy / Via proxy | Without proxy |
+| Интервал, если провайдер не указал | 12 ч |
+| User-Agent | `v2mac/<version>` |
+
+## Latency
+
+| Настройка | По умолчанию |
+|---|---|
+| Тестовый адрес | `https://www.gstatic.com/generate_204` |
+| Таймаут | 8 с |
+| Параллельно | 8 |
+
+## Connection
+
+| Настройка | По умолчанию |
+|---|---|
+| Switch servers without restarting | Вкл |
+| Automatically select a working server | Выкл |
+| Условия смены: задержка выше / загрузка ниже в течение | Выкл; 1000 мс; 100 КБ/с 2 мин |
+| If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
+| Kill switch | Выкл |
+| Allow insecure servers | Выкл |
+| Show where traffic comes out | Вкл |
+| Country badge on the menu bar icon | Вкл |
+| Speed in the menu bar | Выкл |
+| TLS fragment: что делить, размер части, пауза | Выкл; 100-200 байт, 10-20 мс |
+| Noise packets: размер, пауза | Выкл; 10-20 байт, 10-16 мс |
+| Custom DNS: серверы, IPv4/IPv6 | Выкл; DoH Cloudflare и Google |
+
+## Notifications
+
+По переключателю на вид; см. [Строка меню и быстрые команды](ru-Menu-Bar-and-Shortcuts).
+
+## WARP
+
+Регистрация устройства WARP, тариф и трафик WARP+, ввод ключа WARP+, **Send traffic out through WARP**, **Add WARP to Servers**. См. [Подключение](ru-Connecting).
+
+## Core
+
+Версия Xray, **Check for Update**, **Revert to Bundled**.
+
+## Advanced
+
+| Настройка | По умолчанию |
+|---|---|
+| Уровень журнала: error, warning, info, debug | warning |
+| Log connections | Выкл |
+
+## About
+
+Версия, поделиться V2Mac, ссылки проекта, лицензии.
+
+---
+
+## Резервная копия
+
+Settings → General → **Export Backup…** создаёт файл `.v2m` с подписками, серверами, избранным и настройками. **Restore Backup…** (или двойной щелчок по файлу) показывает содержимое и сначала спрашивает.
+
+- Восстановление только **добавляет**: отсутствующие подписки возвращаются с серверами, существующие получают обратно избранное, вставленные конфиги добавляются, если их ещё нет.
+- **Не входит:** пароль прокси, устройство WARP, выбор Связки ключей, активный и последние серверы, итоги трафика и задержки.
+
+## Секреты
+
+Пароль прокси и устройство WARP хранятся зашифрованными (AES-GCM) в локальном файле с отдельным ключом, доступном только вам. Их можно перенести в Связку ключей macOS (General → Store secrets in Apple Keychain); macOS может запросить пароль входа. V2Mac никогда не хранит пароль администратора.
+
+## Файлы на диске
+
+```
+~/Library/Application Support/v2mac/
+├─ default.store      servers and subscriptions
+├─ secrets/           encrypted secrets and their key
+├─ core/xray          only after an in-app core update
+├─ assets/            geoip.dat, geosite.dat, region packs
+└─ run/               config.json and flags, only while running
+```
+
+Настройки лежат в `~/Library/Preferences/io.github.lordversa.v2mac.plist`.
+
+## Приватность
+
+Без аналитики и телеметрии. Помимо вашего трафика V2Mac обращается только к адресам ваших подписок, GitHub (обновления, региональные пакеты), сервисам проверки выхода (через ваш сервер) и API Cloudflare WARP, если вы регистрируете WARP.

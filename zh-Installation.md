@@ -1,0 +1,45 @@
+# 安装
+
+## 系统要求
+
+- macOS 26 或更高版本
+- Apple Silicon（M1 或更新）。不支持 Intel Mac。
+
+## Homebrew（推荐）
+
+```sh
+brew install --cask lordversa/tap/v2mac
+```
+
+Homebrew 可跳过 Gatekeeper 提示。之后用 `brew upgrade --cask v2mac` 或应用内的 **Update Now** 更新。
+
+## 手动下载
+
+1. 从[最新版本](https://github.com/LordVersA/v2mac/releases/latest)下载 `V2Mac-<version>.dmg`。每个版本还附带 `.sha256` 文件用于校验。
+2. 打开 DMG，将 **V2Mac** 拖到 **Applications**。
+3. 应用未经公证，macOS 会阻止首次启动。先打开一次，然后在 **系统设置 → 隐私与安全性** 中点击 **仍要打开**，或运行：
+   ```sh
+   xattr -dr com.apple.quarantine /Applications/V2Mac.app
+   ```
+
+## 首次连接
+
+1. 点击 **Add Subscription**（⌘N），粘贴订阅地址，或单个 `vless://`、`vmess://`、`trojan://`、`ss://`、`hy2://` 链接。
+2. 双击服务器（或选中后按 Return）连接。
+3. 将应用设置为 `socks5://127.0.0.1:10808` 或 `http://127.0.0.1:10808`，或打开 **System Proxy** 或 **TUN**。
+
+V2Mac 常驻菜单栏。关闭窗口不会停止代理；按 ⌘Q 退出才会停止。
+
+首次启动时 V2Mac 会请求通知权限，见[菜单栏与快捷方式](zh-Menu-Bar-and-Shortcuts)。
+
+## 更新
+
+- **应用：** V2Mac 每天检查一次 GitHub（可在 Settings → General 关闭）。有新版本时，菜单栏面板和设置中会显示 **Update Now**。按下之前不会下载任何内容。
+- **Xray 内核：** Settings → Core → **Check for Update**。下载会校验 SHA-256，并在替换前测试。**Revert to Bundled** 恢复为随应用附带的内核。
+
+## 卸载
+
+1. 退出 V2Mac（⌘Q），这会关闭 TUN、系统代理和 Kill Switch。
+2. 如启用了特权助手，在 Settings → General → Privileged helper 中点击 **Remove Helper**。
+3. 删除 `/Applications/V2Mac.app`（或 `brew uninstall --cask v2mac`）。
+4. 如需删除数据：`~/Library/Application Support/v2mac`。

@@ -1,0 +1,74 @@
+# Menu Bar and Shortcuts
+
+## Menu bar icon
+
+Outline when off, animated while connecting or switching, filled when connected, with a warning badge on failure. When connected, a green badge shows the exit country code (see [Connecting](Connecting#exit-check-and-country-badge)). **Speed in the menu bar** (Settings → Connection) adds upload and download rates next to it.
+
+## Menu bar panel
+
+Click the icon. From top to bottom:
+
+1. **Connect control** with the state, the active server, its group and delay.
+2. **Exit location** (with copy), the traffic graph of the last minute and live rates, and this session's data.
+3. **Subscription:** days left, used / total traffic, Support and Account links (when the provider sends them).
+4. **Recent:** the last three other servers you connected to.
+5. **The active group:** the active server and the fastest tested servers. **Test** re-tests the group.
+6. **Routing mode**, **TUN** and **System Proxy** switches.
+7. Local address with a copy button.
+8. **Update available**, when there is one.
+9. Open V2Mac · Settings… · Quit.
+
+If the kill switch is blocking traffic while nothing is connected, a card says so with **Allow Traffic**.
+
+## Keyboard
+
+| Shortcut | Action |
+|---|---|
+| ⌘N | Add subscription |
+| ⇧⌘N | New server by hand |
+| ⌘E | Edit server |
+| ⌘R / ⌥⌘R | Update without proxy / via proxy |
+| ⌘T | Test real delay |
+| Return | Connect to the selected server |
+| ⌘F | Search |
+| ⌘I | Show or hide the inspector |
+| ⇧⌘L | Show or hide the log panel |
+| ⌘, | Settings |
+| ⌘Q | Quit (stops the proxy, TUN, system proxy) |
+
+## Shortcuts, Spotlight and Siri
+
+V2Mac adds these actions to the Shortcuts app, Spotlight and Siri:
+
+- Connect · Disconnect · Turn Connection On or Off
+- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
+- Get Connection Status (returns a line of text)
+
+In the Shortcuts app you can give any of them a keyboard shortcut that works in every app.
+
+## Control Center
+
+Add the **V2Mac** control to Control Center or the menu bar (System Settings → Control Center). It is on while V2Mac is connected. Turning it on while V2Mac is not running starts V2Mac and connects without opening a window.
+
+## Links
+
+`v2mac://connect` starts V2Mac and connects. Providers can offer `v2mac://install-config?url=…` buttons that add their subscription.
+
+## Notifications
+
+Each kind has its own switch in Settings → Notifications.
+
+| Kind | When | Default |
+|---|---|---|
+| Connection lost or failed | A connect fails, restarts give up, or the port is busy (with **Use Port N**) | On |
+| Reconnected | Running again after a crash, sleep or network change | Off |
+| TUN mode stopped | TUN could not start or went down | On |
+| Subscription expiring | 3 days and 1 day before, and on expiry | On |
+| Traffic running out | 80%, 95% and 100% of the quota | On |
+| Automatic update failed | A scheduled subscription update fails | Off |
+| Servers added or removed | A scheduled update changed the list | Off |
+| V2Mac update available | A new release is found | On |
+| Xray core update available | A new core is found | Off |
+| Delay test finished | A test ends while V2Mac is in the background | Off |
+
+Connection, TUN and test notifications show no banner while a V2Mac window is in front.

@@ -1,0 +1,128 @@
+# 设置参考
+
+按 ⌘, 或在菜单栏面板中点击 **Settings…** 打开。连接时修改端口、局域网访问、凭据、路由模式、日志级别、分片、噪声或 DNS 会重启连接。
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="所有设置标签页一览" width="560"></p>
+
+## General
+
+| 设置 | 默认 |
+|---|---|
+| 语言：跟随系统、English、فارسی、简体中文、Русский（需重启） | 跟随系统 |
+| Launch at login | 关 |
+| Reconnect on launch | 开 |
+| Restart core after sleep or network change | 开 |
+| Count traffic usage | 开 |
+| Check for app updates | 开 |
+| Privileged helper：状态、Enable Helper…、Open Login Items、Remove Helper | 未注册 |
+| Store secrets in Apple Keychain | 关（本地加密文件） |
+| Backup：Export Backup…、Restore Backup… | — |
+
+## Proxy
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="代理设置" width="560"></p>
+
+| 设置 | 默认 |
+|---|---|
+| 端口（SOCKS5 和 HTTP） | 10808 |
+| Set as system proxy | 关 |
+| 用户名 / 密码（可选） | 空 |
+| Allow connections from LAN（显示局域网地址；无密码时警告） | 关 |
+
+## Routing
+
+| 设置 | 默认 |
+|---|---|
+| 模式：Global、Bypass regions、Direct、Rules Only | Global |
+| Traffic that matches no rule：Follow mode、Proxy、Direct、Block | Follow mode |
+| 地区包：启用、Update Now、自动更新间隔 | 未启用 |
+| 自定义规则、Block QUIC、Rule Builder、Import Proxifier Profile | 空 |
+
+见[路由](zh-Routing)。
+
+## Subscriptions
+
+| 设置 | 默认 |
+|---|---|
+| Auto-update subscriptions | 开 |
+| 自动更新路线：Without proxy / Via proxy | Without proxy |
+| 服务商未指定时的间隔 | 12 小时 |
+| User-Agent | `v2mac/<version>` |
+
+## Latency
+
+| 设置 | 默认 |
+|---|---|
+| 测试地址 | `https://www.gstatic.com/generate_204` |
+| 超时 | 8 秒 |
+| 并发 | 8 |
+
+## Connection
+
+| 设置 | 默认 |
+|---|---|
+| Switch servers without restarting | 开 |
+| Automatically select a working server | 关 |
+| 切换条件：延迟高于 / 下载低于（持续） | 关；1000 ms；100 KB/s 持续 2 分钟 |
+| If TUN fails：Keep local proxy running / Stop connection | Keep local proxy running |
+| Kill switch | 关 |
+| Allow insecure servers | 关 |
+| Show where traffic comes out | 开 |
+| Country badge on the menu bar icon | 开 |
+| Speed in the menu bar | 关 |
+| TLS fragment：分片方式、片大小、间隔 | 关；100-200 字节，10-20 ms |
+| Noise packets：大小、间隔 | 关；10-20 字节，10-16 ms |
+| Custom DNS：服务器、IPv4/IPv6 | 关；Cloudflare 和 Google DoH |
+
+## Notifications
+
+每种通知一个开关，见[菜单栏与快捷方式](zh-Menu-Bar-and-Shortcuts)。
+
+## WARP
+
+注册 WARP 设备、查看套餐和 WARP+ 流量、输入 WARP+ 密钥、**Send traffic out through WARP**、**Add WARP to Servers**。见[连接](zh-Connecting)。
+
+## Core
+
+Xray 版本、**Check for Update**、**Revert to Bundled**。
+
+## Advanced
+
+| 设置 | 默认 |
+|---|---|
+| 日志级别：error、warning、info、debug | warning |
+| Log connections | 关 |
+
+## About
+
+版本、分享 V2Mac、项目链接、许可证。
+
+---
+
+## 备份
+
+Settings → General → **Export Backup…** 生成包含订阅、服务器、收藏和设置的 `.v2m` 文件。**Restore Backup…**（或双击该文件）会显示内容并先确认。
+
+- 恢复只会**添加**：缺失的订阅连同服务器恢复，已有订阅恢复其收藏，粘贴的配置若不存在则添加。
+- **不包含：** 代理密码、WARP 设备、钥匙串选项、活动和最近服务器、流量总计和延迟。
+
+## 敏感信息
+
+代理密码和 WARP 设备以 AES-GCM 加密保存在本地文件中，密钥单独存放，仅你可读。也可改存到 macOS 钥匙串（General → Store secrets in Apple Keychain），macOS 可能会要求登录密码。V2Mac 从不保存管理员密码。
+
+## 磁盘文件
+
+```
+~/Library/Application Support/v2mac/
+├─ default.store      servers and subscriptions
+├─ secrets/           encrypted secrets and their key
+├─ core/xray          only after an in-app core update
+├─ assets/            geoip.dat, geosite.dat, region packs
+└─ run/               config.json and flags, only while running
+```
+
+设置保存在 `~/Library/Preferences/io.github.lordversa.v2mac.plist`。
+
+## 隐私
+
+无统计分析、无遥测。除你自己的流量外，V2Mac 只访问你的订阅地址、GitHub（更新、地区包）、出口检测服务（经你的服务器），以及注册 WARP 时的 Cloudflare WARP API。

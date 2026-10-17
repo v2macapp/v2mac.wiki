@@ -1,0 +1,29 @@
+# Connections
+
+Open the **Connections** window from the second glass button at the foot of the sidebar. It lists every request through the core, live.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connections.png" alt="Connections window" width="720"></p>
+
+## Columns
+
+App (icon and name) · target `host:port` · time open (green dot) or duration · route (**Proxy**, **Direct** or **Block**) with the rule that sent it there, or "No rule · <mode>" · bytes sent and received. Click a column to sort.
+
+## Tools
+
+- **Group by:** No grouping, By Host or By Application. Related domains and apps from the same vendor share a row; groups show counts and total traffic.
+- **Filter:** All / Open, and All / Proxy / Direct / Block; search apps and targets.
+- **Colours:** orange **App's proxy setting** for apps that use V2Mac's port by their own setting; purple **Config fallback** for traffic routed by an imported config's own rules.
+- **Event log** at the bottom: each connection as it opens and closes.
+- **Right-click** a connection: go to the rule (or server config) behind it, or add a rule for that app or host.
+- **Clear** removes closed rows and the log.
+
+## Map
+
+The **Map** tab shows a globe with an arc per country your open connections go to, plus **Requests** and **Top apps** cards. Countries come from the address (TUN mode, or IP targets) via `geoip.dat`, else from the site's country ending (`.de`). Nothing is looked up outside your Mac.
+
+## Notes
+
+- Connections are recorded only while this window or the Rule Editor's Simple view is open.
+- App names come from `nettop` and need no extra permission. Very short connections may close before they are matched and show no app.
+- In TUN mode V2Mac matches the app's own connection through the tunnel, so most rows still show the app.
+- At most 1,000 rows and 2,000 log lines are kept.
