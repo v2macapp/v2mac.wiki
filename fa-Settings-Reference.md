@@ -55,9 +55,9 @@
 
 | تنظیم | پیش‌فرض |
 |---|---|
-| آدرس تست | `https://www.gstatic.com/generate_204` |
+| آدرس تست | `https://www.wikipedia.org` |
 | مهلت | ۸ ثانیه |
-| هم‌زمانی | 8 |
+| هم‌زمانی | 32 |
 
 ## Connection
 

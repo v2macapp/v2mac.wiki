@@ -53,9 +53,9 @@ See [Routing](Routing).
 
 | Setting | Default |
 |---|---|
-| Test URL | `https://www.gstatic.com/generate_204` |
+| Test URL | `https://www.wikipedia.org` |
 | Timeout | 8 s |
-| Concurrency | 8 |
+| Concurrency | 32 |
 
 ## Connection
 

@@ -53,9 +53,9 @@
 
 | 设置 | 默认 |
 |---|---|
-| 测试地址 | `https://www.gstatic.com/generate_204` |
+| 测试地址 | `https://www.wikipedia.org` |
 | 超时 | 8 秒 |
-| 并发 | 8 |
+| 并发 | 32 |
 
 ## Connection
 

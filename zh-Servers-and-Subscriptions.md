@@ -66,7 +66,7 @@
 
 ## 延迟与速度测试
 
-- **真实延迟**（⌘T）：通过每个服务器向测试地址发 HTTP 请求（默认 `https://www.gstatic.com/generate_204`，超时 8 秒，并发 8）。这是最重要的数字。
+- **真实延迟**（⌘T）：通过每个服务器向测试地址发 HTTP 请求（默认 `https://www.wikipedia.org`，超时 8 秒，并发 32）。这是最重要的数字。
 - **TCP ping：** 只检查服务器端口是否响应。UDP 服务器（Hysteria2、WireGuard、mKCP）和完整配置显示“n/a”。
 - **速度：** 通过服务器的下载测试。
 
