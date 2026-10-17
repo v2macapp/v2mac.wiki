@@ -36,7 +36,7 @@
 | 模式：Global、Bypass regions、Direct、Rules Only | Global |
 | Traffic that matches no rule：Follow mode、Proxy、Direct、Block | Follow mode |
 | 地区包：启用、Update Now、自动更新间隔 | 未启用 |
-| 自定义规则、Block QUIC、Rule Builder、Import Proxifier Profile | 空 |
+| Open Rule Editor…（自定义规则、Block QUIC、Rule Builder、导入 Proxifier） | — |
 
 见[路由](zh-Routing)。
 

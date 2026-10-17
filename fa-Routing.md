@@ -25,7 +25,7 @@ Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد
 
 ## قوانین سفارشی
 
-**Rule Editor** (دکمهٔ شیشه‌ای پایین نوار کناری) یا Settings → Routing → Custom rules را باز کنید. هر قانون نام، کلید روشن/خاموش، عمل (Proxy، Direct، Block)، برنامه‌ها و میزبان‌ها دارد. قانونی که هر دو را دارد باید هر دو را تطبیق دهد؛ فیلد خالی با همه چیز تطبیق دارد.
+**Rule Editor** (دکمهٔ شیشه‌ای پایین نوار کناری) یا با **Open Rule Editor…** در Settings → Routing باز کنید. هر قانون نام، کلید روشن/خاموش، عمل (Proxy، Direct، Block)، برنامه‌ها و میزبان‌ها دارد. قانونی که هر دو را دارد باید هر دو را تطبیق دهد؛ فیلد خالی با همه چیز تطبیق دارد.
 
 ### ترتیب بررسی
 
@@ -76,17 +76,53 @@ Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد
 
 ### وارد کردن از Proxifier
 
-**Import…** پروفایل `.ppx` را می‌خواند و پیش از افزودن همهٔ قوانین را نشان می‌دهد. قوانین مربوط به پورت V2Mac قانون Proxy می‌شوند، Direct و Block همان می‌مانند، و قوانین پراکسی‌ها یا زنجیره‌های دیگر کنار گذاشته و فهرست می‌شوند. **Block QUIC (UDP 443)** مرورگرها را به TCP برمی‌گرداند تا نام میزبان به قوانین برسد، مثل گزینهٔ Proxifier.
+V2Mac پروفایل‌های Proxifier را می‌خواند، پس بدون تایپ دوبارهٔ قوانین مهاجرت می‌کنید.
 
-## Rule Builder
+1. ویرایشگر قوانین را باز کنید و روی **Import…** (نمای Simple) یا **Import Proxifier Profile…** (نمای Advanced) بزنید.
+2. فایل `.ppx` را انتخاب کنید (Proxifier هر پروفایل را به‌صورت فایل `.ppx` نگه می‌دارد).
+3. بازبینی را بررسی کنید و **Import** را بزنید. پیش از آن چیزی تغییر نمی‌کند.
 
-روی **Rule Builder…** بزنید تا بدون تایپ قانون بسازید:
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="بازبینی وارد کردن پروفایل Proxifier: پنج قانون، یک قانون کنارگذاشته و روشن شدن Block QUIC" width="720"></p>
 
-1. **Action:** Proxy، Direct یا Block، یا یک پیکربندی آماده (کشور خودتان مستقیم، مسدود کردن تبلیغات، سرویس‌های هوش مصنوعی از پراکسی، …).
-2. **Choose:** کشورها روی نقشهٔ جهان (بازه‌های IP، پسوند دامنه، سایت‌های شناخته‌شده)، سرویس‌ها (Google، YouTube، Telegram، Netflix، OpenAI، Anthropic، تبلیغات…) یا دامنه و IP تایپی.
-3. **Review:** همهٔ ورودی‌ها، با علامت‌گذاری تکراری‌ها. **Add Rules** یک قانون تازه ذخیره می‌کند؛ قوانین Block بالای فهرست می‌روند.
+| در Proxifier | در V2Mac |
+|---|---|
+| قانون به پراکسی روی همین مک (پورت V2Mac) | قانون **Proxy** |
+| قانون Direct / Block | همان عمل |
+| قانون غیرفعال | وارد می‌شود، خاموش |
+| قانون به پراکسی یا زنجیرهٔ دیگر | کنار گذاشته و با نارنجی نام برده می‌شود |
+| فیلد Applications | برنامه‌های قانون (`"App.app"`، شناسهٔ بسته، `*الگو*`، نام پردازه) |
+| میزبان‌های مقصد (`*.example.com`، بازه‌هایی مثل `10.0.0.0-10.255.255.255`) | میزبان‌های قانون |
+| گزینهٔ Block UDP 443 | روشن شدن **Block QUIC** |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="مرحلهٔ کشورها در Rule Builder با نقشهٔ جهان" width="720"></p>
+قوانین واردشده بعد از قوانین خودتان قرار می‌گیرند، پس قوانین فعلی اولویت دارند. پس از آن همه قانون معمولی V2Mac هستند که می‌توانید ویرایش، جابه‌جا یا خاموش کنید.
+
+**تفاوت با Proxifier:** V2Mac برنامه‌ها را فقط برای ترافیکی که از پراکسی سیستم یا پورت آن استفاده می‌کند تشخیص می‌دهد، نه در حالت TUN (آنجا از قوانین میزبان استفاده کنید).
+
+## Rule Builder (ویزارد)
+
+Rule Builder در سه مرحله قوانین را برایتان می‌نویسد. با **Rule Builder…** در نمای Advanced بازش کنید.
+
+**مرحلهٔ ۱ — Action.** **Proxy**، **Direct** یا **Block** را انتخاب کنید، یا از یک پیکربندی آماده شروع کنید: کشور خودتان مستقیم، مسدود کردن تبلیغات و ردیاب‌ها، سرویس‌های هوش مصنوعی از پراکسی، تلگرام از پراکسی، استریم از پراکسی.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-action.png" alt="مرحلهٔ ۱ Rule Builder: کارت‌های Proxy، Direct و Block و پیکربندی‌های آماده" width="720"></p>
+
+**مرحلهٔ ۲ — Choose.** سه زبانه؛ شمارش روی زبانه‌ها و «N rules so far» در پایین با هر انتخاب بالا می‌رود.
+
+- **Countries:** در ۲۵۰ کشور جست‌وجو کنید یا روی نقشه کلیک کنید (هر کشور انتخاب‌شده پرچم می‌گیرد؛ **Show All** نقشه را کوچک می‌کند). برای هر کشور انتخاب کنید چه اضافه شود: **IP ranges** (`geoip:ir`)، **Country domain** (`domain:ir`، همهٔ سایت‌های `.ir`) و **Known sites** (`geosite:category-ir`، سایت‌های آن کشور روی دامنه‌های دیگر). **Selected only** و **Clear** برای فهرست‌های بلند کمک می‌کنند.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="کشورها در Rule Builder: فهرست و نقشهٔ جهان با آلمان، ایران و ژاپن انتخاب‌شده" width="720"></p>
+
+- **Services:** کاشی‌های یک‌کلیکی برای Google، YouTube، Telegram، Instagram، WhatsApp، X، Netflix، Spotify، OpenAI، Anthropic، Apple، Microsoft، تبلیغات و ردیاب‌ها و غیره؛ در سمت راست در همهٔ فهرست‌های `geosite.dat` و `geoip.dat` هسته جست‌وجو کنید. فقط فهرست‌هایی که واقعاً وجود دارند پیشنهاد می‌شوند، پس قانونی که Rule Builder بسازد هرگز هسته را متوقف نمی‌کند.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-services.png" alt="سرویس‌ها در Rule Builder: کاشی‌های سرویس‌های پرطرفدار و فهرست قابل جست‌وجوی همهٔ geosite و geoip" width="720"></p>
+
+- **Domains & IPs:** هر چیزی با قالب‌های جدول میزبان‌ها در بالا بچسبانید: دامنه، wildcard، بازهٔ IP، قوانین Clash، خطوط hosts یا Adblock. هر خط هنگام تایپ بررسی می‌شود؛ خطوطی که قانون نیستند نام برده و کنار گذاشته می‌شوند.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-domains.png" alt="دامنه‌ها و IPها در Rule Builder: ویرایشگر متن با بررسی زنده و راهنمای قالب‌ها" width="720"></p>
+
+**مرحلهٔ ۳ — Review.** همهٔ ورودی‌هایی که نوشته می‌شوند با نوعشان (بازهٔ IP، دامنه و زیردامنه‌ها، فهرست سایت). ورودی‌هایی که قانونی با همان عمل از قبل دارد با «Already in the list» کم‌رنگ می‌شوند و دوباره اضافه نمی‌شوند. **Add Rules** آن‌ها را به‌صورت **یک قانون تازه** با نام تاریخ ذخیره می‌کند: قوانین Block بالای فهرست و Proxy و Direct پایین آن می‌روند. اتصال فعال برای استفاده از آن دوباره راه می‌افتد. بعداً در نمای Advanced نامش را عوض، ویرایش یا جابه‌جایش کنید.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-review.png" alt="بازبینی Rule Builder: نُه ورودی برای یک قانون Direct تازه، سه تا از قبل در فهرست" width="720"></p>
 
 ## نمونه‌ها
 

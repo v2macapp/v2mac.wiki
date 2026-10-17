@@ -23,7 +23,7 @@ Settings → Routing → **Traffic that matches no rule** может перео�
 
 ## Свои правила
 
-Откройте **Rule Editor** (стеклянная кнопка внизу боковой панели) или Settings → Routing → Custom rules. У каждого правила есть имя, переключатель, действие (Proxy, Direct, Block), приложения и хосты. Правило с обоими полями срабатывает, только если совпали оба; пустое поле совпадает со всем.
+Откройте **Rule Editor** (стеклянная кнопка внизу боковой панели) или кнопкой **Open Rule Editor…** в Settings → Routing. У каждого правила есть имя, переключатель, действие (Proxy, Direct, Block), приложения и хосты. Правило с обоими полями срабатывает, только если совпали оба; пустое поле совпадает со всем.
 
 ### Порядок проверки
 
@@ -74,17 +74,53 @@ Settings → Routing → **Traffic that matches no rule** может перео�
 
 ### Импорт из Proxifier
 
-**Import…** читает профиль `.ppx` и показывает все правила до добавления. Правила на порт V2Mac становятся Proxy, Direct и Block остаются, правила на другие прокси или цепочки пропускаются и перечисляются. **Block QUIC (UDP 443)** заставляет браузеры перейти на TCP, чтобы имена хостов доходили до правил, как одноимённая опция Proxifier.
+V2Mac читает профили Proxifier, так что переезд не требует переписывать правила.
 
-## Rule Builder
+1. Откройте редактор правил и нажмите **Import…** (вид Simple) или **Import Proxifier Profile…** (вид Advanced).
+2. Выберите файл `.ppx` (Proxifier хранит каждый профиль в файле `.ppx`).
+3. Проверьте список и нажмите **Import**. До этого ничего не меняется.
 
-Нажмите **Rule Builder…**, чтобы создать правило без набора текста:
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Проверка импорта профиля Proxifier: пять правил, одно пропущенное и включение Block QUIC" width="720"></p>
 
-1. **Action:** Proxy, Direct или Block, либо готовый вариант (своя страна напрямую, блокировка рекламы, ИИ-сервисы через прокси, …).
-2. **Choose:** страны на карте мира (диапазоны IP, доменная зона, известные сайты), сервисы (Google, YouTube, Telegram, Netflix, OpenAI, Anthropic, реклама…) или домены и IP вручную.
-3. **Review:** все записи, повторы отмечены. **Add Rules** сохраняет одно новое правило; правила Block идут наверх.
+| В Proxifier | В V2Mac |
+|---|---|
+| Правило на прокси на этом Mac (порт V2Mac) | правило **Proxy** |
+| Правило Direct / Block | то же действие |
+| Выключенное правило | импортируется выключенным |
+| Правило на другой прокси или цепочку | пропускается и указывается оранжевым |
+| Поле Applications | приложения правила (`"App.app"`, bundle id, `*шаблон*`, имена процессов) |
+| Целевые хосты (`*.example.com`, диапазоны вроде `10.0.0.0-10.255.255.255`) | хосты правила |
+| Опция Block UDP 443 | включённый **Block QUIC** |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Шаг стран в Rule Builder с картой мира" width="720"></p>
+Импортированные правила встают после ваших, так что существующие правила сохраняют приоритет. Дальше это обычные правила V2Mac, которые можно изменить, переставить или выключить.
+
+**Отличия от Proxifier:** V2Mac определяет приложения только для трафика через системный прокси или свой порт, но не в режиме TUN (там используйте правила по хостам).
+
+## Rule Builder (мастер)
+
+Rule Builder составляет правила за три шага. Откройте его кнопкой **Rule Builder…** в виде Advanced.
+
+**Шаг 1 — Action.** Выберите **Proxy**, **Direct** или **Block** либо начните с готового варианта: своя страна напрямую, блокировка рекламы и трекеров, ИИ-сервисы через прокси, Telegram через прокси, стриминг через прокси.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-action.png" alt="Rule Builder, шаг 1: карточки Proxy, Direct и Block и готовые варианты" width="720"></p>
+
+**Шаг 2 — Choose.** Три вкладки; счётчики на вкладках и «N rules so far» внизу растут по мере выбора.
+
+- **Countries:** ищите среди 250 стран или щёлкайте по карте (выбранная страна получает флаг; **Show All** отдаляет карту). Для каждой страны выберите, что добавить: **IP ranges** (`geoip:ir`), **Country domain** (`domain:ir`, все сайты `.ir`) и **Known sites** (`geosite:category-ir`, сайты страны на других доменах). **Selected only** и **Clear** помогают с длинными списками.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Страны в Rule Builder: список и карта мира с выбранными Германией, Ираном и Японией" width="720"></p>
+
+- **Services:** плитки в один щелчок для Google, YouTube, Telegram, Instagram, WhatsApp, X, Netflix, Spotify, OpenAI, Anthropic, Apple, Microsoft, рекламы и трекеров и других; справа — поиск по всем спискам `geosite.dat` и `geoip.dat` ядра. Предлагаются только реально существующие списки, поэтому правило из мастера никогда не остановит ядро.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-services.png" alt="Сервисы в Rule Builder: плитки популярных сервисов и поиск по всем спискам geosite и geoip" width="720"></p>
+
+- **Domains & IPs:** вставьте что угодно в форматах из таблицы хостов выше: домены, маски, диапазоны IP, правила Clash, строки hosts или Adblock. Каждая строка проверяется при вводе; строки, не являющиеся правилами, называются и пропускаются.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-domains.png" alt="Домены и IP в Rule Builder: редактор с проверкой на лету и справкой по форматам" width="720"></p>
+
+**Шаг 3 — Review.** Все записи, которые будут сохранены, с их типом (диапазоны IP, домен и поддомены, список сайтов). Записи, уже входящие в правило с тем же действием, показаны серым «Already in the list» и не добавляются повторно. **Add Rules** сохраняет их как **одно новое правило** с датой в имени: правила Block встают наверх списка, Proxy и Direct — вниз. Работающее подключение перезапустится, чтобы его применить. Позже его можно переименовать, изменить или переместить в виде Advanced.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-review.png" alt="Проверка в Rule Builder: девять записей для нового правила Direct, три уже есть в списке" width="720"></p>
 
 ## Примеры
 

@@ -36,7 +36,7 @@
 | Режим: Global, Bypass regions, Direct, Rules Only | Global |
 | Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
 | Региональные пакеты: включение, Update Now, интервал | Не включены |
-| Свои правила, Block QUIC, Rule Builder, Import Proxifier Profile | Пусто |
+| Open Rule Editor… (свои правила, Block QUIC, Rule Builder, импорт Proxifier) | — |
 
 См. [Маршрутизация](ru-Routing).
 

@@ -23,7 +23,7 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 ## 自定义规则
 
-打开 **Rule Editor**（侧边栏底部的玻璃按钮）或 Settings → Routing → Custom rules。每条规则有名称、开关、动作（Proxy、Direct、Block）、适用的应用和匹配的主机。同时包含应用和主机的规则需两者都匹配；空字段匹配一切。
+点击侧边栏底部的玻璃按钮打开 **Rule Editor**，或在 Settings → Routing 中点击 **Open Rule Editor…** 打开。每条规则有名称、开关、动作（Proxy、Direct、Block）、适用的应用和匹配的主机。同时包含应用和主机的规则需两者都匹配；空字段匹配一切。
 
 ### 检查顺序
 
@@ -74,17 +74,53 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 ### 从 Proxifier 导入
 
-**Import…** 读取 `.ppx` 配置，添加前展示每条规则。指向 V2Mac 端口的规则变为 Proxy 规则，Direct 和 Block 保持不变，指向其他代理或代理链的规则被跳过并列出。**Block QUIC (UDP 443)** 让浏览器回退到 TCP，使主机名能被规则匹配，与 Proxifier 的选项相同。
+V2Mac 可以读取 Proxifier 配置，迁移时无需重新输入规则。
 
-## Rule Builder
+1. 打开规则编辑器，点击 **Import…**（Simple 视图）或 **Import Proxifier Profile…**（Advanced 视图）。
+2. 选择 `.ppx` 文件（Proxifier 将每个配置保存为 `.ppx` 文件）。
+3. 检查预览后点击 **Import**。在此之前不会有任何改动。
 
-点击 **Rule Builder…** 无需手写即可创建规则：
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="导入 Proxifier 配置预览：五条规则、一条被跳过的规则以及将开启 Block QUIC" width="720"></p>
 
-1. **Action：** Proxy、Direct 或 Block，或现成方案（本国直连、屏蔽广告、AI 服务走代理…）。
-2. **Choose：** 在世界地图上选国家（IP 范围、域名后缀、已知网站）、服务（Google、YouTube、Telegram、Netflix、OpenAI、Anthropic、广告…），或输入域名和 IP。
-3. **Review：** 查看所有条目，重复项会被标出。**Add Rules** 保存为一条新规则；Block 规则放在最上方。
+| Proxifier 中 | V2Mac 中 |
+|---|---|
+| 发往本机代理（V2Mac 端口）的规则 | **Proxy** 规则 |
+| Direct / Block 规则 | 相同动作 |
+| 已禁用的规则 | 导入后保持关闭 |
+| 发往其他代理或代理链的规则 | 跳过并以橙色列出 |
+| Applications 字段 | 规则的应用（`"App.app"`、Bundle ID、`*模式*`、进程名） |
+| 目标主机（`*.example.com`、`10.0.0.0-10.255.255.255` 等范围） | 规则的主机 |
+| Block UDP 443 选项 | 开启 **Block QUIC** |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Rule Builder 国家步骤与世界地图" width="720"></p>
+导入的规则排在你自己的规则之后，现有规则保持优先。之后它们都是普通的 V2Mac 规则，可以编辑、调整顺序或关闭。
+
+**与 Proxifier 的区别：** V2Mac 只能为使用系统代理或其端口的流量识别应用，TUN 模式下不能（请改用主机规则）。
+
+## Rule Builder（向导）
+
+Rule Builder 分三步为你生成规则。在 Advanced 视图中点击 **Rule Builder…** 打开。
+
+**第 1 步 — Action。** 选择 **Proxy**、**Direct** 或 **Block**，或从常用方案开始：本国直连、屏蔽广告和跟踪器、AI 服务走代理、Telegram 走代理、流媒体走代理。
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-action.png" alt="Rule Builder 第 1 步：Proxy、Direct、Block 卡片和常用方案" width="720"></p>
+
+**第 2 步 — Choose。** 三个标签页；标签上的数量和底部的“N rules so far”会随选择累计。
+
+- **Countries：** 搜索 250 个国家，或在地图上点击（选中的国家会显示国旗；**Show All** 缩小地图）。为每个国家选择添加内容：**IP ranges**（`geoip:ir`）、**Country domain**（`domain:ir`，所有 `.ir` 网站）和 **Known sites**（`geosite:category-ir`，该国在其他域名上的网站）。**Selected only** 和 **Clear** 便于处理长列表。
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Rule Builder 国家：列表和世界地图，已选德国、伊朗和日本" width="720"></p>
+
+- **Services：** 一键磁贴，包括 Google、YouTube、Telegram、Instagram、WhatsApp、X、Netflix、Spotify、OpenAI、Anthropic、Apple、Microsoft、广告和跟踪器等；右侧可搜索内核 `geosite.dat` 和 `geoip.dat` 中的所有列表。只提供真实存在的列表，因此向导生成的规则不会导致内核无法启动。
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-services.png" alt="Rule Builder 服务：热门服务磁贴和可搜索的 geosite、geoip 列表" width="720"></p>
+
+- **Domains & IPs：** 按上方主机表中的格式粘贴任意内容：域名、通配符、IP 范围、Clash 规则、hosts 或 Adblock 行。输入时逐行检查；不是规则的行会被列出并忽略。
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-domains.png" alt="Rule Builder 域名和 IP：带实时检查和格式说明的文本编辑器" width="720"></p>
+
+**第 3 步 — Review。** 列出将写入的每个条目及其类型（IP 范围、域名及子域名、网站列表）。已有相同动作规则包含的条目会以灰色“Already in the list”显示，不会重复添加。**Add Rules** 将它们保存为以日期命名的**一条新规则**：Block 规则放在列表顶部，Proxy 和 Direct 放在底部。运行中的连接会重启以使用它。之后可在 Advanced 视图中重命名、编辑或移动。
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-review.png" alt="Rule Builder 预览：新 Direct 规则的九个条目，其中三个已在列表中" width="720"></p>
 
 ## 示例
 

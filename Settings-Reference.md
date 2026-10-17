@@ -36,7 +36,7 @@ Open with ⌘, or **Settings…** in the menu bar panel. Changing the port, LAN 
 | Mode: Global, Bypass regions, Direct, Rules Only | Global |
 | Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
 | Region packs: enable, Update Now, auto-update interval | None enabled |
-| Custom rules, Block QUIC, Rule Builder, Import Proxifier Profile | Empty |
+| Open Rule Editor… (custom rules, Block QUIC, Rule Builder, Proxifier import) | — |
 
 See [Routing](Routing).
 

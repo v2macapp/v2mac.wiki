@@ -23,7 +23,7 @@ Bypass regions needs at least one region pack. Enable it in Settings → Routing
 
 ## Custom rules
 
-Open the **Rule Editor** (glass button at the foot of the sidebar) or Settings → Routing → Custom rules. Each rule has a name, an on/off switch, an action (Proxy, Direct, Block), the apps it applies to and the hosts it matches. A rule with both apps and hosts needs both to match; an empty field matches everything.
+Open the **Rule Editor** (glass button at the foot of the sidebar) or with **Open Rule Editor…** in Settings → Routing. Each rule has a name, an on/off switch, an action (Proxy, Direct, Block), the apps it applies to and the hosts it matches. A rule with both apps and hosts needs both to match; an empty field matches everything.
 
 ### How rules are checked
 
@@ -74,17 +74,53 @@ Anything that is not a rule is listed under the editor and skipped. A `geosite:`
 
 ### Import from Proxifier
 
-**Import…** reads a `.ppx` profile and shows every rule before adding it. Rules to V2Mac's port become Proxy rules, Direct and Block stay as they are, and rules to other proxies or chains are skipped and listed. **Block QUIC (UDP 443)** makes browsers fall back to TCP so their host names reach the rules, like Proxifier's option.
+V2Mac reads Proxifier profiles, so you can move over without retyping rules.
 
-## Rule Builder
+1. Open the Rule Editor and click **Import…** (Simple view) or **Import Proxifier Profile…** (Advanced view).
+2. Pick your `.ppx` file (Proxifier keeps each profile as a `.ppx` file).
+3. Check the review and click **Import**. Nothing changes before that.
 
-Click **Rule Builder…** to make a rule without typing:
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Import Proxifier profile review: five rules, one skipped rule and Block QUIC" width="720"></p>
 
-1. **Action:** Proxy, Direct or Block, or a ready setup (keep your country direct, block ads, AI services through the proxy, …).
-2. **Choose:** countries on a world map (IP ranges, domain ending, known sites), services (Google, YouTube, Telegram, Netflix, OpenAI, Anthropic, ads…), or typed domains and IPs.
-3. **Review:** every entry, with duplicates marked. **Add Rules** saves one new rule; Block rules go to the top.
+| In Proxifier | In V2Mac |
+|---|---|
+| Rule to a proxy on this Mac (V2Mac's port) | **Proxy** rule |
+| Direct / Block rule | the same action |
+| Disabled rule | imported, switched off |
+| Rule to another proxy or a chain | skipped and named in orange |
+| Applications field | the rule's apps (`"App.app"`, bundle ids, `*pattern*`, process names) |
+| Target hosts (`*.example.com`, ranges like `10.0.0.0-10.255.255.255`) | the rule's hosts |
+| Block UDP 443 option | **Block QUIC** turned on |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Rule Builder country step with a world map" width="720"></p>
+Imported rules go after your own, so existing rules keep priority. Afterwards everything is an ordinary V2Mac rule you can edit, reorder or turn off.
+
+**Differences from Proxifier:** V2Mac identifies apps only for traffic that uses the system proxy or its port, not in TUN mode (use host rules there).
+
+## Rule Builder (wizard)
+
+The Rule Builder writes rules for you in three steps. Open it with **Rule Builder…** in the Advanced view.
+
+**Step 1 — Action.** Pick **Proxy**, **Direct** or **Block**, or start from a common setup: keep your own country direct, block ads and trackers, AI services through the proxy, Telegram through the proxy, streaming through the proxy.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-action.png" alt="Rule Builder step 1: Proxy, Direct and Block cards and common setups" width="720"></p>
+
+**Step 2 — Choose.** Three tabs; the counts on the tabs and "N rules so far" in the footer add up as you pick.
+
+- **Countries:** search 250 countries or click them on the map (each picked one gets a flag; **Show All** zooms out). For each country choose what to add: **IP ranges** (`geoip:ir`), **Country domain** (`domain:ir`, every `.ir` site) and **Known sites** (`geosite:category-ir`, sites of that country on other domains). **Selected only** and **Clear** help with long lists.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Rule Builder countries: list and world map with Germany, Iran and Japan picked" width="720"></p>
+
+- **Services:** one-click tiles for Google, YouTube, Telegram, Instagram, WhatsApp, X, Netflix, Spotify, OpenAI, Anthropic, Apple, Microsoft, ads and trackers, and more; on the right, search every list in the core's `geosite.dat` and `geoip.dat`. Only lists that really exist are offered, so a rule from the builder never stops the core.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-services.png" alt="Rule Builder services: popular service tiles and a searchable list of every geosite and geoip list" width="720"></p>
+
+- **Domains & IPs:** paste anything in the formats of the hosts table above: domains, wildcards, IP ranges, Clash rules, hosts-file or Adblock lines. Each line is checked as you type; lines that are not rules are named and left out.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-domains.png" alt="Rule Builder domains and IPs: text editor with live checking and a format guide" width="720"></p>
+
+**Step 3 — Review.** Every entry that will be written, with its kind (IP ranges, domain and subdomains, site list). Entries an existing rule with the same action already has are greyed out as "Already in the list" and not added twice. **Add Rules** saves them as **one new rule** named after the date: Block rules go to the top of the list, Proxy and Direct to the bottom. A running connection restarts to use it. Rename, edit or move it later in the Advanced view.
+
+<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-review.png" alt="Rule Builder review: nine entries for a new Direct rule, three already in the list" width="720"></p>
 
 ## Examples
 
