@@ -65,6 +65,7 @@
 | Automatically select a working server | 关 |
 | 切换条件：延迟高于 / 下载低于（持续） | 关；1000 ms；100 KB/s 持续 2 分钟 |
 | If TUN fails：Keep local proxy running / Stop connection | Keep local proxy running |
+| Outgoing network：Automatic 或某个网络 | Automatic |
 | Kill switch | 关 |
 | Allow insecure servers | 关 |
 | Show where traffic comes out | 开 |
@@ -75,6 +76,8 @@
 | Custom DNS：服务器、IPv4/IPv6 | 关；Cloudflare 和 Google DoH |
 
 TLS fragment 下的 **Find Settings…** 会针对当前服务器测试八种分片设置以及不分片，每种通过测试核心测试两次。它会推荐能通过的最快设置（若不分片几乎一样快则推荐不分片）；**Use These Settings** 会应用该设置。
+
+**Outgoing network** 选择连接服务器的流量和直连流量从哪个网络出去，TUN 模式下也是如此：**Automatic** 跟随 macOS，或从已连接的网络（Wi-Fi、以太网、iPhone、其他 VPN 的隧道等）中选择一个，列表会显示名称、硬件和地址。延迟测试也使用同一个网络。如果所选网络断开，V2Mac 会改回 Automatic、重新连接，并发送 **所选网络已断开** 通知。
 
 ## Notifications
 

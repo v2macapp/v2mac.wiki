@@ -67,6 +67,7 @@
 | Automatically select a working server | خاموش |
 | شرط‌های تعویض: تأخیر بالاتر از / دانلود کمتر از برای | خاموش؛ ۱۰۰۰ میلی‌ثانیه؛ ۱۰۰ KB/s برای ۲ دقیقه |
 | If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
+| Outgoing network: Automatic یا یک شبکه | Automatic |
 | Kill switch | خاموش |
 | Allow insecure servers | خاموش |
 | Show where traffic comes out | روشن |
@@ -77,6 +78,8 @@
 | Custom DNS: سرورها، IPv4/IPv6 | خاموش؛ DoH کلادفلر و گوگل |
 
 **Find Settings…** زیر TLS fragment هشت تنظیم فرگمنت، و حالت بدون فرگمنت، را روی سرور فعال امتحان می‌کند، هر کدام دو بار با یک هستهٔ آزمایشی. سریع‌ترینی که رد شد پیشنهاد می‌شود (اگر بدون فرگمنت تقریباً همان‌قدر سریع باشد، همان)؛ **Use These Settings** آن را اعمال می‌کند.
+
+**Outgoing network** شبکه‌ای را انتخاب می‌کند که اتصال‌ها به سرور و ترافیک مستقیم از آن خارج می‌شوند، در حالت TUN هم: **Automatic** همان شبکهٔ macOS است، یا یکی از شبکه‌های متصل (وای‌فای، اترنت، آیفون، تونل یک VPN دیگر و …) را با نام، سخت‌افزار و آدرسش انتخاب کنید. تست‌های تأخیر هم از همین شبکه استفاده می‌کنند. اگر شبکهٔ انتخاب‌شده قطع شود، V2Mac به Automatic برمی‌گردد، دوباره وصل می‌شود و اعلان **قطع شدن شبکهٔ انتخاب‌شده** را می‌فرستد.
 
 ## Notifications
 

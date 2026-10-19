@@ -65,6 +65,7 @@ See [Routing](Routing).
 | Automatically select a working server | Off |
 | Switch conditions: delay over / download under for | Off; 1000 ms; 100 KB/s for 2 min |
 | If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
+| Outgoing network: Automatic or a network | Automatic |
 | Kill switch | Off |
 | Allow insecure servers | Off |
 | Show where traffic comes out | On |
@@ -75,6 +76,8 @@ See [Routing](Routing).
 | Custom DNS: servers, IPv4/IPv6 | Off; Cloudflare and Google DoH |
 
 **Find Settings…** under TLS fragment tries eight fragment settings, and none, against the active server, each twice through a test core. It offers the fastest that got through (no fragment when that is almost as fast); **Use These Settings** applies it.
+
+**Outgoing network** picks the network that connections to the server and direct traffic leave through, in TUN mode too: **Automatic** follows macOS, or pick one of the connected networks (Wi-Fi, Ethernet, iPhone, another VPN's tunnel, …), listed with its name, hardware and address. Delay tests use the same network. If the chosen network disconnects, V2Mac goes back to Automatic, reconnects and sends a **Chosen network disconnected** notification.
 
 ## Notifications
 

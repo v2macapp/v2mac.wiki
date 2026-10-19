@@ -65,6 +65,7 @@
 | Automatically select a working server | Выкл |
 | Условия смены: задержка выше / загрузка ниже в течение | Выкл; 1000 мс; 100 КБ/с 2 мин |
 | If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
+| Outgoing network: Automatic или сеть | Automatic |
 | Kill switch | Выкл |
 | Allow insecure servers | Выкл |
 | Show where traffic comes out | Вкл |
@@ -75,6 +76,8 @@
 | Custom DNS: серверы, IPv4/IPv6 | Выкл; DoH Cloudflare и Google |
 
 **Find Settings…** под TLS fragment проверяет восемь настроек фрагментации, а также без неё, на активном сервере, каждую дважды через тестовое ядро. Предлагается самая быстрая из прошедших (без фрагментации, если она почти так же быстра); **Use These Settings** применяет её.
+
+**Outgoing network** выбирает сеть, через которую уходят соединения с сервером и прямой трафик, в том числе в режиме TUN: **Automatic** следует за macOS, или выберите одну из подключённых сетей (Wi-Fi, Ethernet, iPhone, туннель другого VPN и т. д.), показанных с названием, оборудованием и адресом. Проверки задержки используют ту же сеть. Если выбранная сеть отключится, V2Mac вернётся к Automatic, переподключится и отправит уведомление **Выбранная сеть отключена**.
 
 ## Notifications
 

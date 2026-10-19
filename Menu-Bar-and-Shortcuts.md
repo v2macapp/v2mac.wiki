@@ -63,6 +63,7 @@ Each kind has its own switch in Settings → Notifications.
 | Connection lost or failed | A connect fails, restarts give up, or the port is busy (with **Use Port N**) | On |
 | Reconnected | Running again after a crash, sleep or network change | Off |
 | TUN mode stopped | TUN could not start or went down | On |
+| Chosen network disconnected | The outgoing network picked in Settings → Connection went away; V2Mac went back to Automatic | On |
 | Subscription expiring | 3 days and 1 day before, and on expiry | On |
 | Traffic running out | 80%, 95% and 100% of the quota | On |
 | Automatic update failed | A scheduled subscription update fails | Off |
