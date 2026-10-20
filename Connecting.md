@@ -55,7 +55,7 @@ Settings → Connection → **Automatically select a working server** (off by de
 
 - On connect, V2Mac tests the active server's group and picks the lowest real delay.
 - Every 30 seconds it checks the connection through the proxy. After two failures it tests the group again and moves to the first server that answers, in group order.
-- Every 3 minutes it moves to a faster server only if that one is at least 100 ms and 25% faster.
+- Every 3 minutes it moves to a faster server only if that one is at least 100 ms and 25% faster. In Low Power Mode it skips this and switches only away from a failing or slow server.
 - Optional **switch conditions**: delay over a limit (default 1000 ms) twice in a row, or download under a floor (default 100 KB/s) for some minutes (default 2) while traffic is flowing.
 - A server you pick by hand stays until it fails.
 
