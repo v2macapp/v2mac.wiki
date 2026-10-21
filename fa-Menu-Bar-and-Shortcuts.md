@@ -45,12 +45,17 @@ V2Mac این کارها را به برنامهٔ Shortcuts، Spotlight و Siri �
 - Connect · Disconnect · Turn Connection On or Off
 - Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
 - Get Connection Status (یک خط متن برمی‌گرداند)
+- Connect to Server · Connect to Fastest Server · Test Server Delay (سرورهایی را که پاسخ دادند، از سریع‌ترین، برمی‌گرداند) · Update Subscriptions · Get Exit IP Address
 
-در برنامهٔ Shortcuts می‌توانید به هر کدام یک میان‌بر صفحه‌کلید بدهید که در همهٔ برنامه‌ها کار کند.
+در برنامهٔ Shortcuts می‌توانید به هر کدام یک میان‌بر صفحه‌کلید بدهید که در همهٔ برنامه‌ها کار کند، یا آن را از یک خودکارسازی اجرا کنید (مثلاً هنگام وصل شدن به یک Wi-Fi). Siri نام سرورهای شما را می‌شناسد: «Connect V2Mac to Frankfurt 2». سرورهای شما در جست‌وجوی Spotlight هم دیده می‌شوند؛ انتخاب یکی، V2Mac را با همان سرور انتخاب‌شده باز می‌کند.
 
 ## Control Center
 
 کنترل **V2Mac** را به Control Center یا نوار منو اضافه کنید (System Settings → Control Center). وقتی V2Mac وصل است روشن است. روشن کردنش وقتی V2Mac اجرا نیست، V2Mac را بدون باز کردن پنجره اجرا و وصل می‌کند.
+
+## ویجت
+
+ویجت **V2Mac** را به دسکتاپ یا Notification Center اضافه کنید (راست‌کلیک روی دسکتاپ → Edit Widgets). نشان می‌دهد V2Mac وصل است یا نه، کدام سرور، و ترافیک از کجا خارج می‌شود؛ دکمهٔ روشن/خاموش آن وصل یا قطع می‌کند.
 
 ## لینک‌ها
 

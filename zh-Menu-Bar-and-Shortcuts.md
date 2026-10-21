@@ -43,12 +43,17 @@ V2Mac 为快捷指令、Spotlight 和 Siri 提供以下操作：
 - Connect · Disconnect · Turn Connection On or Off
 - Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
 - Get Connection Status（返回一行文字）
+- Connect to Server · Connect to Fastest Server · Test Server Delay（按从快到慢返回有响应的服务器）· Update Subscriptions · Get Exit IP Address
 
-在快捷指令 App 中可为任一操作设置全局键盘快捷键。
+在快捷指令 App 中可为任一操作设置全局键盘快捷键，或在自动化中运行（例如加入某个 Wi-Fi 时）。Siri 认识你的服务器名称：“Connect V2Mac to Frankfurt 2”。你的服务器也会出现在 Spotlight 搜索中，选中后会打开 V2Mac 并选中该服务器。
 
 ## 控制中心
 
 将 **V2Mac** 控件添加到控制中心或菜单栏（系统设置 → 控制中心）。V2Mac 连接时它为开启状态。V2Mac 未运行时打开它，会启动 V2Mac 并连接，不打开窗口。
+
+## 小组件
+
+将 **V2Mac** 小组件添加到桌面或通知中心（右键点按桌面 → 编辑小组件）。它显示 V2Mac 是否已连接、当前服务器和流量出口，电源按钮可连接或断开。
 
 ## 链接
 

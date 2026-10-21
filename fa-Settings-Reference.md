@@ -18,6 +18,7 @@
 | Check for app updates | روشن |
 | Privileged helper: وضعیت، Enable Helper…، Open Login Items، Remove Helper | ثبت‌نشده |
 | Store secrets in Apple Keychain | خاموش (فایل محلی رمزنگاری‌شده) |
+| Ask for Touch ID before sharing servers | خاموش |
 | Backup: Export Backup…، Restore Backup… | — |
 
 ## Proxy
@@ -115,7 +116,7 @@ Settings → General → **Export Backup…** یک فایل `.v2m` با اشتر
 
 ## اطلاعات محرمانه
 
-رمز پراکسی و دستگاه WARP رمزنگاری‌شده (AES-GCM) در یک فایل محلی با کلید خودش ذخیره می‌شوند که فقط شما می‌توانید بخوانید. می‌توانید آن‌ها را به Keychain مک منتقل کنید (General → Store secrets in Apple Keychain)؛ ممکن است macOS رمز ورود بخواهد. V2Mac هرگز رمز مدیر شما را ذخیره نمی‌کند.
+رمز پراکسی و دستگاه WARP رمزنگاری‌شده (AES-GCM) در یک فایل محلی با کلید خودش ذخیره می‌شوند که فقط شما می‌توانید بخوانید. می‌توانید آن‌ها را به Keychain مک منتقل کنید (General → Store secrets in Apple Keychain)؛ ممکن است macOS رمز ورود بخواهد. V2Mac هرگز رمز مدیر شما را ذخیره نمی‌کند. با روشن بودن **Ask for Touch ID before sharing servers**، کپی پیوند اشتراک، نمایش کد QR و برون‌بری پشتیبان ابتدا Touch ID (یا رمز ورود) می‌خواهند؛ هر تأیید تا یک دقیقه کافی است.
 
 ## فایل‌ها روی دیسک
 

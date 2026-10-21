@@ -39,7 +39,7 @@ Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="ویرایشگر قوانین، نمای ساده" width="720"></p>
 
-- **Simple:** برای هر برنامه یا میزبان یک ردیف با منوی Proxy / Direct / Block. **Apps** و **Hosts** گروه‌های ذخیره‌شده را مدیریت می‌کنند؛ **Discovered** برنامه‌ها و میزبان‌های تازه در ترافیک را جمع می‌کند تا با یک کلیک مسیریابی شوند؛ چند ردیف را برای تغییر گروهی انتخاب کنید؛ **Add…** برنامهٔ نصب‌شده یا دامنه اضافه می‌کند. تغییرات خودکار ذخیره می‌شوند.
+- **Simple:** برای هر برنامه یا میزبان یک ردیف با منوی Proxy / Direct / Block. **Apps** و **Hosts** گروه‌های ذخیره‌شده را مدیریت می‌کنند؛ **Discovered** برنامه‌ها و میزبان‌های تازه در ترافیک را جمع می‌کند تا با یک کلیک مسیریابی شوند؛ چند ردیف را برای تغییر گروهی انتخاب کنید؛ **Add…** برنامهٔ نصب‌شده یا دامنه اضافه می‌کند؛ روی مکی که Apple Intelligence دارد، سایت‌ها را توصیف کنید («Netflix و YouTube») تا **Suggest Domains** دامنه‌هایشان را، روی همین مک، پیشنهاد دهد. پیش از افزودن فهرست را بررسی کنید: ممکن است نادرست یا ناقص باشد. تغییرات خودکار ذخیره می‌شوند.
 - **Advanced:** فهرست مرتب قوانین با **Add Rule**، **Rule Builder**، **Import Rules** و کلید **Block QUIC**. روی **Apply** بزنید؛ اتصال فعال دوباره راه می‌افتد.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="ویرایشگر قوانین، نمای پیشرفته" width="720"></p>

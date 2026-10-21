@@ -37,7 +37,7 @@ Settings → Routing → **Traffic that matches no rule** может перео�
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="Редактор правил, простой вид" width="720"></p>
 
-- **Simple:** по строке на приложение или хост с меню Proxy / Direct / Block. **Apps** и **Hosts** управляют сохранёнными группами; **Discovered** собирает новые приложения и хосты из трафика, готовые к маршрутизации одним щелчком; выделите несколько строк для массового изменения; **Add…** добавляет установленные приложения или домены. Изменения сохраняются сами.
+- **Simple:** по строке на приложение или хост с меню Proxy / Direct / Block. **Apps** и **Hosts** управляют сохранёнными группами; **Discovered** собирает новые приложения и хосты из трафика, готовые к маршрутизации одним щелчком; выделите несколько строк для массового изменения; **Add…** добавляет установленные приложения или домены; на Mac с Apple Intelligence опишите сайты («Netflix и YouTube»), и **Suggest Domains** подставит их домены, определённые прямо на Mac. Проверьте список перед добавлением: он может быть неточным или неполным. Изменения сохраняются сами.
 - **Advanced:** упорядоченный список правил с **Add Rule**, **Rule Builder**, **Import Rules** и переключателем **Block QUIC**. Нажмите **Apply**; работающее подключение перезапустится.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="Редактор правил, расширенный вид" width="720"></p>

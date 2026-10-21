@@ -43,12 +43,17 @@ V2Mac adds these actions to the Shortcuts app, Spotlight and Siri:
 - Connect · Disconnect · Turn Connection On or Off
 - Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
 - Get Connection Status (returns a line of text)
+- Connect to Server · Connect to Fastest Server · Test Server Delay (returns the servers that answered, fastest first) · Update Subscriptions · Get Exit IP Address
 
-In the Shortcuts app you can give any of them a keyboard shortcut that works in every app.
+In the Shortcuts app you can give any of them a keyboard shortcut that works in every app, or run them from an automation (for example when you join a Wi-Fi network). Siri knows your server names: "Connect V2Mac to Frankfurt 2". Your servers also show up in Spotlight search; picking one opens V2Mac with that server selected.
 
 ## Control Center
 
 Add the **V2Mac** control to Control Center or the menu bar (System Settings → Control Center). It is on while V2Mac is connected. Turning it on while V2Mac is not running starts V2Mac and connects without opening a window.
+
+## Widget
+
+Add the **V2Mac** widget to the desktop or Notification Center (right-click the desktop → Edit Widgets). It shows whether V2Mac is connected, the server and where traffic comes out, and its power button connects or disconnects.
 
 ## Links
 

@@ -16,6 +16,7 @@ Open with ⌘, or **Settings…** in the menu bar panel. Changing the port, LAN 
 | Check for app updates | On |
 | Privileged helper: status, Enable Helper…, Open Login Items, Remove Helper | Not registered |
 | Store secrets in Apple Keychain | Off (encrypted local file) |
+| Ask for Touch ID before sharing servers | Off |
 | Backup: Export Backup…, Restore Backup… | — |
 
 ## Proxy
@@ -113,7 +114,7 @@ Settings → General → **Export Backup…** writes a `.v2m` file with your sub
 
 ## Secrets
 
-The proxy password and the WARP device are stored encrypted (AES-GCM) in a local file with its own key, readable only by you. You can move them to the macOS Keychain instead (General → Store secrets in Apple Keychain); macOS may then ask for your login password. V2Mac never stores your administrator password.
+The proxy password and the WARP device are stored encrypted (AES-GCM) in a local file with its own key, readable only by you. You can move them to the macOS Keychain instead (General → Store secrets in Apple Keychain); macOS may then ask for your login password. V2Mac never stores your administrator password. With **Ask for Touch ID before sharing servers** on, copying a share link, showing its QR code and exporting a backup need Touch ID (or your login password) first; one check covers the next minute.
 
 ## Files on disk
 

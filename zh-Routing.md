@@ -37,7 +37,7 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="规则编辑器简单视图" width="720"></p>
 
-- **Simple：** 每个应用或主机一行，带 Proxy / Direct / Block 菜单。**Apps** 和 **Hosts** 管理已保存的分组；**Discovered** 收集流量中新出现的应用和主机，一键即可设置路由；可多选批量修改；**Add…** 选择已安装应用或添加域名。修改自动保存。
+- **Simple：** 每个应用或主机一行，带 Proxy / Direct / Block 菜单。**Apps** 和 **Hosts** 管理已保存的分组；**Discovered** 收集流量中新出现的应用和主机，一键即可设置路由；可多选批量修改；**Add…** 选择已安装应用或添加域名；在支持 Apple Intelligence 的 Mac 上，描述网站（“Netflix 和 YouTube”），**Suggest Domains** 会在本机推断并填入它们使用的域名。添加前请检查：列表可能有误或不完整。修改自动保存。
 - **Advanced：** 有序规则列表，带 **Add Rule**、**Rule Builder**、**Import Rules** 和 **Block QUIC** 开关。点击 **Apply**，运行中的连接会重启。
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="规则编辑器高级视图" width="720"></p>

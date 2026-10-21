@@ -16,6 +16,7 @@
 | Check for app updates | 开 |
 | Privileged helper：状态、Enable Helper…、Open Login Items、Remove Helper | 未注册 |
 | Store secrets in Apple Keychain | 关（本地加密文件） |
+| Ask for Touch ID before sharing servers | 关 |
 | Backup：Export Backup…、Restore Backup… | — |
 
 ## Proxy
@@ -113,7 +114,7 @@ Settings → General → **Export Backup…** 生成包含订阅、服务器、�
 
 ## 敏感信息
 
-代理密码和 WARP 设备以 AES-GCM 加密保存在本地文件中，密钥单独存放，仅你可读。也可改存到 macOS 钥匙串（General → Store secrets in Apple Keychain），macOS 可能会要求登录密码。V2Mac 从不保存管理员密码。
+代理密码和 WARP 设备以 AES-GCM 加密保存在本地文件中，密钥单独存放，仅你可读。也可改存到 macOS 钥匙串（General → Store secrets in Apple Keychain），macOS 可能会要求登录密码。V2Mac 从不保存管理员密码。开启 **Ask for Touch ID before sharing servers** 后，复制分享链接、显示二维码和导出备份前需先通过 Touch ID（或登录密码）；一次验证在一分钟内有效。
 
 ## 磁盘文件
 

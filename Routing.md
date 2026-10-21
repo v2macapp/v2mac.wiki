@@ -37,7 +37,7 @@ So a Proxy rule beats a bypassed country, and a Direct rule above a broad Proxy 
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="Rule Editor, Simple view" width="720"></p>
 
-- **Simple:** one row per app or host with a Proxy / Direct / Block menu. **Apps** and **Hosts** manage saved groups; **Discovered** collects new apps and hosts seen in your traffic, ready to route with one click; select several rows for a bulk change; **Add…** picks installed apps or adds domains. Changes save automatically.
+- **Simple:** one row per app or host with a Proxy / Direct / Block menu. **Apps** and **Hosts** manage saved groups; **Discovered** collects new apps and hosts seen in your traffic, ready to route with one click; select several rows for a bulk change; **Add…** picks installed apps or adds domains; on a Mac with Apple Intelligence, describe the sites ("Netflix and YouTube") and **Suggest Domains** fills in the domains they use, worked out on the Mac. Check the list before adding: it can be wrong or incomplete. Changes save automatically.
 - **Advanced:** the ordered rule list with **Add Rule**, **Rule Builder**, **Import Rules** and the **Block QUIC** switch. Click **Apply**; a running connection restarts.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="Rule Editor, Advanced view" width="720"></p>

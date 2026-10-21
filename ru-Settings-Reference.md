@@ -16,6 +16,7 @@
 | Check for app updates | Вкл |
 | Privileged helper: статус, Enable Helper…, Open Login Items, Remove Helper | Не зарегистрирован |
 | Store secrets in Apple Keychain | Выкл (зашифрованный локальный файл) |
+| Ask for Touch ID before sharing servers | Выкл |
 | Backup: Export Backup…, Restore Backup… | — |
 
 ## Proxy
@@ -113,7 +114,7 @@ Settings → General → **Export Backup…** создаёт файл `.v2m` с 
 
 ## Секреты
 
-Пароль прокси и устройство WARP хранятся зашифрованными (AES-GCM) в локальном файле с отдельным ключом, доступном только вам. Их можно перенести в Связку ключей macOS (General → Store secrets in Apple Keychain); macOS может запросить пароль входа. V2Mac никогда не хранит пароль администратора.
+Пароль прокси и устройство WARP хранятся зашифрованными (AES-GCM) в локальном файле с отдельным ключом, доступном только вам. Их можно перенести в Связку ключей macOS (General → Store secrets in Apple Keychain); macOS может запросить пароль входа. V2Mac никогда не хранит пароль администратора. Если включено **Ask for Touch ID before sharing servers**, копирование ссылки, показ QR-кода и экспорт резервной копии сначала требуют Touch ID (или пароль входа); одна проверка действует минуту.
 
 ## Файлы на диске
 
