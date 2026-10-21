@@ -69,7 +69,6 @@ Each kind has its own switch in Settings → Notifications.
 | Automatic update failed | A scheduled subscription update fails | Off |
 | Servers added or removed | A scheduled update changed the list | Off |
 | V2Mac update available | A new release is found | On |
-| Xray core update available | A new core is found | Off |
 | Delay test finished | A test ends while V2Mac is in the background | Off |
 
 Connection, TUN and test notifications show no banner while a V2Mac window is in front.
