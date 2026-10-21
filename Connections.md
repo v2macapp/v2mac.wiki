@@ -10,11 +10,13 @@ App (icon and name) · target `host:port` · time open (green dot) or duration �
 
 ## Tools
 
-- **Group by:** No grouping, By Host or By Application. Related domains and apps from the same vendor share a row; groups show counts and total traffic.
+- **Group by** (in the filter menu, under the route filter): No grouping, By Host or By Application. Related domains and apps from the same vendor share a row; groups show counts and total traffic.
 - **Filter:** All / Open, and All / Proxy / Direct / Block; search apps and targets.
 - **Colours:** orange **App's proxy setting** for apps that use V2Mac's port by their own setting; purple **Config fallback** for traffic routed by an imported config's own rules.
 - **Event log** at the bottom: each connection as it opens and closes.
-- **Right-click** a connection: go to the rule (or server config) behind it, or add a rule for that app or host.
+- **Right-click** a connection: open the app or show it (or a command-line tool's exact file) in Finder; open the site in the browser (web ports); route the app or the host through Proxy, Direct or Block; go to the rule (or server config) behind it.
+  - **Details** lists everything known about it (IP address, open and close times, bytes, route and rule, inbound and outbound, source port, process, PID, paths); choosing a line copies it.
+  - **Copy** copies the target, host, IP address, paths, PID, or all details as text. With several rows selected: copy their targets or details.
 - **Clear** removes closed rows and the log.
 
 ## Map
