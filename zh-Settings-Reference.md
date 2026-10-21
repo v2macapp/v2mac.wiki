@@ -2,6 +2,8 @@
 
 按 ⌘, 或在菜单栏面板中点击 **Settings…** 打开。连接时修改端口、局域网访问、凭据、路由模式、日志级别、分片、噪声或 DNS 会重启连接。
 
+每个标签页底部都有 **Reset to Defaults…**，General 还有 **Reset All Settings…**，两者都会先询问。服务器、订阅、规则、地区包、TUN 开关、WARP 账户、语言、钥匙串和 Touch ID 选项以及登录时启动都会保留；重置 Proxy 还会删除代理用户名和密码并关闭系统代理，重置 Connection 会关闭终止开关。
+
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="所有设置标签页一览" width="560"></p>
 
 ## General

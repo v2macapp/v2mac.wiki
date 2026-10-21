@@ -2,6 +2,8 @@
 
 Open with ⌘, or **Settings…** in the menu bar panel. Changing the port, LAN access, credentials, routing mode, log level, fragment, noise or DNS while connected restarts the connection.
 
+Each tab ends with **Reset to Defaults…**, and General also has **Reset All Settings…**. Both ask first. Your servers, subscriptions, rules, region packs, the TUN switch, WARP account, language, Keychain and Touch ID choices and Launch at login are kept; resetting Proxy also removes the proxy username and password and turns the system proxy off, and resetting Connection turns the kill switch off.
+
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="Tour of all settings tabs" width="560"></p>
 
 ## General
