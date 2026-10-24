@@ -31,14 +31,19 @@ Open the **⋯** menu of a mini VM, then **Add App** and pick an app from the st
 
 - **Use the clipboard**
 - **Read and write this mini VM's Shared folder**
-- **Use the SSH keys in your Mac's ssh-agent while it is open**
+- **Use the SSH keys in your Mac's ssh-agent, after asking you**
+- **Play sound, after asking you**
+- **Use the microphone, after asking you**
 
 Choose **Allow and Install**, **Install Without These** or **Cancel**.
+
+The last three are asked again when the app uses them: the first time an open app plays sound, opens the microphone or uses your SSH keys, V2Mac asks **Allow**, **Don't Allow** or **Always Allow**. **Allow** holds until the app is closed. Until you answer, the app waits; if you don't allow it, it gets nothing.
 
 Each installed app appears as a Mac app in `~/Applications/V2Mac Sandbox`, named "App — Mini VM", with an icon in the mini VM's colour. Window apps open in their own Mac window; terminal apps open in Terminal.
 
 Right-click an app in the Sandbox window for:
 
+- **Permissions**: for sound, the microphone and SSH keys, choose **Ask**, **Always Allow** or **Don't Allow**.
 - **Verify Installation…**: where it came from (repository and commit), its permissions, and whether its files are unchanged since it was published. "Verified" means unchanged, not "safe".
 - **Update to …** when the store has a newer version.
 - **Remove**.
@@ -56,6 +61,7 @@ The **⋯** menu of each mini VM also has:
 
 ## Settings → Sandbox
 
+- **Version**: the installed sandbox. When an update of V2Mac needs a newer sandbox, an update button appears beside **Sandbox** in the sidebar (with a notification and a card in the menu bar), and **Update Now** downloads it. Your mini VMs and their data stay; open sandbox apps close first.
 - **Memory limit**: the most memory the sandbox may use while it runs. A new limit applies from its next start.
 - **Disk space used**, and **Remove Sandbox…**, which deletes the sandbox, every mini VM with its data, and the sandbox apps. You can download it again later.
 
