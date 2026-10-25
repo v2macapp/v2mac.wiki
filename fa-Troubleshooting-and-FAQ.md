@@ -38,7 +38,7 @@ DMG نوتاریز نشده. در System Settings → Privacy & Security روی 
 مسیر دیگر را امتحان کنید (**Update via Proxy** هنگام اتصال). اشتراک‌های Clash YAML و سینگ‌باکس کار می‌کنند؛ اگر یکی بگوید سروری ندارد، سرورهایش از نوعی هستند که V2Mac نمی‌تواند استفاده کند (TUIC، WireGuard).
 
 **گزارش مشکل**
-یک [issue](https://github.com/LordVersA/v2mac/issues/new) با نسخهٔ macOS، نسخهٔ V2Mac (Settings → About) و لاگ (Copy All در پنل لاگ) باز کنید. اول آدرس سرورها و کلیدها را پاک کنید.
+یک [issue](https://github.com/LordVersA/v2mac/issues/new?template=bug_report.md) با نسخهٔ macOS، نسخهٔ V2Mac (Settings → About) و لاگ (Copy All در پنل لاگ) باز کنید. اول آدرس سرورها و کلیدها را پاک کنید. اگر V2Mac کرش کرد، جدیدترین فایل `.ips` مربوط به V2Mac یا xray را هم از Settings → General → **Show Crash Reports** پیوست کنید.
 
 ## پرسش‌های رایج
 

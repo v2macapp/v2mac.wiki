@@ -36,7 +36,7 @@ Ad-hoc сборки (DMG, Homebrew) спрашивают раз за сеанс 
 Попробуйте другой маршрут (**Update via Proxy** при подключении). Подписки Clash YAML и sing-box работают; если подписка сообщает, что серверов нет, её серверы относятся к типу, который V2Mac не может использовать (TUIC, WireGuard).
 
 **Сообщить об ошибке**
-Создайте [issue](https://github.com/LordVersA/v2mac/issues/new) с версией macOS, версией V2Mac (Settings → About) и журналом (Copy All в панели журнала). Сначала удалите адреса серверов и ключи.
+Создайте [issue](https://github.com/LordVersA/v2mac/issues/new?template=bug_report.md) с версией macOS, версией V2Mac (Settings → About) и журналом (Copy All в панели журнала). Сначала удалите адреса серверов и ключи. Если V2Mac упал, приложите также самый новый файл `.ips` от V2Mac или xray из Settings → General → **Show Crash Reports**.
 
 ## FAQ
 

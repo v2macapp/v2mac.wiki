@@ -36,7 +36,7 @@ Ad-hoc builds (DMG, Homebrew) ask once per app session. Apple-signed builds use 
 Try the other route (**Update via Proxy** while connected). Clash YAML and sing-box subscriptions work; if one reports no servers, its servers are of a kind V2Mac cannot use (TUIC, WireGuard).
 
 **Reporting a bug**
-Open an [issue](https://github.com/LordVersA/v2mac/issues/new) with your macOS version, V2Mac version (Settings → About) and the log (Copy All in the log panel). Remove server addresses and keys first.
+Open an [issue](https://github.com/LordVersA/v2mac/issues/new?template=bug_report.md) with your macOS version, V2Mac version (Settings → About) and the log (Copy All in the log panel). Remove server addresses and keys first. If V2Mac crashed, also attach the newest V2Mac or xray `.ips` file from Settings → General → **Show Crash Reports**.
 
 ## FAQ
 
