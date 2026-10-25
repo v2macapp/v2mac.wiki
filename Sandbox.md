@@ -61,7 +61,7 @@ The **⋯** menu of each mini VM also has:
 
 ## Settings → Sandbox
 
-- **Version**: the installed sandbox. When an update of V2Mac needs a newer sandbox, an update button appears beside **Sandbox** in the sidebar (with a notification and a card in the menu bar), and **Update Now** downloads it. Your mini VMs and their data stay; open sandbox apps close first.
+- **Version**: the installed sandbox. When an update of V2Mac needs a newer sandbox, an update button appears beside **Sandbox** in the sidebar (with a notification and a card in the menu bar), and **Update Now** downloads it. Your mini VMs and their data stay; open sandbox apps close first. An update downloads only what changed, usually a few megabytes; a part that fails its check is downloaded in full.
 - **Memory limit**: the most memory the sandbox may use while it runs. A new limit applies from its next start.
 - **Disk space used**, and **Remove Sandbox…**, which deletes the sandbox, every mini VM with its data, and the sandbox apps. You can download it again later.
 
