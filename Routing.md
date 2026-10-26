@@ -137,3 +137,14 @@ Imported rules go after your own, so existing rules keep priority. Afterwards ev
 ## Full JSON configs
 
 For a full Xray config, V2Mac's rules and mode run first, then the config's own routing as fallback (purple **Config fallback** in Connections).
+# Command line
+
+V2Mac includes a signed `v2mac` command for agents and terminal workflows. Install it from **Settings → About**; Homebrew users get the same embedded executable automatically. It supports status/connect/disconnect and complete rule, profile, import, template, Tidy Up and built-in management.
+
+Use `v2mac rules list --json` to obtain the current `revision`, then pass `--revision` with every write. Add `--dry-run` to validate and preview without saving or reconnecting. Commands talk to the running app and never edit preferences directly; stale revisions and unapplied Rules-window drafts fail safely.
+
+```sh
+v2mac status --json
+v2mac rules list --json
+v2mac rules export > rules.json
+```

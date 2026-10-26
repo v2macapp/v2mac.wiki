@@ -137,3 +137,6 @@ V2Mac 可以读取其他应用的规则，迁移时无需重新输入：Proxifie
 ## 完整 JSON 配置
 
 对完整 Xray 配置，先执行 V2Mac 的规则和模式，再以配置自身路由兜底（在 Connections 中显示紫色 **Config fallback**）。
+# 命令行
+
+V2Mac 内置了供代理和终端使用的签名 `v2mac` 命令。请在 **Settings → About** 中安装；Homebrew 使用同一个内置文件。先运行 `v2mac rules list --json` 获取 `revision`，每次写入时都要传回。`--dry-run` 可在不保存、不重新连接的情况下验证更改。CLI 不会直接编辑偏好设置；过期 revision 或未应用的草稿会安全失败。
