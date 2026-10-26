@@ -39,7 +39,7 @@
 | Режим: Global, Bypass regions, Direct, Rules Only | Global |
 | Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
 | Региональные пакеты: включение, Update Now, интервал | Не включены |
-| Open Rule Editor… (свои правила, Block QUIC, Rule Builder, импорт правил) | — |
+| Open Rules… (ваши правила, Block QUIC, Everything else, импорт правил) | — |
 
 См. [Маршрутизация](ru-Routing).
 

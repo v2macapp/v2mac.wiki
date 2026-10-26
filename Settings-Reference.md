@@ -39,7 +39,7 @@ Each tab ends with **Reset to Defaults…**, and General also has **Reset All Se
 | Mode: Global, Bypass regions, Direct, Rules Only | Global |
 | Traffic that matches no rule: Follow mode, Proxy, Direct, Block | Follow mode |
 | Region packs: enable, Update Now, auto-update interval | None enabled |
-| Open Rule Editor… (custom rules, Block QUIC, Rule Builder, rule import) | — |
+| Open Rules… (your rules, Block QUIC, Everything else, rule import) | — |
 
 See [Routing](Routing).
 

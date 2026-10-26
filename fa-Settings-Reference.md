@@ -41,7 +41,7 @@
 | حالت: Global، Bypass regions، Direct، Rules Only | Global |
 | Traffic that matches no rule: Follow mode، Proxy، Direct، Block | Follow mode |
 | بسته‌های منطقه‌ای: فعال‌سازی، Update Now، بازهٔ به‌روزرسانی | هیچ |
-| Open Rule Editor… (قوانین سفارشی، Block QUIC، Rule Builder، وارد کردن قوانین) | — |
+| Open Rules… (قوانین شما، Block QUIC، Everything else، وارد کردن قوانین) | — |
 
 [مسیریابی](fa-Routing) را ببینید.
 

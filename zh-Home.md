@@ -11,7 +11,7 @@ V2Mac 是一款免费开源的 [Xray-core](https://github.com/XTLS/Xray-core) �
 1. [安装](zh-Installation)：系统要求、Homebrew、DMG、首次启动
 2. [服务器与订阅](zh-Servers-and-Subscriptions)：添加、更新、编辑、收藏、延迟测试
 3. [连接](zh-Connecting)：代理地址、TUN 模式、系统代理、Kill Switch、出口检测、自动选择服务器、WARP
-4. [路由](zh-Routing)：路由模式、自定义规则、按应用分流、Rule Builder、导入 Proxifier
+4. [路由](zh-Routing)：路由模式、自定义规则、按应用分流、Via 服务器、导入 Proxifier
 5. [连接列表](zh-Connections)：实时请求列表和地图
 6. [菜单栏与快捷方式](zh-Menu-Bar-and-Shortcuts)：菜单栏面板、键盘、快捷指令、Siri、控制中心、通知
 7. [设置参考](zh-Settings-Reference)：所有设置及默认值、备份、磁盘文件、隐私

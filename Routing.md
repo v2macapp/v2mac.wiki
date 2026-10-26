@@ -21,28 +21,43 @@ Bypass regions needs at least one region pack. Enable it in Settings → Routing
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/routing-settings.png" alt="Routing settings with Bypass Iran" width="560"></p>
 
-## Custom rules
+## Rules
 
-Open the **Rule Editor** (glass button at the foot of the sidebar) or with **Open Rule Editor…** in Settings → Routing. Each rule has a name, an on/off switch, an action (Proxy, Direct, Block), the apps it applies to and the hosts it matches. A rule with both apps and hosts needs both to match; an empty field matches everything.
+### The Rules window
 
-### How rules are checked
+Open **Rules** from the glass button at the foot of the sidebar, with **Open Rules…** in **Settings → Routing**, from a connection in **Connections**, or from the menu bar. The list on the left is checked from the top, and the first rule that matches decides where the traffic goes:
 
-1. Block QUIC, when on; then local names (`localhost`, `*.local`, `*.test`, …) and the local network go direct.
-2. Your rules, from the top down. **The first match wins.** Drag to reorder.
-3. The routing mode.
+1. **Before your rules:** Local network (this Mac, the LAN and names such as `printer.local` always go direct), **Block QUIC** (a switch), and Apps using the proxy port (set in Settings → Proxy).
+2. **My rules**, in your order. Drag to reorder; each has a switch.
+3. **After your rules:** the routing mode's own rules, then **Everything else** (follow the mode, Proxy, Direct or Block).
 
-So a Proxy rule beats a bypassed country, and a Direct rule above a broad Proxy rule wins over it.
+Every change is a draft: the changed rules get a dot, ⌘Z undoes, and **Apply** (⌘S) saves and restarts a running connection once. Closing the window with changes asks first.
 
-### Simple and Advanced editor
+### A rule
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-simple.png" alt="Rule Editor, Simple view" width="720"></p>
+- **Send to:** **Proxy** (the server you are connected to), **Via** a server or a group (the group's fastest server that answers), **Direct** or **Block**.
+- **Matches any of:** apps, domains, exact names, keywords, addresses and ranges, countries and service lists. Type in the one field and pick from the suggestions (installed apps, services with their sizes, countries), paste many lines at once, or click **Browse…** for an app checklist, service tiles and the world map. Right-click a site to read it as an exact name, a keyword or a regular expression. Click an app to see what it matches on this Mac.
+- **Only when** (optional): ports (`443`, `8000-8100`), TCP or UDP, the protocol (TLS, HTTP, QUIC, BitTorrent) and apps. Every item must also meet these. For example, a rule with `*.example.com` and "Only when: Safari" matches only Safari's traffic to that site.
 
-- **Simple:** one row per app or host with a Proxy / Direct / Block menu. **Apps** and **Hosts** manage saved groups; **Discovered** collects new apps and hosts seen in your traffic, ready to route with one click; select several rows for a bulk change; **Add…** picks installed apps or adds domains; on a Mac with Apple Intelligence, describe the sites ("Netflix and YouTube") and **Suggest Domains** fills in the domains they use, worked out on the Mac. Check the list before adding: it can be wrong or incomplete. Changes save automatically.
-- **Advanced:** the ordered rule list with **Add Rule**, **Rule Builder**, **Import Rules** and the **Block QUIC** switch. Click **Apply**; a running connection restarts.
+A rule with only "Only when" and no items matches all such traffic: "UDP, BitTorrent → Direct" sends torrents direct.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-editor-advanced.png" alt="Rule Editor, Advanced view" width="720"></p>
+**New Rule ▾** starts from a template: AI services, developer tools, Apple services, social and chat, streaming, region sites direct, torrents direct, ads and trackers.
 
-**Rule profiles:** keep several named rule sets (home, work, travel) and switch from the toolbar.
+### Via another server
+
+**Via** sends a rule's traffic through a different server than the one you are connected to, for example AI sites through a server in another country. Pick a server, or a group to use its fastest server that answers (checked every 30 seconds, and the next one takes over when it fails).
+
+When none of its servers answers, the rule's traffic **fails** by default, so it never leaves another way. Turn on **If its servers fail, use the current server** to fall back instead. The rule shows how many servers answer, and the menu bar warns when none does.
+
+### Where does it go?
+
+Type a site, a link, an address or an app name in the search field. Above the list V2Mac answers where it goes and why, such as "api.github.com → Proxy, by Developer (#8), matched geosite:github", working from your rules as they are now, applied or not.
+
+**Discovered** lists apps and sites seen while the Rules or Connections window is open that no rule covers. Add one to a rule with **Add to**, drag it onto a rule, or **Ignore** it. A site is offered as its whole domain (`github.com` for `api.github.com`).
+
+**Tidy Up…** (in the ⋯ menu) suggests merging rules that do the same thing, dropping rules an earlier one already covers, and removing repeated entries. Pick the ones you want; nothing changes until you Apply.
+
+In **Connections**, right-click a row for **Add App to Rule**, **Add Host to Rule** and **Show Rule**. The menu bar panel shows the app in front, where it goes and **Add to Rule**. Shortcuts has an **Add to Rule** action.
 
 ### Apps
 
@@ -70,25 +85,27 @@ Separate entries with new lines, commas, spaces or `;`. Lines starting with `#`,
 | `0.0.0.0 ads.example.com` | hosts file lines |
 | `\|\|ads.example.com^` | Adblock domain lines |
 
-Anything that is not a rule is listed under the editor and skipped. A `geosite:` list that does not exist stops the core; the log names it.
+Anything not understood shows as a red token and is skipped. A `geosite:` list that does not exist stops the core; the log names it.
 
 ### Import from other apps
 
 V2Mac reads the rules of other apps, so you can move over without retyping them: Proxifier (`.ppx`), Clash / Mihomo (`.yaml`), sing-box (`.json`), v2rayN / v2rayNG / Xray rule exports (`.json`) and Shadowrocket / Surge (`.conf`). The format is recognised by itself.
 
-1. Open the Rule Editor and click **Import…** (Simple view) or **Import Rules…** (Advanced view).
+1. In the Rules window, choose **Import…** in the ⋯ menu.
 2. Pick the file.
 3. Check the review and click **Import**. Nothing changes before that.
 
 <p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Import Proxifier profile review: five rules, one skipped rule and Block QUIC" width="720"></p>
 
+**Export** (⋯ menu) writes all or the selected rules. The **profile menu** keeps several named rule sets (home, work, travel).
+
 #### Clash, Shadowrocket and Surge
 
-Each `TYPE,value,POLICY` line becomes part of a rule: `DIRECT` → **Direct**, `REJECT` → **Block**, any other policy (a proxy group) → **Proxy**. Lines in a row with the same policy become one rule named after it. `DOMAIN`, `DOMAIN-SUFFIX`, `DOMAIN-KEYWORD`, `DOMAIN-REGEX`, `IP-CIDR`, `GEOIP`, `GEOSITE` and `PROCESS-NAME` are read; `MATCH` / `FINAL` is left to the routing mode. `RULE-SET`, `AND`/`OR` and port rules are skipped and named in the review.
+Each `TYPE,value,POLICY` line becomes part of a rule: `DIRECT` → **Direct**, `REJECT` → **Block**, any other policy (a proxy group) → **Proxy**. Lines in a row with the same policy become one rule named after it. `DOMAIN`, `DOMAIN-SUFFIX`, `DOMAIN-KEYWORD`, `DOMAIN-REGEX`, `IP-CIDR`, `GEOIP`, `GEOSITE` and `PROCESS-NAME` are read; `MATCH` / `FINAL` is left to the routing mode. `DST-PORT`, `NETWORK` and `AND` of plain conditions become **Only when**; `RULE-SET`, `OR` and `NOT` are skipped and named in the review.
 
 #### sing-box and v2rayN
 
-Each route rule becomes one rule; its outbound decides the action (`direct`, `block`/`reject`, anything else is **Proxy**). v2rayN keeps each rule's name and on/off state. Rules that also limit a port, a network or the inbound are skipped rather than imported wider than they were, and so are rule sets.
+Each route rule becomes one rule; its outbound decides the action (`direct`, `block`/`reject`, anything else is **Proxy**). v2rayN keeps each rule's name and on/off state. Port, port range, network and protocol become **Only when**; rules that limit the inbound are skipped rather than imported wider than they were, and so are rule sets.
 
 #### Proxifier
 
@@ -100,37 +117,12 @@ Each route rule becomes one rule; its outbound decides the action (`direct`, `bl
 | Rule to another proxy or a chain | skipped and named in orange |
 | Applications field | the rule's apps (`"App.app"`, bundle ids, `*pattern*`, process names) |
 | Target hosts (`*.example.com`, ranges like `10.0.0.0-10.255.255.255`) | the rule's hosts |
+| Target ports | **Only when** ports |
 | Block UDP 443 option | **Block QUIC** turned on |
 
 Imported rules go after your own, so existing rules keep priority. Afterwards everything is an ordinary V2Mac rule you can edit, reorder or turn off.
 
 **Differences from Proxifier:** V2Mac identifies apps only for traffic that uses the system proxy or its port, not in TUN mode (use host rules there).
-
-## Rule Builder (wizard)
-
-The Rule Builder writes rules for you in three steps. Open it with **Rule Builder…** in the Advanced view.
-
-**Step 1 — Action.** Pick **Proxy**, **Direct** or **Block**, or start from a common setup: keep your own country direct, block ads and trackers, AI services through the proxy, Telegram through the proxy, streaming through the proxy.
-
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-action.png" alt="Rule Builder step 1: Proxy, Direct and Block cards and common setups" width="720"></p>
-
-**Step 2 — Choose.** Three tabs; the counts on the tabs and "N rules so far" in the footer add up as you pick.
-
-- **Countries:** search 250 countries or click them on the map (each picked one gets a flag; **Show All** zooms out). For each country choose what to add: **IP ranges** (`geoip:ir`), **Country domain** (`domain:ir`, every `.ir` site) and **Known sites** (`geosite:category-ir`, sites of that country on other domains). **Selected only** and **Clear** help with long lists.
-
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-countries.png" alt="Rule Builder countries: list and world map with Germany, Iran and Japan picked" width="720"></p>
-
-- **Services:** one-click tiles for Google, YouTube, Telegram, Instagram, WhatsApp, X, Netflix, Spotify, OpenAI, Anthropic, Apple, Microsoft, ads and trackers, and more; on the right, search every list in the core's `geosite.dat` and `geoip.dat`. Only lists that really exist are offered, so a rule from the builder never stops the core.
-
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-services.png" alt="Rule Builder services: popular service tiles and a searchable list of every geosite and geoip list" width="720"></p>
-
-- **Domains & IPs:** paste anything in the formats of the hosts table above: domains, wildcards, IP ranges, Clash rules, hosts-file or Adblock lines. Each line is checked as you type; lines that are not rules are named and left out.
-
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-domains.png" alt="Rule Builder domains and IPs: text editor with live checking and a format guide" width="720"></p>
-
-**Step 3 — Review.** Every entry that will be written, with its kind (IP ranges, domain and subdomains, site list). Entries an existing rule with the same action already has are greyed out as "Already in the list" and not added twice. **Add Rules** saves them as **one new rule** named after the date: Block rules go to the top of the list, Proxy and Direct to the bottom. A running connection restarts to use it. Rename, edit or move it later in the Advanced view.
-
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/rule-builder-review.png" alt="Rule Builder review: nine entries for a new Direct rule, three already in the list" width="720"></p>
 
 ## Examples
 

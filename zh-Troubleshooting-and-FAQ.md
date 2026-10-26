@@ -15,13 +15,13 @@ DMG 未经公证。在 系统设置 → 隐私与安全性 中点击 **仍要打
 服务器使用自签名证书。仅在信任该服务器时，在 Settings → Connection 中开启 **Allow insecure servers**。
 
 **添加规则后内核无法启动**
-规则中的某个 `geosite:` 或 `geoip:` 列表不存在，日志会给出名称。删除或修正该规则；Rule Builder 只提供存在的列表。
+规则中的某个 `geosite:` 或 `geoip:` 列表不存在，日志会给出名称。删除或修正该规则；规则窗口只提供存在的列表。
 
 **应用规则不生效**
 TUN 模式下无法识别应用，请使用主机或 IP 规则。不用 TUN 时，应用必须使用系统代理或 V2Mac 端口。System Proxy 关闭时，你手动指向该端口的应用会跳过规则。
 
 **浏览器忽略主机规则**
-浏览器使用 QUIC（UDP 443），会隐藏主机名。在规则编辑器中开启 **Block QUIC**。
+浏览器使用 QUIC（UDP 443），会隐藏主机名。在规则窗口中开启 **Block QUIC**。
 
 **V2Mac 退出或崩溃后无法上网**
 Kill Switch 会一直阻断，直到 V2Mac 解除。打开 V2Mac 点击 **Allow Traffic**，或重启 Mac。

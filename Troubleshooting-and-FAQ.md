@@ -15,13 +15,13 @@ Another app (or another proxy client) holds the port. The notification offers **
 It uses a self-signed certificate. Turn on **Allow insecure servers** in Settings → Connection only if you trust the server.
 
 **The core does not start after I added a rule**
-A `geosite:` or `geoip:` list in a rule does not exist. The log names it. Remove or fix the rule; the Rule Builder only offers lists that exist.
+A `geosite:` or `geoip:` list in a rule does not exist. The log names it. Remove or fix the rule; the Rules window only offers lists that exist.
 
 **App rules have no effect**
 In TUN mode apps are not identified; use host or IP rules. Without TUN, an app must use the system proxy or V2Mac's port. With System Proxy off, apps you pointed at the port yourself skip the rules.
 
 **Browser ignores host rules**
-Browsers use QUIC (UDP 443), which hides the host name. Turn on **Block QUIC** in the rule editor.
+Browsers use QUIC (UDP 443), which hides the host name. Turn on **Block QUIC** in the Rules window.
 
 **No internet after V2Mac quit or crashed**
 The kill switch keeps blocking until V2Mac lifts it. Open V2Mac and click **Allow Traffic**, or restart the Mac.

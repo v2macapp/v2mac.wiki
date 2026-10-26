@@ -11,7 +11,7 @@ V2Mac is a free, open-source menu bar client for [Xray-core](https://github.com/
 1. [Installation](Installation): requirements, Homebrew, DMG, first launch
 2. [Servers and Subscriptions](Servers-and-Subscriptions): adding, updating, editing, favorites, latency tests
 3. [Connecting](Connecting): proxy address, TUN mode, system proxy, kill switch, exit check, automatic server selection, WARP
-4. [Routing](Routing): routing modes, custom rules, per-app rules, Rule Builder, Proxifier import
+4. [Routing](Routing): routing modes, the Rules window, per-app rules, Via servers, Proxifier import
 5. [Connections](Connections): live list of requests and the map
 6. [Menu Bar and Shortcuts](Menu-Bar-and-Shortcuts): menu bar panel, keyboard, Shortcuts, Siri, Control Center, notifications
 7. [Settings Reference](Settings-Reference): every setting and its default, backup, files on disk, privacy
