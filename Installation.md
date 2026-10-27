@@ -11,7 +11,7 @@
 brew install --cask lordversa/tap/v2mac
 ```
 
-Homebrew skips the Gatekeeper prompt. Update later with `brew upgrade --cask v2mac`, or with **Update Now** inside the app.
+Homebrew skips the Gatekeeper prompt. After that V2Mac updates itself, also when installed with Homebrew (see [Updating](#updating)).
 
 ## Manual download
 
@@ -34,7 +34,9 @@ On first launch V2Mac asks for permission to show notifications. See [Menu Bar a
 
 ## Updating
 
-- **App:** V2Mac checks GitHub once a day (can be turned off in Settings → General). When a new version exists, the menu bar panel and Settings show **Update Now**. Nothing is downloaded until you press it.
+- **App:** V2Mac checks GitHub once a day and installs new versions by itself. It downloads only the files that changed (often well under 1 MB) in the background, then installs the update when you quit. While an update is waiting, a small dot appears on the menu bar icon, and the panel and Settings → General show **Restart Now** to install it at once (the VPN drops for a few seconds). A ring on the icon means a new version was found but is not downloaded yet. After the update you get a "V2Mac updated to …" notification.
+- To decide yourself, turn off **Install updates automatically** in Settings → General: V2Mac then only shows **Update Now**. **Check for app updates** turns off the check altogether.
+- Every update is checked against the project's signature before anything is installed.
 - **Xray core:** Settings → Core → **Check for Update**. The download is checked against its SHA-256 and tested before it replaces the current core. **Revert to Bundled** goes back to the core that came with the app.
 
 ## Uninstalling

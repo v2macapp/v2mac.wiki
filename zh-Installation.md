@@ -11,7 +11,7 @@
 brew install --cask lordversa/tap/v2mac
 ```
 
-Homebrew 可跳过 Gatekeeper 提示。之后用 `brew upgrade --cask v2mac` 或应用内的 **Update Now** 更新。
+Homebrew 可跳过 Gatekeeper 提示。之后 V2Mac 会自动更新，通过 Homebrew 安装的也一样（见[更新](#更新)）。
 
 ## 手动下载
 
@@ -34,7 +34,9 @@ V2Mac 常驻菜单栏。关闭窗口不会停止代理；按 ⌘Q 退出才会�
 
 ## 更新
 
-- **应用：** V2Mac 每天检查一次 GitHub（可在 Settings → General 关闭）。有新版本时，菜单栏面板和设置中会显示 **Update Now**。按下之前不会下载任何内容。
+- **应用：** V2Mac 每天检查一次 GitHub，并自动安装新版本。它在后台只下载有变化的文件（通常不到 1 MB），并在你退出时安装更新。更新就绪时，菜单栏图标上会出现一个小圆点，面板和 Settings → General 会显示 **Restart Now**，可立即安装（VPN 会断开几秒）。图标上的圆环表示已发现新版本但尚未下载。更新后会收到“V2Mac 已更新到 …”的通知。
+- 如需自己决定，请在 Settings → General 关闭 **Install updates automatically**：V2Mac 将只显示 **Update Now**。**Check for app updates** 会完全关闭检查。
+- 每次更新在安装前都会用项目的签名进行校验。
 - **Xray 内核：** Settings → Core → **Check for Update**。下载会校验 SHA-256，并在替换前测试。**Revert to Bundled** 恢复为随应用附带的内核。
 
 ## 卸载
