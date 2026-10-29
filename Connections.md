@@ -2,7 +2,7 @@
 
 Open the **Connections** window from the second glass button at the foot of the sidebar. It lists every request through the core, live.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connections.png" alt="Connections window" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connections.png" alt="Connections window" width="720"></p>
 
 ## Columns
 

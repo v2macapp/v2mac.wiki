@@ -70,4 +70,4 @@ The **⋯** menu of each mini VM also has:
 - Quitting V2Mac with sandbox apps open asks whether to quit them too; they never run without V2Mac.
 - The sandbox has its own connection to each mini VM's server. It keeps working when V2Mac is disconnected, on another server, or in TUN mode.
 - Each app sees only its own mini VM: the place and time zone of its exit, its home folder and, if allowed, the Shared folder. Not your Mac's files, network or other mini VMs.
-- Apps come from the V2Mac store, which is signed. Developers can make their own from the [plugin template](https://github.com/LordVersA/v2mac-plugin-template).
+- Apps come from the V2Mac store, which is signed. Developers can make their own from the [plugin template](https://github.com/v2macapp/v2mac-plugin-template).

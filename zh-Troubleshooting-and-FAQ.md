@@ -36,7 +36,7 @@ ad-hoc 版本（DMG、Homebrew）每次应用会话询问一次。Apple 签名�
 尝试另一条路线（连接时用 **Update via Proxy**）。Clash YAML 和 sing-box 订阅可以使用；如果提示没有服务器，说明其中的服务器类型 V2Mac 无法使用（TUIC、WireGuard）。
 
 **报告问题**
-提交 [issue](https://github.com/LordVersA/v2mac/issues/new?template=bug_report.md)，附上 macOS 版本、V2Mac 版本（Settings → About）和日志（日志面板中的 Copy All）。请先删除服务器地址和密钥。如果 V2Mac 崩溃了，请同时附上 Settings → General → **Show Crash Reports** 中最新的 V2Mac 或 xray `.ips` 文件。
+提交 [issue](https://github.com/v2macapp/v2mac/issues/new?template=bug_report.md)，附上 macOS 版本、V2Mac 版本（Settings → About）和日志（日志面板中的 Copy All）。请先删除服务器地址和密钥。如果 V2Mac 崩溃了，请同时附上 Settings → General → **Show Crash Reports** 中最新的 V2Mac 或 xray `.ips` 文件。
 
 ## 常见问题
 

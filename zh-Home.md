@@ -4,7 +4,7 @@ V2Mac 是一款免费开源的 [Xray-core](https://github.com/XTLS/Xray-core) �
 
 **语言：** [English](Home) · [فارسی](fa-Home) · 简体中文 · [Русский](ru-Home)
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/main.png" alt="V2Mac 主窗口" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="V2Mac 主窗口" width="760"></p>
 
 ## 目录
 
@@ -23,4 +23,4 @@ V2Mac 是一款免费开源的 [Xray-core](https://github.com/XTLS/Xray-core) �
 - 路由：Global、Bypass regions（伊朗、中国、俄罗斯）、Rules Only、Direct，以及按网站和应用的有序 Proxy / Direct / Block 规则。
 - 无 Electron、无统计分析、无遥测。
 
-源码、问题反馈和版本：[github.com/LordVersA/v2mac](https://github.com/LordVersA/v2mac)
+源码、问题反馈和版本：[github.com/v2macapp/v2mac](https://github.com/v2macapp/v2mac)

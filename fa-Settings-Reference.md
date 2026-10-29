@@ -6,7 +6,7 @@
 
 هر زبانه با **Reset to Defaults…** تمام می‌شود و General دکمهٔ **Reset All Settings…** هم دارد. هر دو ابتدا می‌پرسند. سرورها، اشتراک‌ها، قوانین، بسته‌های منطقه، کلید TUN، حساب WARP، زبان، انتخاب Keychain و Touch ID و اجرا هنگام ورود حفظ می‌شوند؛ بازنشانی Proxy نام کاربری و رمز پراکسی را هم حذف و پراکسی سیستم را خاموش می‌کند، و بازنشانی Connection کلید Kill Switch را خاموش می‌کند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="گشتی در همهٔ زبانه‌های تنظیمات" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="گشتی در همهٔ زبانه‌های تنظیمات" width="560"></p>
 
 ## General
 
@@ -25,7 +25,7 @@
 
 ## Proxy
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="تنظیمات پراکسی" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="تنظیمات پراکسی" width="560"></p>
 
 | تنظیم | پیش‌فرض |
 |---|---|

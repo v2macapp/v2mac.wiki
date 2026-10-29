@@ -12,7 +12,7 @@
 <div dir="ltr">
 
 ```sh
-brew install --cask lordversa/tap/v2mac
+brew install --cask v2macapp/tap/v2mac
 ```
 
 </div>
@@ -21,7 +21,7 @@ Homebrew هشدار Gatekeeper را دور می‌زند. پس از آن V2Mac �
 
 ## دانلود دستی
 
-1. فایل `V2Mac-<version>.dmg` را از [آخرین نسخه](https://github.com/LordVersA/v2mac/releases/latest) دانلود کنید. هر نسخه یک فایل `.sha256` هم برای بررسی دانلود دارد.
+1. فایل `V2Mac-<version>.dmg` را از [آخرین نسخه](https://github.com/v2macapp/v2mac/releases/latest) دانلود کنید. هر نسخه یک فایل `.sha256` هم برای بررسی دانلود دارد.
 2. DMG را باز کنید و **V2Mac** را به **Applications** بکشید.
 3. برنامه notarize نشده، پس macOS اولین اجرا را مسدود می‌کند. یک بار بازش کنید، سپس در **System Settings → Privacy & Security** روی **Open Anyway** بزنید، یا این را اجرا کنید:
 

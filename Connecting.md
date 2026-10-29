@@ -59,7 +59,7 @@ Settings → Connection → **Automatically select a working server** (off by de
 - Optional **switch conditions**: delay over a limit (default 1000 ms) twice in a row, or download under a floor (default 100 KB/s) for some minutes (default 2) while traffic is flowing.
 - A server you pick by hand stays until it fails.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connection-settings.png" alt="Connection settings: automatic server selection and TUN failure policy" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connection-settings.png" alt="Connection settings: automatic server selection and TUN failure policy" width="560"></p>
 
 ## Reliability
 

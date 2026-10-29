@@ -8,14 +8,14 @@
 ## Homebrew (recommended)
 
 ```sh
-brew install --cask lordversa/tap/v2mac
+brew install --cask v2macapp/tap/v2mac
 ```
 
 Homebrew skips the Gatekeeper prompt. After that V2Mac updates itself, also when installed with Homebrew (see [Updating](#updating)).
 
 ## Manual download
 
-1. Download `V2Mac-<version>.dmg` from the [latest release](https://github.com/LordVersA/v2mac/releases/latest). Each release also has a `.sha256` file to check the download.
+1. Download `V2Mac-<version>.dmg` from the [latest release](https://github.com/v2macapp/v2mac/releases/latest). Each release also has a `.sha256` file to check the download.
 2. Open the DMG and drag **V2Mac** to **Applications**.
 3. The app is not notarized, so macOS blocks the first launch. Open it once, then click **Open Anyway** in **System Settings → Privacy & Security**, or run:
    ```sh

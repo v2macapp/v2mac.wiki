@@ -1,6 +1,6 @@
 # Servers and Subscriptions
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="Sorting servers by delay, opening Favorites and searching" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="Sorting servers by delay, opening Favorites and searching" width="760"></p>
 
 ## The main window
 
@@ -21,7 +21,7 @@
 | Files | Drop Xray JSON configs on the window. |
 | By hand | **Enter Details Manually…** in the Add sheet, or File → New Server… (⇧⌘N). |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription dialog" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription dialog" width="480"></p>
 
 Supported subscription bodies: a list of share links, base64 of such a list, or Xray JSON (one config, an array of configs, or a single outbound). Clash / Mihomo YAML and sing-box JSON work too, as a subscription, pasted text or a dropped file: their VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS and HTTP servers are read, the rest (TUIC, WireGuard) are skipped and counted.
 
@@ -46,13 +46,13 @@ Star a server from its context menu or the inspector. **Favorites** in the sideb
 - A pasted server is changed in place. If it is active, the connection restarts with the new details.
 - A subscription's server would be overwritten by the next update, so its menu says **Edit a Copy…** and saves the copy in Custom Configs.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-editor.png" alt="VLESS server editor" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-editor.png" alt="VLESS server editor" width="480"></p>
 
 ## Sharing a server
 
 **Copy Share Link** and **Show QR Code** in the context menu or inspector. Edited servers get a new link when one can describe them; full JSON configs have none.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="Server QR code" width="328"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/sharing.png" alt="Server QR code" width="328"></p>
 
 ## Finding a clean Cloudflare IP
 

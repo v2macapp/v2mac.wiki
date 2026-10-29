@@ -61,7 +61,7 @@ Settings → Connection → **Automatically select a working server** (پیش‌
 - **شرط‌های تعویض** اختیاری: تأخیر بالاتر از حد (پیش‌فرض ۱۰۰۰ میلی‌ثانیه) دو بار پشت سر هم، یا دانلود زیر کف (پیش‌فرض ۱۰۰ کیلوبایت بر ثانیه) برای چند دقیقه (پیش‌فرض ۲) در حالی که ترافیک جریان دارد.
 - سروری که دستی انتخاب کنید تا وقتی از کار نیفتد می‌ماند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connection-settings.png" alt="تنظیمات اتصال: انتخاب خودکار سرور و رفتار هنگام شکست TUN" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connection-settings.png" alt="تنظیمات اتصال: انتخاب خودکار سرور و رفتار هنگام شکست TUN" width="560"></p>
 
 ## پایداری
 

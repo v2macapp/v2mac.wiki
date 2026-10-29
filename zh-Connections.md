@@ -2,7 +2,7 @@
 
 从侧边栏底部第二个玻璃按钮打开 **Connections** 窗口。它实时列出经过内核的每个请求。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connections.png" alt="Connections 窗口" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connections.png" alt="Connections 窗口" width="720"></p>
 
 ## 列
 

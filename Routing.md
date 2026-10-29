@@ -19,7 +19,7 @@ Settings → Routing → **Traffic that matches no rule** can override the mode:
 
 Bypass regions needs at least one region pack. Enable it in Settings → Routing; V2Mac downloads the geosite and geoip files, checks them, and keeps them up to date (weekly by default, or daily / never, plus **Update Now**). Iran uses Chocolate4U/Iran-v2ray-rules; China and Russia use Loyalsoldier/v2ray-rules-dat.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/routing-settings.png" alt="Routing settings with Bypass Iran" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="Routing settings with Bypass Iran" width="560"></p>
 
 ## Rules
 
@@ -95,7 +95,7 @@ V2Mac reads the rules of other apps, so you can move over without retyping them:
 2. Pick the file.
 3. Check the review and click **Import**. Nothing changes before that.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Import Proxifier profile review: five rules, one skipped rule and Block QUIC" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="Import Proxifier profile review: five rules, one skipped rule and Block QUIC" width="720"></p>
 
 **Export** (⋯ menu) writes all or the selected rules. The **profile menu** keeps several named rule sets (home, work, travel).
 

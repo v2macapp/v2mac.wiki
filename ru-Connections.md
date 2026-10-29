@@ -2,7 +2,7 @@
 
 Откройте окно **Connections** второй стеклянной кнопкой внизу боковой панели. Оно показывает каждый запрос через ядро в реальном времени.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connections.png" alt="Окно Connections" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connections.png" alt="Окно Connections" width="720"></p>
 
 ## Столбцы
 

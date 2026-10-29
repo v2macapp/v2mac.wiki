@@ -1,6 +1,6 @@
 # 服务器与订阅
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="按延迟排序服务器、打开收藏并搜索" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="按延迟排序服务器、打开收藏并搜索" width="760"></p>
 
 ## 主窗口
 
@@ -21,7 +21,7 @@
 | 文件 | 将 Xray JSON 配置拖到窗口。 |
 | 手动 | 添加窗口中的 **Enter Details Manually…**，或 File → New Server…（⇧⌘N）。 |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription 对话框" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription 对话框" width="480"></p>
 
 支持的订阅内容：分享链接列表、该列表的 base64，或 Xray JSON（单个配置、配置数组或单个 outbound）。Clash / Mihomo YAML 和 sing-box JSON 也可以使用，无论是订阅、粘贴的文本还是拖入的文件：会读取其中的 VLESS、VMess、Trojan、Shadowsocks、Hysteria2、SOCKS 和 HTTP 服务器，其余（TUIC、WireGuard）会被跳过并计数。
 
@@ -46,13 +46,13 @@
 - 粘贴的服务器会原地修改；若它是活动服务器，连接会用新参数重启。
 - 订阅中的服务器会被下次更新覆盖，因此菜单显示 **Edit a Copy…**，副本保存在 Custom Configs。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-editor.png" alt="VLESS 服务器编辑器" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-editor.png" alt="VLESS 服务器编辑器" width="480"></p>
 
 ## 分享服务器
 
 右键菜单或检查器中的 **Copy Share Link** 和 **Show QR Code**。编辑过的服务器如能用链接表示，会生成新链接；完整 JSON 配置没有链接。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="服务器二维码" width="328"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/sharing.png" alt="服务器二维码" width="328"></p>
 
 ## 查找优选 Cloudflare IP
 

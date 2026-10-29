@@ -4,7 +4,7 @@
 
 پنجرهٔ **Connections** را از دومین دکمهٔ شیشه‌ای پایین نوار کناری باز کنید. همهٔ درخواست‌هایی که از هسته عبور می‌کنند را زنده فهرست می‌کند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connections.png" alt="پنجرهٔ Connections" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connections.png" alt="پنجرهٔ Connections" width="720"></p>
 
 ## ستون‌ها
 

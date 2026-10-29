@@ -21,7 +21,7 @@
 
 Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد. آن را در Settings → Routing فعال کنید؛ V2Mac فایل‌های geosite و geoip را دانلود، بررسی و به‌روز نگه می‌دارد (پیش‌فرض هفتگی، یا روزانه / هرگز، و **Update Now**). ایران از Chocolate4U/Iran-v2ray-rules و چین و روسیه از Loyalsoldier/v2ray-rules-dat استفاده می‌کنند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/routing-settings.png" alt="تنظیمات مسیریابی با Bypass Iran" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="تنظیمات مسیریابی با Bypass Iran" width="560"></p>
 
 ## قوانین
 
@@ -97,7 +97,7 @@ V2Mac قوانین برنامه‌های دیگر را می‌خواند، پس 
 2. فایل را انتخاب کنید.
 3. بازبینی را بررسی کنید و **Import** را بزنید. پیش از آن چیزی تغییر نمی‌کند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="بازبینی وارد کردن پروفایل Proxifier: پنج قانون، یک قانون کنارگذاشته و روشن شدن Block QUIC" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="بازبینی وارد کردن پروفایل Proxifier: پنج قانون، یک قانون کنارگذاشته و روشن شدن Block QUIC" width="720"></p>
 
 **Export** (منوی ⋯) همه یا قوانین انتخاب‌شده را می‌نویسد. **منوی پروفایل** چند مجموعه قانون با نام (خانه، کار، سفر) نگه می‌دارد.
 

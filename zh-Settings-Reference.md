@@ -4,7 +4,7 @@
 
 每个标签页底部都有 **Reset to Defaults…**，General 还有 **Reset All Settings…**，两者都会先询问。服务器、订阅、规则、地区包、TUN 开关、WARP 账户、语言、钥匙串和 Touch ID 选项以及登录时启动都会保留；重置 Proxy 还会删除代理用户名和密码并关闭系统代理，重置 Connection 会关闭终止开关。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="所有设置标签页一览" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="所有设置标签页一览" width="560"></p>
 
 ## General
 
@@ -23,7 +23,7 @@
 
 ## Proxy
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="代理设置" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="代理设置" width="560"></p>
 
 | 设置 | 默认 |
 |---|---|

@@ -4,7 +4,7 @@ V2Mac — бесплатный клиент [Xray-core](https://github.com/XTLS/
 
 **Языки:** [English](Home) · [فارسی](fa-Home) · [简体中文](zh-Home) · Русский
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/main.png" alt="Главное окно V2Mac" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="Главное окно V2Mac" width="760"></p>
 
 ## Содержание
 
@@ -23,4 +23,4 @@ V2Mac — бесплатный клиент [Xray-core](https://github.com/XTLS/
 - Маршрутизация: Global, Bypass regions (Иран, Китай, Россия), Rules Only, Direct, плюс упорядоченные правила Proxy / Direct / Block по сайтам и приложениям.
 - Без Electron, без аналитики, без телеметрии.
 
-Код, задачи и релизы: [github.com/LordVersA/v2mac](https://github.com/LordVersA/v2mac)
+Код, задачи и релизы: [github.com/v2macapp/v2mac](https://github.com/v2macapp/v2mac)

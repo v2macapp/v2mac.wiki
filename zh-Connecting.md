@@ -59,7 +59,7 @@ Settings → Connection → **Automatically select a working server**（默认�
 - 可选**切换条件**：延迟连续两次超过上限（默认 1000 ms），或在有流量时下载速度在若干分钟（默认 2）内低于下限（默认 100 KB/s）。
 - 手动选择的服务器会保持，直到它失败。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connection-settings.png" alt="连接设置：自动选择服务器和 TUN 失败策略" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connection-settings.png" alt="连接设置：自动选择服务器和 TUN 失败策略" width="560"></p>
 
 ## 稳定性
 

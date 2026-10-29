@@ -8,14 +8,14 @@
 ## Homebrew（推荐）
 
 ```sh
-brew install --cask lordversa/tap/v2mac
+brew install --cask v2macapp/tap/v2mac
 ```
 
 Homebrew 可跳过 Gatekeeper 提示。之后 V2Mac 会自动更新，通过 Homebrew 安装的也一样（见[更新](#更新)）。
 
 ## 手动下载
 
-1. 从[最新版本](https://github.com/LordVersA/v2mac/releases/latest)下载 `V2Mac-<version>.dmg`。每个版本还附带 `.sha256` 文件用于校验。
+1. 从[最新版本](https://github.com/v2macapp/v2mac/releases/latest)下载 `V2Mac-<version>.dmg`。每个版本还附带 `.sha256` 文件用于校验。
 2. 打开 DMG，将 **V2Mac** 拖到 **Applications**。
 3. 应用未经公证，macOS 会阻止首次启动。先打开一次，然后在 **系统设置 → 隐私与安全性** 中点击 **仍要打开**，或运行：
    ```sh

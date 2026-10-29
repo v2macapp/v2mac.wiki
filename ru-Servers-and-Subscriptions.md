@@ -1,6 +1,6 @@
 # Серверы и подписки
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="Сортировка серверов по задержке, Favorites и поиск" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="Сортировка серверов по задержке, Favorites и поиск" width="760"></p>
 
 ## Главное окно
 
@@ -21,7 +21,7 @@
 | Файлы | Перетащите JSON-конфиги Xray на окно. |
 | Вручную | **Enter Details Manually…** в окне добавления или File → New Server… (⇧⌘N). |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Окно Add Subscription" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Окно Add Subscription" width="480"></p>
 
 Поддерживаемое содержимое подписки: список ссылок, его base64 или JSON Xray (один конфиг, массив конфигов или один outbound). Clash / Mihomo YAML и JSON sing-box тоже работают — как подписка, вставленный текст или перетащенный файл: читаются их серверы VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS и HTTP, остальные (TUIC, WireGuard) пропускаются и подсчитываются.
 
@@ -46,13 +46,13 @@
 - Вставленный сервер меняется на месте. Если он активен, подключение перезапускается с новыми данными.
 - Сервер подписки перезапишет следующее обновление, поэтому пункт меню называется **Edit a Copy…**, а копия сохраняется в Custom Configs.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-editor.png" alt="Редактор сервера VLESS" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-editor.png" alt="Редактор сервера VLESS" width="480"></p>
 
 ## Как поделиться сервером
 
 **Copy Share Link** и **Show QR Code** в контекстном меню или инспекторе. Отредактированные серверы получают новую ссылку, если её можно составить; у полных JSON-конфигов ссылки нет.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="QR-код сервера" width="328"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/sharing.png" alt="QR-код сервера" width="328"></p>
 
 ## Поиск чистого IP Cloudflare
 

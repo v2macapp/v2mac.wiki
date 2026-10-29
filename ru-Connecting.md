@@ -59,7 +59,7 @@ Settings → Connection → **Automatically select a working server** (по ум
 - Дополнительные **условия смены**: задержка выше предела (по умолчанию 1000 мс) два раза подряд, или загрузка ниже порога (по умолчанию 100 КБ/с) несколько минут (по умолчанию 2), пока идёт трафик.
 - Сервер, выбранный вручную, остаётся, пока не откажет.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/connection-settings.png" alt="Настройки подключения: автовыбор сервера и поведение при сбое TUN" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/connection-settings.png" alt="Настройки подключения: автовыбор сервера и поведение при сбое TUN" width="560"></p>
 
 ## Надёжность
 

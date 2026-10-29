@@ -6,7 +6,7 @@ V2Mac یک کلاینت رایگان و متن‌باز [Xray-core](https://gith
 
 **زبان‌ها:** [English](Home) · فارسی · [简体中文](zh-Home) · [Русский](ru-Home)
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/main.png" alt="پنجرهٔ اصلی V2Mac" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="پنجرهٔ اصلی V2Mac" width="760"></p>
 
 ## فهرست
 
@@ -25,6 +25,6 @@ V2Mac یک کلاینت رایگان و متن‌باز [Xray-core](https://gith
 - مسیریابی: Global، Bypass regions (ایران، چین، روسیه)، Rules Only، Direct، به‌همراه قوانین مرتب Proxy / Direct / Block بر اساس سایت و برنامه.
 - بدون Electron، بدون آمارگیری، بدون ارسال داده.
 
-کد، گزارش مشکل و نسخه‌ها: [github.com/LordVersA/v2mac](https://github.com/LordVersA/v2mac)
+کد، گزارش مشکل و نسخه‌ها: [github.com/v2macapp/v2mac](https://github.com/v2macapp/v2mac)
 
 </div>

@@ -4,7 +4,7 @@
 
 Каждая вкладка заканчивается кнопкой **Reset to Defaults…**, а в General есть ещё **Reset All Settings…**. Обе сначала спрашивают. Серверы, подписки, правила, региональные пакеты, переключатель TUN, аккаунт WARP, язык, выбор Связки ключей и Touch ID и запуск при входе сохраняются; сброс Proxy также удаляет имя пользователя и пароль прокси и выключает системный прокси, а сброс Connection выключает kill switch.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="Обзор всех вкладок настроек" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/settings-tour.gif" alt="Обзор всех вкладок настроек" width="560"></p>
 
 ## General
 
@@ -23,7 +23,7 @@
 
 ## Proxy
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="Настройки прокси" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/proxy-settings.png" alt="Настройки прокси" width="560"></p>
 
 | Настройка | По умолчанию |
 |---|---|

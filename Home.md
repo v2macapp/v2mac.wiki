@@ -4,7 +4,7 @@ V2Mac is a free, open-source menu bar client for [Xray-core](https://github.com/
 
 **Languages:** English · [فارسی](fa-Home) · [简体中文](zh-Home) · [Русский](ru-Home)
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/main.png" alt="V2Mac main window" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="V2Mac main window" width="760"></p>
 
 ## Contents
 
@@ -23,4 +23,4 @@ V2Mac is a free, open-source menu bar client for [Xray-core](https://github.com/
 - Routing: Global, Bypass regions (Iran, China, Russia), Rules Only, Direct, plus ordered Proxy / Direct / Block rules by site and by app.
 - No Electron, no analytics, no telemetry.
 
-Source, issues and releases: [github.com/LordVersA/v2mac](https://github.com/LordVersA/v2mac).
+Source, issues and releases: [github.com/v2macapp/v2mac](https://github.com/v2macapp/v2mac).

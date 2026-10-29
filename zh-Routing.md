@@ -19,7 +19,7 @@ Settings → Routing → **Traffic that matches no rule** 可以覆盖模式：F
 
 Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用；V2Mac 会下载 geosite 和 geoip 文件、校验并保持更新（默认每周，或每天 / 从不，另有 **Update Now**）。伊朗使用 Chocolate4U/Iran-v2ray-rules；中国和俄罗斯使用 Loyalsoldier/v2ray-rules-dat。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/routing-settings.png" alt="路由设置：Bypass Iran" width="560"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="路由设置：Bypass Iran" width="560"></p>
 
 ## 规则
 
@@ -95,7 +95,7 @@ V2Mac 可以读取其他应用的规则，迁移时无需重新输入：Proxifie
 2. 选择文件。
 3. 检查预览后点击 **Import**。在此之前不会有任何改动。
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="导入 Proxifier 配置预览：五条规则、一条被跳过的规则以及将开启 Block QUIC" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/proxifier-import.png" alt="导入 Proxifier 配置预览：五条规则、一条被跳过的规则以及将开启 Block QUIC" width="720"></p>
 
 **Export**（⋯ 菜单）导出全部或所选规则。**配置菜单**可保存多套命名规则（家里、公司、旅行）。
 

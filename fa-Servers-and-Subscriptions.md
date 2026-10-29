@@ -2,7 +2,7 @@
 
 # سرورها و اشتراک‌ها
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="مرتب‌سازی سرورها بر اساس تأخیر، باز کردن Favorites و جست‌وجو" width="760"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-browsing.gif" alt="مرتب‌سازی سرورها بر اساس تأخیر، باز کردن Favorites و جست‌وجو" width="760"></p>
 
 ## پنجرهٔ اصلی
 
@@ -23,7 +23,7 @@
 | فایل | کانفیگ‌های JSON ایکس‌ری را روی پنجره رها کنید. |
 | دستی | **Enter Details Manually…** در پنجرهٔ افزودن، یا File → New Server… (⇧⌘N). |
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/add-subscription.png" alt="پنجرهٔ Add Subscription" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="پنجرهٔ Add Subscription" width="480"></p>
 
 محتوای اشتراک می‌تواند فهرست لینک‌ها، base64 آن فهرست، یا JSON ایکس‌ری (یک کانفیگ، آرایه‌ای از کانفیگ‌ها یا یک outbound) باشد. Clash / Mihomo YAML و JSON سینگ‌باکس هم کار می‌کنند، چه به‌صورت اشتراک، چه متن چسبانده‌شده یا فایل کشیده‌شده: سرورهای VLESS، VMess، Trojan، Shadowsocks، Hysteria2، SOCKS و HTTP آن‌ها خوانده می‌شوند و بقیه (TUIC، WireGuard) کنار گذاشته و شمرده می‌شوند.
 
@@ -48,13 +48,13 @@
 - سرور چسبانده‌شده در جا تغییر می‌کند. اگر فعال باشد، اتصال با جزئیات تازه دوباره راه می‌افتد.
 - سرور اشتراک با به‌روزرسانی بعدی بازنویسی می‌شود، پس منویش **Edit a Copy…** است و نسخه را در Custom Configs ذخیره می‌کند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/server-editor.png" alt="ویرایشگر سرور VLESS" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/server-editor.png" alt="ویرایشگر سرور VLESS" width="480"></p>
 
 ## اشتراک‌گذاری سرور
 
 **Copy Share Link** و **Show QR Code** در منوی کلیک راست یا inspector. سرورهای ویرایش‌شده اگر لینکی بتواند توصیفشان کند لینک تازه می‌گیرند؛ کانفیگ‌های کامل JSON لینک ندارند.
 
-<p align="center"><img src="https://raw.githubusercontent.com/LordVersA/v2mac/main/docs/images/screenshots/sharing.png" alt="کد QR سرور" width="328"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/sharing.png" alt="کد QR سرور" width="328"></p>
 
 ## یافتن IP تمیز Cloudflare
 
