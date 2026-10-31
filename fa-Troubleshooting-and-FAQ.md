@@ -64,7 +64,7 @@ DMG نوتاریز نشده. در System Settings → Privacy & Security روی 
 نه. [مرجع تنظیمات](fa-Settings-Reference) را ببینید.
 
 **چطور جلوی نشت WebRTC و DNS در کروم را بگیرم؟**
-از [noleaker](https://github.com/LordVersA/noleaker)، افزونهٔ رایگان همین سازنده، با پراکسی `127.0.0.1:10808` استفاده کنید.
+از [noleaker](https://github.com/v2macapp/noleaker)، افزونهٔ رایگان همین سازنده، با پراکسی `127.0.0.1:10808` استفاده کنید.
 
 **سرورهایم کجا ذخیره می‌شوند و چطور به مک دیگر منتقلشان کنم؟**
 در `~/Library/Application Support/v2mac`. از **Export Backup…** و **Restore Backup…** استفاده کنید.

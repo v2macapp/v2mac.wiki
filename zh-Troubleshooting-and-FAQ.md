@@ -62,7 +62,7 @@ ad-hoc 版本（DMG、Homebrew）每次应用会话询问一次。Apple 签名�
 不会。见[设置参考](zh-Settings-Reference)。
 
 **如何防止 Chrome 中的 WebRTC 和 DNS 泄漏？**
-使用同一作者的免费扩展 [noleaker](https://github.com/LordVersA/noleaker)，代理设为 `127.0.0.1:10808`。
+使用同一作者的免费扩展 [noleaker](https://github.com/v2macapp/noleaker)，代理设为 `127.0.0.1:10808`。
 
 **服务器保存在哪里？如何迁移到另一台 Mac？**
 保存在 `~/Library/Application Support/v2mac`。使用 **Export Backup…** 和 **Restore Backup…**。

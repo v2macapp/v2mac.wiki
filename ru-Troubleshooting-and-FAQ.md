@@ -62,7 +62,7 @@ Ad-hoc сборки (DMG, Homebrew) спрашивают раз за сеанс 
 Нет. См. [Справочник настроек](ru-Settings-Reference).
 
 **Как остановить утечки WebRTC и DNS в Chrome?**
-Используйте [noleaker](https://github.com/LordVersA/noleaker), бесплатное расширение того же автора, с прокси `127.0.0.1:10808`.
+Используйте [noleaker](https://github.com/v2macapp/noleaker), бесплатное расширение того же автора, с прокси `127.0.0.1:10808`.
 
 **Где хранятся серверы и как перенести их на другой Mac?**
 В `~/Library/Application Support/v2mac`. Используйте **Export Backup…** и **Restore Backup…**.

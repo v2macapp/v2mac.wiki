@@ -62,7 +62,7 @@ No. It needs macOS 26 or later on Apple Silicon.
 No. See [Settings Reference](Settings-Reference#privacy).
 
 **How do I stop WebRTC and DNS leaks in Chrome?**
-Use [noleaker](https://github.com/LordVersA/noleaker), a free extension from the same author, with proxy `127.0.0.1:10808`.
+Use [noleaker](https://github.com/v2macapp/noleaker), a free extension from the same author, with proxy `127.0.0.1:10808`.
 
 **Where are my servers stored, and how do I move them to another Mac?**
 In `~/Library/Application Support/v2mac`. Use **Export Backup…** and **Restore Backup…**.
