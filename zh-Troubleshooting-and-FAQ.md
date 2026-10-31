@@ -36,7 +36,7 @@ ad-hoc 版本（DMG、Homebrew）每次应用会话询问一次。Apple 签名�
 尝试另一条路线（连接时用 **Update via Proxy**）。Clash YAML 和 sing-box 订阅可以使用；如果提示没有服务器，说明其中的服务器类型 V2Mac 无法使用（TUIC、WireGuard）。
 
 **报告问题**
-提交 [issue](https://github.com/v2macapp/v2mac/issues/new?template=bug_report.md)，附上 macOS 版本、V2Mac 版本（Settings → About）和日志（日志面板中的 Copy All）。请先删除服务器地址和密钥。如果 V2Mac 崩溃了，请同时附上 Settings → General → **Show Crash Reports** 中最新的 V2Mac 或 xray `.ips` 文件。
+设置 → 关于 → **报告问题** 会生成一份包含日志和近期崩溃详情的报告。服务器名称和地址、订阅链接、密钥、访问过的网站和您的账户名称都会被移除。请先阅读并删除不想分享的内容,然后选择 **复制并打开 GitHub**,把它粘贴到 issue 中。V2Mac 不会自行发送任何内容。
 
 ## 常见问题
 
