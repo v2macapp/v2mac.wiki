@@ -16,7 +16,7 @@
 6. Переключатели **режима маршрутизации**, **TUN** и **System Proxy**.
 7. Локальный адрес с кнопкой копирования.
 8. **Update available**, если есть.
-9. Open V2Mac · Settings… · Quit.
+9. Open V2Mac · Connections · Settings… · Quit.
 
 Если kill switch блокирует трафик, когда ничего не подключено, карточка сообщит об этом и предложит **Allow Traffic**.
 

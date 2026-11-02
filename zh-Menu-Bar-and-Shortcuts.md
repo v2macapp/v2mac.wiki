@@ -16,7 +16,7 @@
 6. **路由模式**、**TUN** 和 **System Proxy** 开关。
 7. 本地地址及复制按钮。
 8. **Update available**（如有）。
-9. Open V2Mac · Settings… · Quit。
+9. Open V2Mac · Connections · Settings… · Quit。
 
 若未连接时 Kill Switch 正在阻断流量，会有一张卡片说明并提供 **Allow Traffic**。
 

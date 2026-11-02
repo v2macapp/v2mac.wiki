@@ -19,10 +19,6 @@ App (icon and name) · target `host:port` · time open (green dot) or duration �
   - **Copy** copies the target, host, IP address, paths, PID, or all details as text. With several rows selected: copy their targets or details.
 - **Clear** removes closed rows and the log.
 
-## Map
-
-The **Map** tab shows a globe with an arc per country your open connections go to, plus **Requests** and **Top apps** cards. Countries come from the address (TUN mode, or IP targets) via `geoip.dat`, else from the site's country ending (`.de`). Nothing is looked up outside your Mac.
-
 ## Notes
 
 - Connections are recorded only while this window or the Rules window is open.

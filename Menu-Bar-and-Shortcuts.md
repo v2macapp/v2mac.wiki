@@ -16,7 +16,7 @@ Click the icon. From top to bottom:
 6. **Routing mode**, **TUN** and **System Proxy** switches.
 7. Local address with a copy button.
 8. **Update available**, when there is one.
-9. Open V2Mac · Settings… · Quit.
+9. Open V2Mac · Connections · Settings… · Quit.
 
 If the kill switch is blocking traffic while nothing is connected, a card says so with **Allow Traffic**.
 

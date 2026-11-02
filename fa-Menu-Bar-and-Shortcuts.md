@@ -18,7 +18,7 @@
 6. کلیدهای **حالت مسیریابی**، **TUN** و **System Proxy**.
 7. آدرس محلی با دکمهٔ کپی.
 8. **Update available**، اگر باشد.
-9. Open V2Mac · Settings… · Quit.
+9. Open V2Mac · Connections · Settings… · Quit.
 
 اگر کیل‌سوییچ در حالی که چیزی وصل نیست ترافیک را مسدود کرده باشد، یک کارت این را با **Allow Traffic** می‌گوید.
 
