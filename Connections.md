@@ -6,12 +6,12 @@ Open the **Connections** window from the second glass button at the foot of the 
 
 ## Columns
 
-App (icon and name) · target `host:port` · time open (green dot) or duration · route (**Proxy**, **Direct** or **Block**) with the rule that sent it there, or "No rule · <mode>" · bytes sent and received. Click a column to sort.
+App (icon and name) · target `host:port` · time open (green dot) or duration · route (**Proxy**, **Direct**, **Block**, or purple **Via** with the server's flag and name) with the rule that sent it there, or "No rule · <mode>" · bytes sent and received. Click a column to sort.
 
 ## Tools
 
 - **Group by** (in the filter menu, under the route filter): No grouping, By Host or By Application. Related domains and apps from the same vendor share a row; groups show counts and total traffic.
-- **Filter:** All / Open, and All / Proxy / Direct / Block; search apps and targets.
+- **Filter:** All / Open, and All / Proxy / Direct / Block / Via; search apps and targets.
 - **Colours:** orange **App's proxy setting** for apps that use V2Mac's port by their own setting; purple **Config fallback** for traffic routed by an imported config's own rules.
 - **Event log** at the bottom: each connection as it opens and closes.
 - **Right-click** a connection: open the app or show it (or a command-line tool's exact file) in Finder; open the site in the browser (web ports); add the app or the host to a rule (**Add App to Rule**, **Add Host to Rule**); **Show Rule** opens the rule behind it in the Rules window.

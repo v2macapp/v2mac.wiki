@@ -6,12 +6,12 @@
 
 ## 列
 
-应用（图标和名称）· 目标 `host:port` · 打开时长（绿点）或持续时间 · 路由（**Proxy**、**Direct** 或 **Block**）及送达该路由的规则，或“No rule · <mode>” · 发送和接收的字节。点击列标题排序。
+应用（图标和名称）· 目标 `host:port` · 打开时长（绿点）或持续时间 · 路由（**Proxy**、**Direct**、**Block**，或紫色 **Via** 加服务器的旗帜和名称）及送达该路由的规则，或“No rule · <mode>” · 发送和接收的字节。点击列标题排序。
 
 ## 工具
 
 - **Group by**（在筛选菜单中，路由筛选下方）：不分组、By Host 或 By Application。相关域名和同一厂商的应用合并为一行；分组显示数量和总流量。
-- **筛选：** All / Open，以及 All / Proxy / Direct / Block；搜索应用和目标。
+- **筛选：** All / Open，以及 All / Proxy / Direct / Block / Via；搜索应用和目标。
 - **颜色：** 橙色 **App's proxy setting** 表示应用自行设置使用 V2Mac 端口；紫色 **Config fallback** 表示由导入配置自身规则路由的流量。
 - 底部的**事件日志**：每个连接的打开和关闭。
 - **右键**连接：打开应用，或在访达中显示它（命令行工具则显示其确切文件）；在浏览器中打开网站（仅 Web 端口）；将该应用或主机添加到规则（**Add App to Rule**、**Add Host to Rule**）；**Show Rule** 在规则窗口中打开其背后的规则。
