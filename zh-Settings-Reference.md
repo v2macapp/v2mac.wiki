@@ -29,6 +29,8 @@
 |---|---|
 | 端口（SOCKS5 和 HTTP） | 10808 |
 | Set as system proxy | 关 |
+| Apps using the proxy port：Proxy / Direct / Follow rules（用于自行设置为 127.0.0.1:10808 的应用，在你的规则之前；系统代理开启时不使用） | Proxy |
+| Via rules still apply to these apps（你的经由规则仍会为这些应用分流，在上面的选项之前） | 关 |
 | 用户名 / 密码（可选） | 空 |
 | Allow connections from LAN（显示局域网地址；无密码时警告） | 关 |
 
