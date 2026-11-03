@@ -19,7 +19,7 @@ Turn on **TUN** in the connection bar or the menu bar panel. A virtual network i
 - Your servers' configs never run as root. A small, fixed root process (the *forwarder*) passes the tunnel's traffic to the normal core, which runs as you.
 - **Apple-signed builds** use a privileged helper: V2Mac explains it first, then you approve it once in **System Settings → General → Login Items & Extensions**.
 - **Ad-hoc builds** (the DMG and Homebrew) ask for your administrator password once per app session in a macOS dialog. V2Mac never sees or stores the password. If you close the dialog, the TUN switch turns into **Give Access**: click it to be asked again.
-- In TUN mode apps are not identified, so app rules do not apply; host and IP rules do. See [Routing](Routing).
+- App rules work in TUN mode too, for every app, including command-line tools, Docker and Apple background services. See [Routing](Routing).
 - **If TUN fails** (Settings → Connection): keep the local proxy running (default), or stop the connection.
 
 ## System proxy

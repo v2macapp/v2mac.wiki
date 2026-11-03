@@ -64,7 +64,7 @@ In **Connections**, right-click a row for **Add App to Rule**, **Add Host to Rul
 Write an app as `Telegram.app`, a bundle id (`com.example.chat`), a pattern (`*code*`), a process name (`curl`) or a full path.
 
 - App rules work for apps that use the system proxy or connect to V2Mac's port.
-- In **TUN mode** the app is not known, so only host and IP rules apply.
+- In **TUN mode** app rules apply to every app, including ones that ignore the proxy.
 - With **System Proxy off**, apps you pointed at V2Mac's port yourself skip the rules and use the server (shown orange as **App's proxy setting** in Connections). With System Proxy on, everything through the port follows the rules.
 
 ### Hosts
@@ -122,7 +122,7 @@ Each route rule becomes one rule; its outbound decides the action (`direct`, `bl
 
 Imported rules go after your own, so existing rules keep priority. Afterwards everything is an ordinary V2Mac rule you can edit, reorder or turn off.
 
-**Differences from Proxifier:** V2Mac identifies apps only for traffic that uses the system proxy or its port, not in TUN mode (use host rules there).
+**Differences from Proxifier:** none for app rules: V2Mac identifies apps through the system proxy, its port and in TUN mode.
 
 ## Examples
 

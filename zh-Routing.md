@@ -64,7 +64,7 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 应用可写成 `Telegram.app`、Bundle ID（`com.example.chat`）、通配模式（`*code*`）、进程名（`curl`）或完整路径。
 
 - 应用规则适用于使用系统代理或连接 V2Mac 端口的应用。
-- **TUN 模式**下无法得知应用，只有主机和 IP 规则生效。
+- **TUN 模式**下应用规则适用于所有应用，包括不理会代理的应用。
 - **System Proxy 关闭**时，你手动指向 V2Mac 端口的应用会跳过规则并走服务器（在 Connections 中显示为橙色 **App's proxy setting**）。System Proxy 开启时，经该端口的所有流量都遵循规则。
 
 ### 主机
@@ -122,7 +122,7 @@ V2Mac 可以读取其他应用的规则，迁移时无需重新输入：Proxifie
 
 导入的规则排在你自己的规则之后，现有规则保持优先。之后它们都是普通的 V2Mac 规则，可以编辑、调整顺序或关闭。
 
-**与 Proxifier 的区别：** V2Mac 只能为使用系统代理或其端口的流量识别应用，TUN 模式下不能（请改用主机规则）。
+**与 Proxifier 的区别：** 应用规则方面没有区别：V2Mac 通过系统代理、其端口以及 TUN 模式识别应用。
 
 ## 示例
 
