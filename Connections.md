@@ -6,7 +6,7 @@ Open the **Connections** window from the second glass button at the foot of the 
 
 ## Columns
 
-App (icon and name) · target `host:port` · time open (green dot) or duration · route (**Proxy**, **Direct**, **Block**, or purple **Via** with the server's flag and name) with the rule that sent it there, or "No rule · <mode>" · bytes sent and received. Click a column to sort.
+App (icon and name) · target `host:port` · time open (green dot) or duration · route (**Proxy**, **Direct**, **Block**, or purple **Via** with the server's flag (hover for its name)) with the rule that sent it there, or "No rule · <mode>" · bytes sent and received. Click a column to sort.
 
 ## Tools
 
