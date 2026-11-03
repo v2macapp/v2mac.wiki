@@ -77,3 +77,7 @@ Each kind has its own switch in Settings → Notifications.
 | Delay test finished | A test ends while V2Mac is in the background | Off |
 
 Connection, TUN and test notifications show no banner while a V2Mac window is in front.
+
+Subscription notifications name the subscription and say when it expires and how much traffic is left. Clicking a notification, in Notification Center or in the app, opens the place it is about: a subscription notification opens the main window with that subscription selected, and the button or setting it is about, such as **Update Now** or the TUN switch, flashes briefly.
+
+The **bell** in the main window's toolbar lists the last 50 notifications, newest first. Each kind has its own icon, and a red dot on the bell means something new arrived since you last opened the list.
