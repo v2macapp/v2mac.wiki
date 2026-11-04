@@ -53,7 +53,7 @@ ad-hoc 版本（DMG、Homebrew）每次应用会话询问一次。Apple 签名�
 可以。支持按应用和主机的规则、从 Proxifier、Clash、sing-box、v2rayN 和 Shadowrocket 导入，以及 Block QUIC。见[路由](zh-Routing)。
 
 **局域网中的其他设备能使用吗？**
-可以：Settings → Proxy → **Allow connections from LAN**，最好设置用户名和密码。将其他设备指向你 Mac 的局域网地址和端口。
+可以：Settings → Proxy → **Allow connections from LAN**，最好设置用户名和密码（只有这些设备需要，你 Mac 上的应用不需要）。将其他设备指向你 Mac 的局域网地址和端口。
 
 **支持 Intel Mac 或旧版 macOS 吗？**
 不支持。需要 Apple Silicon 上的 macOS 26 或更高版本。

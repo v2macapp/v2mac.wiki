@@ -53,7 +53,7 @@ Turn on **TUN**.
 Yes. Rules by app and host, import from Proxifier, Clash, sing-box, v2rayN and Shadowrocket, and Block QUIC. See [Routing](Routing).
 
 **Can other devices on my network use it?**
-Yes: Settings → Proxy → **Allow connections from LAN**, ideally with a username and password. Point the other device at your Mac's LAN address and port.
+Yes: Settings → Proxy → **Allow connections from LAN**, ideally with a username and password (only those devices need them; apps on your Mac don't). Point the other device at your Mac's LAN address and port.
 
 **Does it work on Intel Macs or older macOS?**
 No. It needs macOS 26 or later on Apple Silicon.

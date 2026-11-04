@@ -31,8 +31,8 @@ Each tab ends with **Reset to Defaults…**, and General also has **Reset All Se
 | Set as system proxy | Off |
 | Apps using the proxy port: Proxy / Direct / Follow rules (for apps set to 127.0.0.1:10808 themselves, before your rules; not used while the system proxy is on) | Proxy |
 | Via rules still apply to these apps (your Via rules still route them, ahead of the choice above) | Off |
-| Username / Password (optional) | Empty |
 | Allow connections from LAN (shows your LAN address; warns without a password) | Off |
+| Username / Password (optional, shown with LAN on; only other devices are asked for them, apps on this Mac never are) | Empty |
 
 ## Routing
 

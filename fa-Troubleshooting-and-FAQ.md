@@ -55,7 +55,7 @@ DMG نوتاریز نشده. در System Settings → Privacy & Security روی 
 بله. قوانین برنامه و میزبان، وارد کردن از Proxifier، Clash، sing-box، v2rayN و Shadowrocket، و Block QUIC. [مسیریابی](fa-Routing) را ببینید.
 
 **دستگاه‌های دیگر شبکه می‌توانند از آن استفاده کنند؟**
-بله: Settings → Proxy → **Allow connections from LAN**، بهتر است با نام کاربری و رمز. دستگاه دیگر را روی آدرس LAN مک و پورت تنظیم کنید.
+بله: Settings → Proxy → **Allow connections from LAN**، بهتر است با نام کاربری و رمز (فقط همان دستگاه‌ها به آن نیاز دارند، نه برنامه‌های مک شما). دستگاه دیگر را روی آدرس LAN مک و پورت تنظیم کنید.
 
 **روی مک اینتل یا macOS قدیمی‌تر کار می‌کند؟**
 نه. macOS 26 یا جدیدتر روی Apple Silicon لازم است.

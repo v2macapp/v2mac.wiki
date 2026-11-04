@@ -53,7 +53,7 @@ Ad-hoc сборки (DMG, Homebrew) спрашивают раз за сеанс 
 Да. Правила по приложениям и хостам, импорт из Proxifier, Clash, sing-box, v2rayN и Shadowrocket, а также Block QUIC. См. [Маршрутизация](ru-Routing).
 
 **Могут ли им пользоваться другие устройства в сети?**
-Да: Settings → Proxy → **Allow connections from LAN**, лучше с именем пользователя и паролем. Укажите на другом устройстве адрес Mac в LAN и порт.
+Да: Settings → Proxy → **Allow connections from LAN**, лучше с именем пользователя и паролем (они нужны только этим устройствам, приложениям на вашем Mac — нет). Укажите на другом устройстве адрес Mac в LAN и порт.
 
 **Работает ли на Mac с Intel или старой macOS?**
 Нет. Нужна macOS 26 или новее на Apple Silicon.
