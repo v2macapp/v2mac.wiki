@@ -72,6 +72,7 @@
 | If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
 | Outgoing network: Automatic или сеть | Automatic |
 | Kill switch | Выкл |
+| Block local network too | Выкл |
 | Allow insecure servers | Выкл |
 | Show where traffic comes out | Вкл |
 | Country badge on the menu bar icon | Вкл |

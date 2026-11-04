@@ -72,6 +72,7 @@
 | If TUN fails：Keep local proxy running / Stop connection | Keep local proxy running |
 | Outgoing network：Automatic 或某个网络 | Automatic |
 | Kill switch | 关 |
+| Block local network too | 关 |
 | Allow insecure servers | 关 |
 | Show where traffic comes out | 开 |
 | Country badge on the menu bar icon | 开 |

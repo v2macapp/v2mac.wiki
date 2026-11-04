@@ -32,8 +32,11 @@
 
 Settings → Connection → **Kill switch**（默认关闭）。在需要连接期间，Mac 只能访问你的服务器：其他一切都被拒绝，内核重启或 V2Mac 崩溃时也一样。它在自己的 anchor 中使用 macOS 防火墙（pf），不改动你的防火墙规则。
 
-- 始终允许：回环、TUN 接口、DHCP、DNS 和局域网。
-- 开启时，Direct 模式、绕过的地区和“without proxy”下载都无法访问互联网。
+- 始终允许：回环、TUN 接口、DHCP，以及向当前网络 DNS 服务器的域名查询（没有时为 1.1.1.1 和 8.8.8.8）。
+- 局域网（打印机、共享文件夹）仍可访问，除非你开启 **Block local network too**。
+- 开启时，Direct 模式、绕过的地区和“without proxy”下载都无法访问互联网。V2Mac 自己的下载（更新、地区包、Secure Sandbox）只通过连接进行；未连接时会等到你连接。
+- 阻断生效时，之前已打开的连接会被切断。
+- 只有防火墙报告规则已就位时才显示“开启”。若有程序关闭 pf 或更改规则，设置会显示原因，V2Mac 会把规则放回去。
 - 若 V2Mac 意外退出，阻断会保留。下次启动会显示“Kill switch is blocking all traffic”和 **Allow Traffic**。重启 Mac 也会清除。
 
 ## 出口检测与国家徽标

@@ -32,8 +32,11 @@ A dot beside the switch shows what the system uses right now: **green** for V2Ma
 
 Settings → Connection → **Kill switch** (off by default). While a connection is wanted, the Mac can reach only your server: everything else is refused, also while the core restarts or if V2Mac crashes. It uses the macOS firewall (pf) in its own anchor and leaves your firewall rules alone.
 
-- Always allowed: loopback, the TUN interface, DHCP, DNS, and the local network.
-- With it on, Direct mode, bypassed regions and "without proxy" downloads cannot reach the internet.
+- Always allowed: loopback, the TUN interface, DHCP, and name lookups to the network's DNS servers (1.1.1.1 and 8.8.8.8 when it has none).
+- The local network (printers, file shares) stays reachable unless you turn on **Block local network too**.
+- With it on, Direct mode, bypassed regions and "without proxy" downloads cannot reach the internet. V2Mac's own downloads (updates, region packs, the Secure Sandbox) go only through the connection; disconnected, they wait until you connect.
+- Connections opened before the block are cut when it goes up.
+- "On" is shown only when the firewall reports the rules in place. If something turns pf off or changes the rules, Settings shows the reason and V2Mac puts the rules back.
 - If V2Mac stopped unexpectedly, the block stays up. The next launch shows "Kill switch is blocking all traffic" with **Allow Traffic**. A reboot also clears it.
 
 ## Exit check and country badge

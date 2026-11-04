@@ -72,6 +72,7 @@ See [Routing](Routing).
 | If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
 | Outgoing network: Automatic or a network | Automatic |
 | Kill switch | Off |
+| Block local network too | Off |
 | Allow insecure servers | Off |
 | Show where traffic comes out | On |
 | Country badge on the menu bar icon | On |

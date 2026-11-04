@@ -74,6 +74,7 @@
 | If TUN fails: Keep local proxy running / Stop connection | Keep local proxy running |
 | Outgoing network: Automatic یا یک شبکه | Automatic |
 | Kill switch | خاموش |
+| Block local network too | خاموش |
 | Allow insecure servers | خاموش |
 | Show where traffic comes out | روشن |
 | Country badge on the menu bar icon | روشن |
