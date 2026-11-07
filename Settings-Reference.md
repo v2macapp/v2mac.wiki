@@ -95,7 +95,9 @@ Register a WARP device, see plan and WARP+ data, enter a WARP+ key, **Send traff
 
 ## Core
 
-Xray version, **Check for Update**, **Revert to Bundled**.
+Xray version, **Check for Newer Core (Advanced)**, **Revert to Bundled**.
+
+The core that comes with V2Mac, and the one it downloads when a build needs another, is checked against a hash that is part of the signed app. A newer core found with **Check for Newer Core (Advanced)** is checked only against the hash in the same Xray release, so V2Mac asks before installing it. **Revert to Bundled** undoes it.
 
 ## Advanced
 

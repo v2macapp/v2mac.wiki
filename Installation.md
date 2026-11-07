@@ -22,6 +22,18 @@ Homebrew skips the Gatekeeper prompt. After that V2Mac updates itself, also when
    xattr -dr com.apple.quarantine /Applications/V2Mac.app
    ```
 
+## Checking a download
+
+V2Mac is not notarized yet, so macOS can't vouch for the DMG. What you can check:
+
+```sh
+shasum -a 256 ~/Downloads/V2Mac-<version>.dmg
+```
+
+- Compare the result with the release's `.sha256` file and with `sha256` in the [Homebrew cask](https://github.com/v2macapp/homebrew-tap/blob/main/Casks/v2mac.rb). A match shows the file was not damaged or swapped on the way. Both come from the same release, so it does not prove the release itself is genuine.
+- After installing, `codesign --verify --deep --strict /Applications/V2Mac.app` checks that nothing in the app was changed after it was built.
+- In-app updates are stronger: each one is signed with V2Mac's update key, and the app refuses one that isn't.
+
 ## First connection
 
 1. Click **Add Subscription** (⌘N) and paste your subscription URL, or a single `vless://`, `vmess://`, `trojan://`, `ss://` or `hy2://` link.

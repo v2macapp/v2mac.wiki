@@ -95,7 +95,9 @@ TLS fragment 下的 **Find Settings…** 会针对当前服务器测试八种分
 
 ## Core
 
-Xray 版本、**Check for Update**、**Revert to Bundled**。
+Xray 版本、**Check for Newer Core (Advanced)**、**Revert to Bundled**。
+
+V2Mac 自带的内核，以及某个版本需要其他内核时下载的内核，都会用签入应用的哈希校验。通过 **Check for Newer Core (Advanced)** 找到的较新内核只与同一 Xray 发布中的哈希比对，因此 V2Mac 会在安装前询问。**Revert to Bundled** 可撤销。
 
 ## Advanced
 

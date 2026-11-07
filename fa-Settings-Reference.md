@@ -97,7 +97,9 @@
 
 ## Core
 
-نسخهٔ Xray، **Check for Update**، **Revert to Bundled**.
+نسخهٔ Xray، **Check for Newer Core (Advanced)**، **Revert to Bundled**.
+
+هسته‌ای که همراه V2Mac می‌آید، و هسته‌ای که وقتی یک نسخه به هستهٔ دیگری نیاز دارد دانلود می‌شود، با هشی بررسی می‌شود که بخشی از برنامهٔ امضاشده است. هستهٔ جدیدتری که با **Check for Newer Core (Advanced)** پیدا شود فقط با هش همان انتشار Xray بررسی می‌شود، برای همین V2Mac پیش از نصب آن می‌پرسد. **Revert to Bundled** آن را برمی‌گرداند.
 
 ## Advanced
 

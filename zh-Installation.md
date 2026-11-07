@@ -22,6 +22,18 @@ Homebrew 可跳过 Gatekeeper 提示。之后 V2Mac 会自动更新，通过 Hom
    xattr -dr com.apple.quarantine /Applications/V2Mac.app
    ```
 
+## 校验下载
+
+V2Mac 尚未经过公证，因此 macOS 无法为 DMG 担保。你可以自行检查：
+
+```sh
+shasum -a 256 ~/Downloads/V2Mac-<version>.dmg
+```
+
+- 将结果与该版本的 `.sha256` 文件以及 [Homebrew cask](https://github.com/v2macapp/homebrew-tap/blob/main/Casks/v2mac.rb) 中的 `sha256` 比对。一致说明文件在传输中没有损坏或被替换。两者来自同一次发布，因此不能证明发布本身是真的。
+- 安装后，`codesign --verify --deep --strict /Applications/V2Mac.app` 会检查应用在构建后是否被改动。
+- 应用内更新更可靠：每次更新都用 V2Mac 的更新密钥签名，未签名的更新会被拒绝。
+
 ## 首次连接
 
 1. 点击 **Add Subscription**（⌘N），粘贴订阅地址，或单个 `vless://`、`vmess://`、`trojan://`、`ss://`、`hy2://` 链接。

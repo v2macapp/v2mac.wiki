@@ -95,7 +95,9 @@
 
 ## Core
 
-Версия Xray, **Check for Update**, **Revert to Bundled**.
+Версия Xray, **Check for Newer Core (Advanced)**, **Revert to Bundled**.
+
+Ядро, которое поставляется с V2Mac, и ядро, которое он скачивает, когда сборке нужно другое, проверяются по хешу, входящему в подписанное приложение. Более новое ядро, найденное через **Check for Newer Core (Advanced)**, сверяется только с хешем из того же релиза Xray, поэтому V2Mac спрашивает перед установкой. **Revert to Bundled** отменяет это.
 
 ## Advanced
 
