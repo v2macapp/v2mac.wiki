@@ -8,6 +8,7 @@
 - [Menu Bar and Shortcuts](Menu-Bar-and-Shortcuts)
 - [Settings Reference](Settings-Reference)
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
+- [Known Limitations](Known-Limitations)
 
 **[فارسی](fa-Home)**
 - [نصب](fa-Installation)
@@ -19,6 +20,7 @@
 - [نوار منو و میان‌برها](fa-Menu-Bar-and-Shortcuts)
 - [مرجع تنظیمات](fa-Settings-Reference)
 - [عیب‌یابی و پرسش‌ها](fa-Troubleshooting-and-FAQ)
+- [محدودیت‌های شناخته‌شده](fa-Known-Limitations)
 
 **[简体中文](zh-Home)**
 - [安装](zh-Installation)
@@ -30,6 +32,7 @@
 - [菜单栏与快捷方式](zh-Menu-Bar-and-Shortcuts)
 - [设置参考](zh-Settings-Reference)
 - [故障排除与常见问题](zh-Troubleshooting-and-FAQ)
+- [已知限制](zh-Known-Limitations)
 
 **[Русский](ru-Home)**
 - [Установка](ru-Installation)
@@ -41,3 +44,4 @@
 - [Строка меню](ru-Menu-Bar-and-Shortcuts)
 - [Справочник настроек](ru-Settings-Reference)
 - [Решение проблем и FAQ](ru-Troubleshooting-and-FAQ)
+- [Известные ограничения](ru-Known-Limitations)
