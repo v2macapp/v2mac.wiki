@@ -20,12 +20,12 @@
 | یک لینک | یک لینک `vless://`، `vmess://`، `trojan://`، `ss://`، `hy2://` (و WireGuard، SOCKS، HTTP) در همان پنجره. به **Custom Configs** می‌رود. |
 | کلیک روی لینک | لینک‌های اشتراک‌گذاری و دکمهٔ `v2mac://install-config?url=…` ارائه‌دهنده در V2Mac باز می‌شوند. |
 | کد QR | اسکرین‌شات QR را بچسبانید یا تصویر QR را روی پنجره رها کنید. |
-| فایل | کانفیگ‌های JSON ایکس‌ری را روی پنجره رها کنید. |
+| فایل | فایل‌های کانفیگ یا لینک‌های اشتراک‌گذاری را روی پنجره رها کنید. هنگام کشیدن، پنجره تیره می‌شود و **برای وارد کردن رها کنید** را نشان می‌دهد. |
 | دستی | **Enter Details Manually…** در پنجرهٔ افزودن، یا File → New Server… (⇧⌘N). |
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="پنجرهٔ Add Subscription" width="480"></p>
 
-محتوای اشتراک می‌تواند فهرست لینک‌ها، base64 آن فهرست، یا JSON ایکس‌ری (یک کانفیگ، آرایه‌ای از کانفیگ‌ها یا یک outbound) باشد. Clash / Mihomo YAML و JSON سینگ‌باکس هم کار می‌کنند، چه به‌صورت اشتراک، چه متن چسبانده‌شده یا فایل کشیده‌شده: سرورهای VLESS، VMess، Trojan، Shadowsocks، Hysteria2، SOCKS و HTTP آن‌ها خوانده می‌شوند و بقیه (TUIC، WireGuard) کنار گذاشته و شمرده می‌شوند.
+محتوای اشتراک می‌تواند فهرست لینک‌ها، base64 آن فهرست، یا JSON ایکس‌ری (یک کانفیگ، آرایه‌ای از کانفیگ‌ها یا یک outbound) باشد. Clash / Mihomo YAML، JSON سینگ‌باکس و سرورهای خروجی‌گرفته از Shadowrocket هم کار می‌کنند، چه به‌صورت اشتراک، چه متن چسبانده‌شده یا فایل کشیده‌شده: سرورهای VLESS، VMess، Trojan، Shadowsocks، Hysteria2، SOCKS و HTTP آن‌ها خوانده می‌شوند و بقیه (TUIC، WireGuard) کنار گذاشته و شمرده می‌شوند.
 
 هر اشتراک می‌تواند نام، رنگ (آیکن، برچسب و نقطه‌ها را رنگ می‌کند) و User-Agent خودش را داشته باشد.
 

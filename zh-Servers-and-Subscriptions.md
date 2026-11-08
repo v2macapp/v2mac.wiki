@@ -18,12 +18,12 @@
 | 单个链接 | 在同一窗口粘贴 `vless://`、`vmess://`、`trojan://`、`ss://`、`hy2://`（以及 WireGuard、SOCKS、HTTP）链接，进入 **Custom Configs**。 |
 | 点击链接 | 分享链接和服务商的 `v2mac://install-config?url=…` 按钮会在 V2Mac 中打开。 |
 | 二维码 | 粘贴二维码截图，或将二维码图片拖到窗口。 |
-| 文件 | 将 Xray JSON 配置拖到窗口。 |
+| 文件 | 将配置文件或分享链接拖到窗口。拖动时窗口变暗并显示 **松开以导入**。 |
 | 手动 | 添加窗口中的 **Enter Details Manually…**，或 File → New Server…（⇧⌘N）。 |
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription 对话框" width="480"></p>
 
-支持的订阅内容：分享链接列表、该列表的 base64，或 Xray JSON（单个配置、配置数组或单个 outbound）。Clash / Mihomo YAML 和 sing-box JSON 也可以使用，无论是订阅、粘贴的文本还是拖入的文件：会读取其中的 VLESS、VMess、Trojan、Shadowsocks、Hysteria2、SOCKS 和 HTTP 服务器，其余（TUIC、WireGuard）会被跳过并计数。
+支持的订阅内容：分享链接列表、该列表的 base64，或 Xray JSON（单个配置、配置数组或单个 outbound）。Clash / Mihomo YAML、sing-box JSON 和从 Shadowrocket 导出的服务器也可以使用，无论是订阅、粘贴的文本还是拖入的文件：会读取其中的 VLESS、VMess、Trojan、Shadowsocks、Hysteria2、SOCKS 和 HTTP 服务器，其余（TUIC、WireGuard）会被跳过并计数。
 
 每个订阅可以有自己的名称、颜色（用于图标、标签和圆点）和 User-Agent。
 

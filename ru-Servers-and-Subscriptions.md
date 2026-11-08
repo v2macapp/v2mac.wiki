@@ -18,12 +18,12 @@
 | Одна ссылка | Вставьте ссылку `vless://`, `vmess://`, `trojan://`, `ss://`, `hy2://` (а также WireGuard, SOCKS, HTTP) в том же окне. Она попадёт в **Custom Configs**. |
 | Щелчок по ссылке | Ссылки и кнопка провайдера `v2mac://install-config?url=…` открываются в V2Mac. |
 | QR-код | Вставьте скриншот QR или перетащите изображения QR на окно. |
-| Файлы | Перетащите JSON-конфиги Xray на окно. |
+| Файлы | Перетащите на окно файлы конфигов или ссылки. Пока вы тянете, окно затемняется и показывает **Отпустите для импорта**. |
 | Вручную | **Enter Details Manually…** в окне добавления или File → New Server… (⇧⌘N). |
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Окно Add Subscription" width="480"></p>
 
-Поддерживаемое содержимое подписки: список ссылок, его base64 или JSON Xray (один конфиг, массив конфигов или один outbound). Clash / Mihomo YAML и JSON sing-box тоже работают — как подписка, вставленный текст или перетащенный файл: читаются их серверы VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS и HTTP, остальные (TUIC, WireGuard) пропускаются и подсчитываются.
+Поддерживаемое содержимое подписки: список ссылок, его base64 или JSON Xray (один конфиг, массив конфигов или один outbound). Clash / Mihomo YAML, JSON sing-box и серверы, экспортированные из Shadowrocket, тоже работают — как подписка, вставленный текст или перетащенный файл: читаются их серверы VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS и HTTP, остальные (TUIC, WireGuard) пропускаются и подсчитываются.
 
 У каждой подписки может быть своё имя, цвет (иконка, метки, точки) и User-Agent.
 

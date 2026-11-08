@@ -18,12 +18,12 @@
 | Single link | Paste a `vless://`, `vmess://`, `trojan://`, `ss://`, `hy2://` (and WireGuard, SOCKS, HTTP) link in the same sheet. It goes to **Custom Configs**. |
 | Click a link | Share links and a provider's `v2mac://install-config?url=…` button open in V2Mac. |
 | QR code | Paste a QR screenshot, or drop QR images on the window. |
-| Files | Drop Xray JSON configs on the window. |
+| Files | Drop config files or share links on the window. It dims and shows **Drop to Import** while you drag. |
 | By hand | **Enter Details Manually…** in the Add sheet, or File → New Server… (⇧⌘N). |
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/add-subscription.png" alt="Add Subscription dialog" width="480"></p>
 
-Supported subscription bodies: a list of share links, base64 of such a list, or Xray JSON (one config, an array of configs, or a single outbound). Clash / Mihomo YAML and sing-box JSON work too, as a subscription, pasted text or a dropped file: their VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS and HTTP servers are read, the rest (TUIC, WireGuard) are skipped and counted.
+Supported subscription bodies: a list of share links, base64 of such a list, or Xray JSON (one config, an array of configs, or a single outbound). Clash / Mihomo YAML, sing-box JSON and servers exported from Shadowrocket work too, as a subscription, pasted text or a dropped file: their VLESS, VMess, Trojan, Shadowsocks, Hysteria2, SOCKS and HTTP servers are read, the rest (TUIC, WireGuard) are skipped and counted.
 
 Each subscription can have its own name, colour (tints its icon, tags and dots) and User-Agent.
 
