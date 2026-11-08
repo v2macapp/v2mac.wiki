@@ -2,7 +2,7 @@
 
 V2Mac 是一款免费开源的 [Xray-core](https://github.com/XTLS/Xray-core) 菜单栏客户端，适用于 macOS 26 及以上（Apple Silicon）。粘贴订阅链接、选择服务器，即可获得本地 SOCKS5 + HTTP 代理；或打开 TUN 模式让整台 Mac 走代理。
 
-**语言：** [English](Home) · [فارسی](fa-Home) · 简体中文 · [Русский](ru-Home)
+**语言：** [English](Home) · [فارسی](fa-Home) · 简体中文 · [繁體中文](zh-Hant-Home) · [Русский](ru-Home)
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="V2Mac 主窗口" width="760"></p>
 

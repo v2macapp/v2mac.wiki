@@ -34,6 +34,18 @@
 - [故障排除与常见问题](zh-Troubleshooting-and-FAQ)
 - [已知限制](zh-Known-Limitations)
 
+**[繁體中文](zh-Hant-Home)**
+- [安裝](zh-Hant-Installation)
+- [伺服器與訂閱](zh-Hant-Servers-and-Subscriptions)
+- [連線](zh-Hant-Connecting)
+- [路由](zh-Hant-Routing)
+- [連線列表](zh-Hant-Connections)
+- [安全沙盒（測試版）](zh-Hant-Sandbox)
+- [選單列與快捷鍵](zh-Hant-Menu-Bar-and-Shortcuts)
+- [設定參考](zh-Hant-Settings-Reference)
+- [疑難排解與常見問題](zh-Hant-Troubleshooting-and-FAQ)
+- [已知限制](zh-Hant-Known-Limitations)
+
 **[Русский](ru-Home)**
 - [Установка](ru-Installation)
 - [Серверы и подписки](ru-Servers-and-Subscriptions)

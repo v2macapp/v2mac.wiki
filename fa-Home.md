@@ -4,7 +4,7 @@
 
 V2Mac یک کلاینت رایگان و متن‌باز [Xray-core](https://github.com/XTLS/Xray-core) در نوار منوی macOS 26 به بعد (Apple Silicon) است. لینک اشتراک را بچسبانید، یک سرور انتخاب کنید و یک پراکسی محلی SOCKS5 + HTTP دارید؛ یا حالت TUN را روشن کنید تا کل مک از آن عبور کند.
 
-**زبان‌ها:** [English](Home) · فارسی · [简体中文](zh-Home) · [Русский](ru-Home)
+**زبان‌ها:** [English](Home) · فارسی · [简体中文](zh-Home) · [繁體中文](zh-Hant-Home) · [Русский](ru-Home)
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="پنجرهٔ اصلی V2Mac" width="760"></p>
 

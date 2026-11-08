@@ -2,7 +2,7 @@
 
 V2Mac is a free, open-source menu bar client for [Xray-core](https://github.com/XTLS/Xray-core) on macOS 26+ (Apple Silicon). Paste a subscription link, pick a server, and you get a local SOCKS5 + HTTP proxy, or turn on TUN mode to send the whole Mac through it.
 
-**Languages:** English · [فارسی](fa-Home) · [简体中文](zh-Home) · [Русский](ru-Home)
+**Languages:** English · [فارسی](fa-Home) · [简体中文](zh-Home) · [繁體中文](zh-Hant-Home) · [Русский](ru-Home)
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="V2Mac main window" width="760"></p>
 

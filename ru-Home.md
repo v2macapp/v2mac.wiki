@@ -2,7 +2,7 @@
 
 V2Mac — бесплатный клиент [Xray-core](https://github.com/XTLS/Xray-core) с открытым кодом для строки меню macOS 26 и новее (Apple Silicon). Вставьте ссылку подписки, выберите сервер — и у вас локальный прокси SOCKS5 + HTTP; или включите режим TUN, чтобы через него шёл весь Mac.
 
-**Языки:** [English](Home) · [فارسی](fa-Home) · [简体中文](zh-Home) · Русский
+**Языки:** [English](Home) · [فارسی](fa-Home) · [简体中文](zh-Home) · [繁體中文](zh-Hant-Home) · Русский
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/main.png" alt="Главное окно V2Mac" width="760"></p>
 
