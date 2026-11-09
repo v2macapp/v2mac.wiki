@@ -1,5 +1,7 @@
 # 故障排除與常見問題
 
+需要 **macOS 14 或更高版本**，支援 **Apple Silicon 和 Intel**。 Apple Silicon 請選擇一般 DMG，Intel 請選擇 **Intel DMG**（`-intel.dmg`）。安全沙盒需要 Apple Silicon 和 macOS 26 或更高版本。Liquid Glass 和控制中心需要 macOS 26；macOS 14/15 使用標準控制項。Apple Intelligence 網域建議需要 macOS 26 和可用的本機模型；Spotlight 伺服器索引需要 macOS 15。
+
 ## 故障排除
 
 **“無法打開 V2Mac” / “Apple 無法驗證…”**
@@ -56,7 +58,7 @@ ad-hoc 版本（DMG、Homebrew）每次應用會話詢問一次。Apple 簽名�
 可以：Settings → Proxy → **Allow connections from LAN**，最好設定使用者名和密碼（只有這些設備需要，你 Mac 上的應用不需要）。將其他設備指向你 Mac 的局域網地址和端口。
 
 **支持 Intel Mac 或舊版 macOS 嗎？**
-不支持。需要 Apple Silicon 上的 macOS 26 或更高版本。
+需要 **macOS 14 或更高版本**，支援 **Apple Silicon 和 Intel**。
 
 **V2Mac 會收集資料嗎？**
 不會。見[設定參考](zh-Hant-Settings-Reference)。

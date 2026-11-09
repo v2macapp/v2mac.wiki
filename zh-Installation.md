@@ -1,9 +1,11 @@
 # 安装
 
+需要 **macOS 14 或更高版本**，支持 **Apple Silicon 和 Intel**。 Apple Silicon 请选择常规 DMG，Intel 请选择 **Intel DMG**（`-intel.dmg`）。安全沙盒需要 Apple Silicon 和 macOS 26 或更高版本。Liquid Glass 和控制中心需要 macOS 26；macOS 14/15 使用标准控件。Apple Intelligence 域名建议需要 macOS 26 和可用的本机模型；Spotlight 服务器索引需要 macOS 15。
+
 ## 系统要求
 
-- macOS 26 或更高版本
-- Apple Silicon（M1 或更新）。不支持 Intel Mac。
+- macOS 14 或更高版本
+- Apple Silicon / Intel。
 
 ## Homebrew（推荐）
 

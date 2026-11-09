@@ -1,8 +1,10 @@
 <div dir="rtl">
 
+به **macOS 14 یا جدیدتر** روی **Apple Silicon یا Intel** نیاز دارد. برای Apple Silicon فایل DMG معمولی و برای Intel فایل **Intel DMG** با پسوند `-intel.dmg` را بگیرید. سندباکس امن به Apple Silicon و macOS 26 یا جدیدتر نیاز دارد. Liquid Glass و مرکز کنترل به macOS 26 نیاز دارند؛ macOS 14 و 15 از کنترل‌های استاندارد استفاده می‌کنند. پیشنهاد دامنه با Apple Intelligence به macOS 26 و مدل محلی در دسترس نیاز دارد؛ نمایه‌سازی سرورها در Spotlight به macOS 15 نیاز دارد.
+
 # ویکی V2Mac
 
-V2Mac یک کلاینت رایگان و متن‌باز [Xray-core](https://github.com/XTLS/Xray-core) در نوار منوی macOS 26 به بعد (Apple Silicon) است. لینک اشتراک را بچسبانید، یک سرور انتخاب کنید و یک پراکسی محلی SOCKS5 + HTTP دارید؛ یا حالت TUN را روشن کنید تا کل مک از آن عبور کند.
+V2Mac یک کلاینت رایگان و متن‌باز [Xray-core](https://github.com/XTLS/Xray-core) در نوار منوی macOS 14 به بعد (Apple Silicon / Intel) است. لینک اشتراک را بچسبانید، یک سرور انتخاب کنید و یک پراکسی محلی SOCKS5 + HTTP دارید؛ یا حالت TUN را روشن کنید تا کل مک از آن عبور کند.
 
 **زبان‌ها:** [English](Home) · فارسی · [简体中文](zh-Home) · [繁體中文](zh-Hant-Home) · [Русский](ru-Home)
 

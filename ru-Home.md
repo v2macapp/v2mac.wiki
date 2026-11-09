@@ -1,6 +1,8 @@
 # Вики V2Mac
 
-V2Mac — бесплатный клиент [Xray-core](https://github.com/XTLS/Xray-core) с открытым кодом для строки меню macOS 26 и новее (Apple Silicon). Вставьте ссылку подписки, выберите сервер — и у вас локальный прокси SOCKS5 + HTTP; или включите режим TUN, чтобы через него шёл весь Mac.
+Нужна **macOS 14 или новее** на **Apple Silicon или Intel**. Для Apple Silicon выберите обычный DMG, для Intel — **Intel DMG** (`-intel.dmg`). Для безопасной песочницы нужны Apple Silicon и macOS 26 или новее. Liquid Glass и Пункт управления требуют macOS 26; в macOS 14/15 используются стандартные элементы. Подсказки доменов Apple Intelligence требуют macOS 26 и доступную локальную модель; индексирование серверов в Spotlight требует macOS 15.
+
+V2Mac — бесплатный клиент [Xray-core](https://github.com/XTLS/Xray-core) с открытым кодом для строки меню macOS 14 и новее (Apple Silicon / Intel). Вставьте ссылку подписки, выберите сервер — и у вас локальный прокси SOCKS5 + HTTP; или включите режим TUN, чтобы через него шёл весь Mac.
 
 **Языки:** [English](Home) · [فارسی](fa-Home) · [简体中文](zh-Home) · [繁體中文](zh-Hant-Home) · Русский
 

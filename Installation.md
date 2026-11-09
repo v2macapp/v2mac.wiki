@@ -1,9 +1,11 @@
 # Installation
 
+Requires **macOS 14 or later** on **Apple Silicon or Intel**. Choose the regular DMG for Apple Silicon or the **Intel DMG** (`-intel.dmg`) for Intel. Secure Sandbox requires Apple Silicon and macOS 26 or later. Liquid Glass and Control Center require macOS 26; macOS 14/15 use standard controls. Apple Intelligence domain suggestions require macOS 26 and an available on-device model; Spotlight server indexing requires macOS 15.
+
 ## Requirements
 
-- macOS 26 or later
-- Apple Silicon (M1 or newer). Intel Macs are not supported.
+- macOS 14 or later
+- Apple Silicon or Intel.
 
 ## Homebrew (recommended)
 

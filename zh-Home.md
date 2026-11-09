@@ -1,6 +1,8 @@
 # V2Mac Wiki
 
-V2Mac 是一款免费开源的 [Xray-core](https://github.com/XTLS/Xray-core) 菜单栏客户端，适用于 macOS 26 及以上（Apple Silicon）。粘贴订阅链接、选择服务器，即可获得本地 SOCKS5 + HTTP 代理；或打开 TUN 模式让整台 Mac 走代理。
+需要 **macOS 14 或更高版本**，支持 **Apple Silicon 和 Intel**。 Apple Silicon 请选择常规 DMG，Intel 请选择 **Intel DMG**（`-intel.dmg`）。安全沙盒需要 Apple Silicon 和 macOS 26 或更高版本。Liquid Glass 和控制中心需要 macOS 26；macOS 14/15 使用标准控件。Apple Intelligence 域名建议需要 macOS 26 和可用的本机模型；Spotlight 服务器索引需要 macOS 15。
+
+V2Mac 是一款免费开源的 [Xray-core](https://github.com/XTLS/Xray-core) 菜单栏客户端，适用于 macOS 14 及以上（Apple Silicon / Intel）。粘贴订阅链接、选择服务器，即可获得本地 SOCKS5 + HTTP 代理；或打开 TUN 模式让整台 Mac 走代理。
 
 **语言：** [English](Home) · [فارسی](fa-Home) · 简体中文 · [繁體中文](zh-Hant-Home) · [Русский](ru-Home)
 

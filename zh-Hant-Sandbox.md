@@ -1,5 +1,7 @@
 # 安全沙盒（測試版）
 
+需要 **macOS 14 或更高版本**，支援 **Apple Silicon 和 Intel**。 Apple Silicon 請選擇一般 DMG，Intel 請選擇 **Intel DMG**（`-intel.dmg`）。安全沙盒需要 Apple Silicon 和 macOS 26 或更高版本。Liquid Glass 和控制中心需要 macOS 26；macOS 14/15 使用標準控制項。Apple Intelligence 網域建議需要 macOS 26 和可用的本機模型；Spotlight 伺服器索引需要 macOS 15。
+
 安全沙盒在**迷你虛擬機**中運行應用，每個虛擬機使用自己的伺服器。每個應用都作為獨立的 Mac 應用打開，有自己的窗口和程序塢圖標；除了通過你為其迷你虛擬機選擇的伺服器，它無法訪問互聯網。如果該伺服器停止工作，應用就會斷網，絕不會回落到你的普通連線。
 
 在你第一次打開沙盒之前，不會下載任何內容。

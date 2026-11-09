@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+به **macOS 14 یا جدیدتر** روی **Apple Silicon یا Intel** نیاز دارد. برای Apple Silicon فایل DMG معمولی و برای Intel فایل **Intel DMG** با پسوند `-intel.dmg` را بگیرید. سندباکس امن به Apple Silicon و macOS 26 یا جدیدتر نیاز دارد. Liquid Glass و مرکز کنترل به macOS 26 نیاز دارند؛ macOS 14 و 15 از کنترل‌های استاندارد استفاده می‌کنند. پیشنهاد دامنه با Apple Intelligence به macOS 26 و مدل محلی در دسترس نیاز دارد؛ نمایه‌سازی سرورها در Spotlight به macOS 15 نیاز دارد.
+
 # عیب‌یابی و پرسش‌های رایج
 
 ## عیب‌یابی
@@ -58,7 +60,7 @@ DMG نوتاریز نشده. در System Settings → Privacy & Security روی 
 بله: Settings → Proxy → **Allow connections from LAN**، بهتر است با نام کاربری و رمز (فقط همان دستگاه‌ها به آن نیاز دارند، نه برنامه‌های مک شما). دستگاه دیگر را روی آدرس LAN مک و پورت تنظیم کنید.
 
 **روی مک اینتل یا macOS قدیمی‌تر کار می‌کند؟**
-نه. macOS 26 یا جدیدتر روی Apple Silicon لازم است.
+به **macOS 14 یا جدیدتر** روی **Apple Silicon یا Intel** نیاز دارد.
 
 **V2Mac داده جمع می‌کند؟**
 نه. [مرجع تنظیمات](fa-Settings-Reference) را ببینید.

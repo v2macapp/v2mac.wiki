@@ -1,5 +1,7 @@
 # 已知限制
 
+需要 **macOS 14 或更高版本**，支援 **Apple Silicon 和 Intel**。 Apple Silicon 請選擇一般 DMG，Intel 請選擇 **Intel DMG**（`-intel.dmg`）。安全沙盒需要 Apple Silicon 和 macOS 26 或更高版本。Liquid Glass 和控制中心需要 macOS 26；macOS 14/15 使用標準控制項。Apple Intelligence 網域建議需要 macOS 26 和可用的本機模型；Spotlight 伺服器索引需要 macOS 15。
+
 每種模式保護什麼，不保護什麼。如果 V2Mac 的表現比本頁所說的更差，那就是 bug：請私下報告（見倉庫中的 `SECURITY.md`）。
 
 ## 每種模式覆蓋的範圍

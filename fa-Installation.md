@@ -1,11 +1,13 @@
 <div dir="rtl">
 
+به **macOS 14 یا جدیدتر** روی **Apple Silicon یا Intel** نیاز دارد. برای Apple Silicon فایل DMG معمولی و برای Intel فایل **Intel DMG** با پسوند `-intel.dmg` را بگیرید. سندباکس امن به Apple Silicon و macOS 26 یا جدیدتر نیاز دارد. Liquid Glass و مرکز کنترل به macOS 26 نیاز دارند؛ macOS 14 و 15 از کنترل‌های استاندارد استفاده می‌کنند. پیشنهاد دامنه با Apple Intelligence به macOS 26 و مدل محلی در دسترس نیاز دارد؛ نمایه‌سازی سرورها در Spotlight به macOS 15 نیاز دارد.
+
 # نصب
 
 ## پیش‌نیازها
 
-- macOS 26 یا جدیدتر
-- Apple Silicon (M1 یا جدیدتر). مک‌های اینتل پشتیبانی نمی‌شوند.
+- macOS 14 یا جدیدتر
+- Apple Silicon یا Intel.
 
 ## Homebrew (پیشنهادی)
 

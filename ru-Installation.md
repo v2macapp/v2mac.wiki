@@ -1,9 +1,11 @@
 # Установка
 
+Нужна **macOS 14 или новее** на **Apple Silicon или Intel**. Для Apple Silicon выберите обычный DMG, для Intel — **Intel DMG** (`-intel.dmg`). Для безопасной песочницы нужны Apple Silicon и macOS 26 или новее. Liquid Glass и Пункт управления требуют macOS 26; в macOS 14/15 используются стандартные элементы. Подсказки доменов Apple Intelligence требуют macOS 26 и доступную локальную модель; индексирование серверов в Spotlight требует macOS 15.
+
 ## Требования
 
-- macOS 26 или новее
-- Apple Silicon (M1 и новее). Mac на Intel не поддерживаются.
+- macOS 14 или новее
+- Apple Silicon или Intel.
 
 ## Homebrew (рекомендуется)
 

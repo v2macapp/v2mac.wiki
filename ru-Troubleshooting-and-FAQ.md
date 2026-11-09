@@ -1,5 +1,7 @@
 # Решение проблем и FAQ
 
+Нужна **macOS 14 или новее** на **Apple Silicon или Intel**. Для Apple Silicon выберите обычный DMG, для Intel — **Intel DMG** (`-intel.dmg`). Для безопасной песочницы нужны Apple Silicon и macOS 26 или новее. Liquid Glass и Пункт управления требуют macOS 26; в macOS 14/15 используются стандартные элементы. Подсказки доменов Apple Intelligence требуют macOS 26 и доступную локальную модель; индексирование серверов в Spotlight требует macOS 15.
+
 ## Решение проблем
 
 **«Не удаётся открыть V2Mac» / «Apple не может проверить…»**
@@ -56,7 +58,7 @@ Ad-hoc сборки (DMG, Homebrew) спрашивают раз за сеанс 
 Да: Settings → Proxy → **Allow connections from LAN**, лучше с именем пользователя и паролем (они нужны только этим устройствам, приложениям на вашем Mac — нет). Укажите на другом устройстве адрес Mac в LAN и порт.
 
 **Работает ли на Mac с Intel или старой macOS?**
-Нет. Нужна macOS 26 или новее на Apple Silicon.
+Нужна **macOS 14 или новее** на **Apple Silicon или Intel**.
 
 **Собирает ли V2Mac данные?**
 Нет. См. [Справочник настроек](ru-Settings-Reference).

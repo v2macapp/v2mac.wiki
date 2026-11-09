@@ -1,5 +1,7 @@
 # Secure Sandbox (beta)
 
+Requires **macOS 14 or later** on **Apple Silicon or Intel**. Choose the regular DMG for Apple Silicon or the **Intel DMG** (`-intel.dmg`) for Intel. Secure Sandbox requires Apple Silicon and macOS 26 or later. Liquid Glass and Control Center require macOS 26; macOS 14/15 use standard controls. Apple Intelligence domain suggestions require macOS 26 and an available on-device model; Spotlight server indexing requires macOS 15.
+
 The Secure Sandbox runs apps in **mini VMs**, each with its own server. Every app opens as its own Mac app, with its own window and Dock icon, and nothing it does can reach the internet except through the server you pick for its mini VM. If that server stops working, the app is cut off; it never falls back to your normal connection.
 
 Nothing is downloaded until you open the sandbox for the first time.
