@@ -100,7 +100,7 @@ An app withdrawn from the store shows a warning sign; open **Verify Installation
 
 ## Settings → Sandbox
 
-- **Version**: the installed sandbox. When a newer sandbox is out, an update button appears beside **Sandbox** in the sidebar (with a notification and a card in the menu bar), and **Update Now** downloads it. Your mini VMs and their data stay; open sandbox apps close first. An update downloads only what changed, usually a few megabytes; a part that fails its check is downloaded in full.
+- **Version**: the installed sandbox. When a newer sandbox is out, an update button appears beside **Sandbox** in the sidebar (with a notification and a card in the menu bar), and **Update Now** downloads it. Your mini VMs and their data stay; open sandbox apps close first. An update downloads only what changed, usually a few megabytes; a part that fails its check is downloaded in full. V2Mac looks for a new sandbox every hour; **Check Now** looks right away.
 - **Memory limit**: the most memory the sandbox may use while it runs. A new limit applies from its next start.
 - **Disk space used**, and **Remove Sandbox…**, which deletes the sandbox, every mini VM with its data, and the sandbox apps. You can download it again later.
 
