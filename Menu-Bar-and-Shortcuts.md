@@ -9,7 +9,7 @@ Outline when off, animated while connecting or switching, filled when connected,
 Click the icon. From top to bottom:
 
 1. **Connect control** with the state, the active server, its group and delay.
-2. **Exit location** (with copy), the traffic graph of the last minute and live rates, and this session's data.
+2. **Exit location** (with copy), the traffic graph of the last minute and live rates, and this session's data. Blue is traffic through the server, green is traffic that goes direct; rates and data read *through the server / total*.
 3. **Subscription:** days left, used / total traffic, Support and Account links (when the provider sends them).
 4. **Recent:** the last three other servers you connected to.
 5. **The active group:** the active server and the fastest tested servers. **Test** re-tests the group.
