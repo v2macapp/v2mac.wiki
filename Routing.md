@@ -36,7 +36,7 @@ Every change is a draft: the changed rules get a dot, ⌘Z undoes, and **Apply**
 ### A rule
 
 - **Send to:** **Proxy** (the server you are connected to), **Via** a server or a group (the group's fastest server that answers), **Direct** or **Block**.
-- **Matches any of:** apps, domains, exact names, keywords, addresses and ranges, countries and service lists. Type in the one field and pick from the suggestions (installed apps, services with their sizes, countries), paste many lines at once, or click **Browse…** for an app checklist, service tiles and the world map. Right-click a site to read it as an exact name, a keyword or a regular expression. Click an app to see what it matches on this Mac.
+- **Matches any of:** apps, domains, exact names, keywords, addresses and ranges, countries and service lists. Type in the one field and pick from the suggestions (installed apps, services with their sizes, countries), paste many lines at once, or click **Browse…** for an app checklist, service tiles and the world map. Right-click a site to read it as an exact name, a keyword or a regular expression. Click an app to see what it matches on this Mac. The map's list shows every country; the app ships the address ranges of only a few, so the rest have a download button that fetches every country's ranges at once (about 16 MB).
 - **Only when** (optional): ports (`443`, `8000-8100`), TCP or UDP, the protocol (TLS, HTTP, QUIC, BitTorrent) and apps. Every item must also meet these. For example, a rule with `*.example.com` and "Only when: Safari" matches only Safari's traffic to that site.
 
 A rule with only "Only when" and no items matches all such traffic: "UDP, BitTorrent → Direct" sends torrents direct.
