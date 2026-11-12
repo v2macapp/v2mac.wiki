@@ -27,7 +27,7 @@ Bypass regions needs at least one region pack. Enable it in Settings → Routing
 
 Open **Rules** from the glass button at the foot of the sidebar, with **Open Rules…** in **Settings → Routing**, from a connection in **Connections**, or from the menu bar. The list on the left is checked from the top, and the first rule that matches decides where the traffic goes:
 
-1. **Before your rules:** Local network (this Mac, the LAN and names such as `printer.local` always go direct), **Block QUIC** (a switch), and Apps using the proxy port (set in Settings → Proxy).
+1. **Before your rules:** Local network (this Mac, the LAN and names such as `printer.local` always go direct), **Block QUIC** (a switch), and Apps using the proxy port (set here or in Settings → Proxy).
 2. **My rules**, in your order. Drag to reorder; each has a switch.
 3. **After your rules:** the routing mode's own rules, then **Everything else** (follow the mode, Proxy, Direct or Block).
 

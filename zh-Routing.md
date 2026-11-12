@@ -27,7 +27,7 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 可以从侧边栏底部的玻璃按钮、**Settings → Routing** 中的 **Open Rules…**、**Connections** 中的连接或菜单栏打开 **Rules**。左侧列表从上往下检查，第一条匹配的规则决定流量去向：
 
-1. **Before your rules：** 本地网络（本机、局域网和 `printer.local` 等名称始终直连）、**Block QUIC**（开关），以及使用代理端口的应用（在 Settings → Proxy 中设置）。
+1. **Before your rules：** 本地网络（本机、局域网和 `printer.local` 等名称始终直连）、**Block QUIC**（开关），以及使用代理端口的应用（可在此处或 Settings → Proxy 中设置）。
 2. **My rules**，按你的顺序。拖动可重新排序；每条都有开关。
 3. **After your rules：** 路由模式自己的规则，然后是 **Everything else**（跟随模式、Proxy、Direct 或 Block）。
 
