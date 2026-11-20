@@ -82,7 +82,7 @@ V2Mac 会在崩溃后（带退避）、睡眠后和网络变化后重启内核�
 Settings → WARP 可注册免费的 Cloudflare WARP 设备（MASQUE）。可输入 WARP+ 许可证密钥，然后：
 
 - **Add WARP to Servers：** 将“Cloudflare WARP”作为独立服务器加入 Custom Configs。
-- **Send traffic out through WARP：** 将 WARP 串接在活动服务器之后，网站看到的是 Cloudflare 地址。路由和规则不变。
+- **Send traffic out through WARP：** 将 WARP 串接在流量出去的每个服务器之后：活动服务器、Via 规则的服务器和完整的 Xray 配置。网站看到的是 Cloudflare 地址。路由和规则不变，切换后立即生效。如果 Cloudflare 未看到流量经由 WARP 到达，连接栏会显示 **流量未通过 WARP 发出**。
 
 已连接时注册会经过代理，因为 WARP API 常被封锁。部分服务器会拒绝 WARP 流量。
 

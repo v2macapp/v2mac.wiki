@@ -82,7 +82,7 @@ All in Settings → Connection, off by default:
 Settings → WARP registers a free Cloudflare WARP device (MASQUE). You can enter a WARP+ license key, then:
 
 - **Add WARP to Servers:** adds "Cloudflare WARP" to Custom Configs as its own server.
-- **Send traffic out through WARP:** chains WARP behind your active server, so sites see a Cloudflare address. Routing and rules are unchanged.
+- **Send traffic out through WARP:** chains WARP behind every server traffic leaves through: the active server, Via rule servers and full Xray configs. Sites see a Cloudflare address. Routing and rules are unchanged, and switching it takes effect at once. If Cloudflare does not see your traffic arrive over WARP, the connection bar says **Traffic is not leaving through WARP**.
 
 Registration goes through your proxy when connected, because the WARP API is often blocked. Some servers refuse WARP traffic.
 
