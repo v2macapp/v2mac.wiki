@@ -28,6 +28,14 @@ The **Proxy** switch (connection bar), **System Proxy** (menu bar panel) or Sett
 
 A dot beside the switch shows what the system uses right now: **green** for V2Mac's port, **red** for something else, **grey** for no proxy.
 
+## Proxy servers
+
+Need several apps, each through a different server? Select one or more servers in the list, right-click and choose **Create Proxy Servers…**. Pick the first port (each server gets the next free one), and whether other devices on your network may connect, with an optional username and password. Each server then gets its own local proxy (SOCKS5 and HTTP on one port), next to your main connection.
+
+- Running proxies show their port as a badge on the server's row, in the toolbar (with their count) and in the menu bar panel. From there you can copy an address or stop a proxy.
+- All traffic through a proxy goes to its server (Global mode). Fragment, DNS and kill switch settings apply to it too.
+- Proxies stop when V2Mac quits; they are not restarted at launch.
+
 ## Kill switch
 
 Settings → Connection → **Kill switch** (off by default). While a connection is wanted, the Mac can reach only your server: everything else is refused, also while the core restarts or if V2Mac crashes. It uses the macOS firewall (pf) in its own anchor and leaves your firewall rules alone.
