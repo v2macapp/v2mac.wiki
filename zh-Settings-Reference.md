@@ -83,6 +83,7 @@
 | Custom DNS：服务器、IPv4/IPv6 | 关；Cloudflare 和 Google DoH |
 | Custom DNS 下：Ignore private-address answers、Always send queries through the server、Direct servers、Fallback servers、Client subnet (ECS)、Hosts | 关；空 |
 | Block STUN (WebRTC) | 关 |
+| Upstream proxy：SOCKS5 或 HTTP、地址、端口、用户名、密码 | 关；SOCKS5、1080 |
 
 TLS fragment 下的 **Find Settings…** 会针对当前服务器测试八种分片设置以及不分片，每种通过测试核心测试两次。它会推荐能通过的最快设置（若不分片几乎一样快则推荐不分片）；**Use These Settings** 会应用该设置。
 

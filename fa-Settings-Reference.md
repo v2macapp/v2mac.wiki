@@ -85,6 +85,7 @@
 | Custom DNS: سرورها، IPv4/IPv6 | خاموش؛ DoH کلادفلر و گوگل |
 | زیر Custom DNS: ‏Ignore private-address answers، ‏Always send queries through the server، ‏Direct servers، ‏Fallback servers، ‏Client subnet (ECS)، ‏Hosts | خاموش؛ خالی |
 | Block STUN (WebRTC) | خاموش |
+| Upstream proxy: ‏SOCKS5 یا HTTP، آدرس، پورت، نام کاربری، رمز | خاموش؛ SOCKS5، ‏1080 |
 
 **Find Settings…** زیر TLS fragment هشت تنظیم فرگمنت، و حالت بدون فرگمنت، را روی سرور فعال امتحان می‌کند، هر کدام دو بار با یک هستهٔ آزمایشی. سریع‌ترینی که رد شد پیشنهاد می‌شود (اگر بدون فرگمنت تقریباً همان‌قدر سریع باشد، همان)؛ **Use These Settings** آن را اعمال می‌کند.
 

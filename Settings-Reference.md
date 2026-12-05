@@ -83,6 +83,7 @@ See [Routing](Routing).
 | Custom DNS: servers, IPv4/IPv6 | Off; Cloudflare and Google DoH |
 | Under custom DNS: Ignore private-address answers, Always send queries through the server, Direct servers, Fallback servers, Client subnet (ECS), Hosts | Off; empty |
 | Block STUN (WebRTC) | Off |
+| Upstream proxy: SOCKS5 or HTTP, address, port, username, password | Off; SOCKS5, 1080 |
 
 **Find Settings…** under TLS fragment tries eight fragment settings, and none, against the active server, each twice through a test core. It offers the fastest that got through (no fragment when that is almost as fast); **Use These Settings** applies it.
 

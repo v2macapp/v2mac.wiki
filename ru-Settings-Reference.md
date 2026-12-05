@@ -83,6 +83,7 @@
 | Custom DNS: серверы, IPv4/IPv6 | Выкл; DoH Cloudflare и Google |
 | В Custom DNS: Ignore private-address answers, Always send queries through the server, Direct servers, Fallback servers, Client subnet (ECS), Hosts | Выкл; пусто |
 | Block STUN (WebRTC) | Выкл |
+| Upstream proxy: SOCKS5 или HTTP, адрес, порт, имя, пароль | Выкл; SOCKS5, 1080 |
 
 **Find Settings…** под TLS fragment проверяет восемь настроек фрагментации, а также без неё, на активном сервере, каждую дважды через тестовое ядро. Предлагается самая быстрая из прошедших (без фрагментации, если она почти так же быстра); **Use These Settings** применяет её.
 
