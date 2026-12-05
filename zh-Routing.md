@@ -86,6 +86,7 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 | `DOMAIN-SUFFIX,example.com,DIRECT` | Clash 规则（以规则的动作为准） |
 | `0.0.0.0 ads.example.com` | hosts 文件行 |
 | `\|\|ads.example.com^` | Adblock 域名行 |
+| `https://example.com/list.txt` | 规则集：网上的列表，可为以上任一格式（Clash、Surge、纯文本、hosts、Adblock）。连接时下载，之后每天更新一次；下载失败时使用上次的副本。 |
 
 无法识别的内容会显示为红色标记并被跳过。不存在的 `geosite:` 列表会导致内核无法启动；日志会给出名称。
 

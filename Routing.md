@@ -86,6 +86,7 @@ Separate entries with new lines, commas, spaces or `;`. Lines starting with `#`,
 | `DOMAIN-SUFFIX,example.com,DIRECT` | Clash rules (the rule's action decides) |
 | `0.0.0.0 ads.example.com` | hosts file lines |
 | `\|\|ads.example.com^` | Adblock domain lines |
+| `https://example.com/list.txt` | A rule set: a list kept on the web in any form above (Clash, Surge, plain, hosts, Adblock). Downloaded when you connect and again once a day; the last copy is used if a download fails. |
 
 Anything not understood shows as a red token and is skipped. A `geosite:` list that does not exist stops the core; the log names it.
 
