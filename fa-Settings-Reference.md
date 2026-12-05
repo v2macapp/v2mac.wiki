@@ -55,6 +55,7 @@
 | مسیر به‌روزرسانی خودکار: Without proxy / Via proxy | Without proxy |
 | بازه وقتی ارائه‌دهنده چیزی نفرستد | ۱۲ ساعت |
 | User-Agent | `v2mac/<version>` |
+| Send device ID (HWID) | خاموش |
 
 ## Latency
 

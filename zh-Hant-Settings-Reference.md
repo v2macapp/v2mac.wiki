@@ -53,6 +53,7 @@
 | 自動更新路線：Without proxy / Via proxy | Without proxy |
 | 服務商未指定時的間隔 | 12 小時 |
 | User-Agent | `v2mac/<version>` |
+| Send device ID (HWID) | 關 |
 
 ## Latency
 

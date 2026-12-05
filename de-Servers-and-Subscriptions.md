@@ -31,6 +31,7 @@ Jedes Abonnement kann einen eigenen Namen, eine Farbe für Symbol, Kennzeichnung
 
 - **Manuell:** Rechtsklick auf ein Abonnement → **Über Proxy aktualisieren** oder **Ohne Proxy aktualisieren** (⌘R / ⌥⌘R). Unter **Alle** aktualisiert die Werkzeugleiste sämtliche Abonnements. Über Proxy benötigt eine laufende Verbindung.
 - **Automatisch:** standardmäßig alle 12 Stunden oder gemäß Anbieterangabe (`profile-update-interval`). Pro Abonnement im Kontextmenü → Automatisch aktualisieren oder für alle unter Einstellungen → Abonnements abschaltbar. Dort wählen Sie auch den Aktualisierungsweg.
+- **Gerätelimits:** Manche Anbieter erlauben nur wenige Geräte pro Abonnement und lehnen Apps ab, die das Gerät nicht angeben. Aktivieren Sie **Geräte-ID senden (HWID)** unter Einstellungen → Abonnements: Updates senden dann eine von V2Mac zufällig erzeugte ID (nicht aus der Hardware), die macOS-Version und das Mac-Modell. Standardmäßig aus. **Neue ID** erzeugt eine frische ID, die der Anbieter als neues Gerät zählt.
 - Ein Update erhält die Identität jedes Servers. Aktiver Server, Auswahl und Favoriten bleiben dadurch erhalten. Vom Anbieter entfernte Server verschwinden, außer dem aktiven Server und Favoriten.
 
 Wenn der Anbieter diese Daten übermittelt, zeigt der Gruppenkopf verbrauchtes und gesamtes Datenvolumen sowie das Ablaufdatum. V2Mac benachrichtigt Sie 3 Tage und 1 Tag vor Ablauf sowie bei 80%, 95% und 100% des Kontingents.

@@ -53,6 +53,7 @@ See [Routing](Routing).
 | Auto-update route: Without proxy / Via proxy | Without proxy |
 | Interval when the provider sends none | 12 h |
 | User-Agent | `v2mac/<version>` |
+| Send device ID (HWID) | Off |
 
 ## Latency
 

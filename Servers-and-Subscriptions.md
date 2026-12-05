@@ -31,6 +31,7 @@ Each subscription can have its own name, colour (tints its icon, tags and dots) 
 
 - **Manually:** right-click a subscription → **Update via Proxy** or **Update without Proxy** (⌘R / ⌥⌘R). In **All**, the toolbar updates every subscription. "Via Proxy" needs a running connection.
 - **Automatically:** every 12 hours by default, or as often as the provider asks (`profile-update-interval`). Turn it off per subscription (context menu → Auto-update) or for all in Settings → Subscriptions, where you also choose the route.
+- **Device limits:** some providers allow only a few devices per subscription and refuse apps that don't identify the device. Turn on **Send device ID (HWID)** in Settings → Subscriptions: updates then send a random ID made by V2Mac (not taken from the hardware), the macOS version and the Mac model. It is off by default. **New ID** makes a fresh one, which the provider counts as a new device.
 - **Disable** (context menu) removes a subscription's servers and moves it to **Disabled** under the subscriptions, keeping only its name and URL. It is not updated, and neither its name nor its servers appear in the server lists or the Secure Sandbox. **Enable** fetches its servers again.
 - An update keeps each server's identity, so your active server, selection and favorites survive. A server the provider removed disappears, except the active one and favorites.
 

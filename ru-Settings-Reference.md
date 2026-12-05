@@ -53,6 +53,7 @@
 | Маршрут автообновления: Without proxy / Via proxy | Without proxy |
 | Интервал, если провайдер не указал | 12 ч |
 | User-Agent | `v2mac/<version>` |
+| Send device ID (HWID) | Выкл |
 
 ## Latency
 

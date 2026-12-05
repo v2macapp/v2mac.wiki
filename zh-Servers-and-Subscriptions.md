@@ -31,6 +31,7 @@
 
 - **手动：** 右键订阅 → **Update via Proxy** 或 **Update without Proxy**（⌘R / ⌥⌘R）。在 **All** 中，工具栏会更新全部订阅。“Via Proxy”需要已连接。
 - **自动：** 默认每 12 小时，或按服务商要求（`profile-update-interval`）。可对单个订阅关闭（右键 → Auto-update），或在 Settings → Subscriptions 中全部关闭，并在那里选择更新路线。
+- **设备数量限制：** 部分服务商每个订阅只允许少数设备，并拒绝不标识设备的应用。在 Settings → Subscriptions 中打开 **Send device ID (HWID)**：更新时会发送由 V2Mac 随机生成的 ID（并非取自硬件）、macOS 版本和 Mac 型号。默认关闭。**New ID** 会生成新的 ID，服务商会将其视为新设备。
 - **Disable**（右键菜单）会删除订阅的服务器，并将其移到订阅下方的 **Disabled**，只保留名称和 URL。它不会更新，名称和服务器也不会出现在服务器列表或 Secure Sandbox 中。**Enable** 会重新获取服务器。
 - 更新会保留每个服务器的身份，因此活动服务器、选择和收藏都不受影响。服务商删除的服务器会消失，活动服务器和收藏除外。
 
