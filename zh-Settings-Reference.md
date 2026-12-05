@@ -54,6 +54,7 @@
 | 服务商未指定时的间隔 | 12 小时 |
 | User-Agent | `v2mac/<version>` |
 | Send device ID (HWID) | 关 |
+| DNS over HTTPS：用于订阅、更新、地区包和规则集的 DoH 服务器，本地网络无法查看或篡改这些查询 | 系统 DNS |
 
 ## Latency
 

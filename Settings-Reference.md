@@ -54,6 +54,7 @@ See [Routing](Routing).
 | Interval when the provider sends none | 12 h |
 | User-Agent | `v2mac/<version>` |
 | Send device ID (HWID) | Off |
+| DNS over HTTPS: a DoH server for subscriptions, updates, region packs and rule sets, so the local network cannot see or change those lookups | System DNS |
 
 ## Latency
 
