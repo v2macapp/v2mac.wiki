@@ -21,6 +21,10 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="路由设置：Bypass Iran" width="560"></p>
 
+### 场景（Scenes）
+
+**Settings → Routing → Scenes** 按 Wi-Fi 网络切换模式：例如在家用 Direct，在咖啡馆 Wi-Fi 上用 Global，另可为其他所有网络指定一个模式（或保持当前模式）。连接时以及 Mac 每次加入其他网络时生效。macOS 只有在获得**定位**权限后才会把 Wi-Fi 名称提供给应用，V2Mac 会在添加第一个网络时请求；不会使用你的位置本身。没有该权限时，场景不会起作用。
+
 ## 规则
 
 ### 规则窗口

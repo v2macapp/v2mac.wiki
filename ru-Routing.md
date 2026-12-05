@@ -21,6 +21,10 @@ Settings → Routing → **Traffic that matches no rule** может перео�
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="Настройки маршрутизации с Bypass Iran" width="560"></p>
 
+### Сцены (Scenes)
+
+**Settings → Routing → Scenes** переключает режим по сети Wi-Fi: например, Direct дома и Global в Wi-Fi кафе, плюс режим для всех остальных сетей (или оставить текущий). Применяется при подключении и каждый раз, когда Mac подключается к другой сети. macOS показывает приложению имя Wi-Fi только с доступом к **геопозиции**, который V2Mac запрашивает при добавлении первой сети; само местоположение не используется. Без него сцены ничего не меняют.
+
 ## Правила
 
 ### Окно «Правила»

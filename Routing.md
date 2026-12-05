@@ -21,6 +21,10 @@ Bypass regions needs at least one region pack. Enable it in Settings → Routing
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="Routing settings with Bypass Iran" width="560"></p>
 
+### Scenes
+
+**Settings → Routing → Scenes** switches the mode by Wi-Fi network: for example Direct at home and Global on a café's Wi-Fi, plus a mode for every other network (or keep the current one). It applies when you connect and whenever the Mac joins another network. macOS only shows an app the Wi-Fi name with **Location** access, which V2Mac asks for when you add the first network; your location itself is not used. Without it, scenes change nothing.
+
 ## Rules
 
 ### The Rules window

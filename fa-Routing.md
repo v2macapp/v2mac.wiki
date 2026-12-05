@@ -23,6 +23,10 @@ Bypass regions دست‌کم یک بستهٔ منطقه‌ای می‌خواهد
 
 <p align="center"><img src="https://raw.githubusercontent.com/v2macapp/v2mac/main/docs/images/screenshots/routing-settings.png" alt="تنظیمات مسیریابی با Bypass Iran" width="560"></p>
 
+### صحنه‌ها (Scenes)
+
+**Settings → Routing → Scenes** حالت را بر اساس شبکهٔ Wi-Fi عوض می‌کند: مثلاً Direct در خانه و Global روی Wi-Fi کافه، به‌علاوهٔ یک حالت برای بقیهٔ شبکه‌ها (یا ماندن روی حالت فعلی). هنگام اتصال و هر بار که Mac به شبکهٔ دیگری وصل شود اعمال می‌شود. macOS نام Wi-Fi را فقط با دسترسی **Location** به برنامه می‌دهد که V2Mac هنگام افزودن اولین شبکه درخواست می‌کند؛ از خود موقعیت مکانی شما استفاده نمی‌شود. بدون آن، صحنه‌ها کاری نمی‌کنند.
+
 ## قوانین
 
 ### پنجرهٔ Rules
