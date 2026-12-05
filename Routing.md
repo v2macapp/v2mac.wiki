@@ -49,6 +49,8 @@ A rule with only "Only when" and no items matches all such traffic: "UDP, BitTor
 
 When none of its servers answers, the rule's traffic **fails** by default, so it never leaves another way. Turn on **If its servers fail, use the current server** to fall back instead. The rule shows how many servers answer, and the menu bar warns when none does.
 
+For a group, **Use** picks how its traffic is spread: **Fastest server** (the default), **A random server** or **Each server in turn**. Servers that stop answering are skipped either way.
+
 ### Where does it go?
 
 Type a site, a link, an address or an app name in the search field. Above the list V2Mac answers where it goes and why, such as "api.github.com → Proxy, by Developer (#8), matched geosite:github", working from your rules as they are now, applied or not.

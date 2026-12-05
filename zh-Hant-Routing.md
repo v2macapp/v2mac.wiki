@@ -49,6 +49,8 @@ Bypass regions 至少需要一個地區包。在 Settings → Routing 中啓用�
 
 當它的伺服器都沒有響應時，規則的流量預設會**失敗**，絕不會走其他路徑。開啓 **If its servers fail, use the current server** 則改用當前伺服器。規則會顯示有多少台伺服器響應，全部無響應時菜單欄會發出警告。
 
+對於群組，**Use** 決定流量如何分配：**Fastest server**（預設）、**A random server** 或 **Each server in turn**。不再回應的伺服器在任何方式下都會被略過。
+
 ### 流量去哪兒？
 
 在搜索框中輸入網站、連結、地址或應用名稱。列表上方會顯示它的去向和原因，例如“api.github.com → Proxy，由 Developer（#8），匹配 geosite:github”，依據的是你當前的規則，無論是否已應用。

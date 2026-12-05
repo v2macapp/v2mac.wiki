@@ -49,6 +49,8 @@ Bypass regions 至少需要一个地区包。在 Settings → Routing 中启用�
 
 当它的服务器都没有响应时，规则的流量默认会**失败**，绝不会走其他路径。开启 **If its servers fail, use the current server** 则改用当前服务器。规则会显示有多少台服务器响应，全部无响应时菜单栏会发出警告。
 
+对于组，**Use** 决定流量如何分配：**Fastest server**（默认）、**A random server** 或 **Each server in turn**。不再响应的服务器在任何方式下都会被跳过。
+
 ### 流量去哪儿？
 
 在搜索框中输入网站、链接、地址或应用名称。列表上方会显示它的去向和原因，例如“api.github.com → Proxy，由 Developer（#8），匹配 geosite:github”，依据的是你当前的规则，无论是否已应用。
