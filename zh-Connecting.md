@@ -84,6 +84,9 @@ V2Mac 会在崩溃后（带退避）、睡眠后和网络变化后重启内核�
 - **TLS fragment：** 将 TLS hello（或前几个包）分片并暂停发送。在某些受限网络有效，在另一些网络会导致握手失败。
 - **Noise packets：** 连接前发送随机 UDP 包。
 - **Custom DNS：** 自定义 DNS 服务器（默认 Cloudflare 和 Google DoH）以及内核的 IPv4/IPv6 偏好。
+- **DNS 选项**（在 Custom DNS 下）：**Ignore private-address answers** 丢弃被污染的解析器为被封锁网站返回的伪造私有地址（`.local`、`.lan` 名称保留其应答）。**Direct servers** 解析规则和地区直连的域名；**Fallback servers** 仅在主服务器失败时使用。**Always send queries through the server** 让内核的查询始终走隧道，即使规则会让它们直连。**Client subnet (ECS)** 告诉 DNS 服务器按哪个地区应答。**Hosts**：每行一条，`name = 1.2.3.4` 自行指定解析结果，`name = server:1.1.1.1` 让该服务器解析此名称，`*.name` 包含子域名。
+- **Block STUN (WebRTC)**（Privacy）：阻止网站通过 WebRTC 获取你的真实地址。作用于 TUN 模式下的所有流量，以及使用代理端口的应用的 UDP 流量。开启时，使用 STUN 的视频通话可能失败。
+- **Log DNS queries**（Settings → General → Diagnostics）：在 Logs 窗口中显示内核的每次查询。
 - **Allow insecure servers：** 用于链接中带 `allowInsecure` 的服务器。V2Mac 会在连接时固定服务器出示的证书，因为 Xray 已不再支持跳过校验。
 
 ## Cloudflare WARP

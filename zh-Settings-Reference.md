@@ -81,6 +81,8 @@
 | TLS fragment：分片方式、片大小、间隔 | 关；100-200 字节，10-20 ms |
 | Noise packets：大小、间隔 | 关；10-20 字节，10-16 ms |
 | Custom DNS：服务器、IPv4/IPv6 | 关；Cloudflare 和 Google DoH |
+| Custom DNS 下：Ignore private-address answers、Always send queries through the server、Direct servers、Fallback servers、Client subnet (ECS)、Hosts | 关；空 |
+| Block STUN (WebRTC) | 关 |
 
 TLS fragment 下的 **Find Settings…** 会针对当前服务器测试八种分片设置以及不分片，每种通过测试核心测试两次。它会推荐能通过的最快设置（若不分片几乎一样快则推荐不分片）；**Use These Settings** 会应用该设置。
 
@@ -106,6 +108,7 @@ V2Mac 自带的内核，以及某个版本需要其他内核时下载的内核�
 |---|---|
 | 日志级别：error、warning、info、debug | warning |
 | Log connections | 关 |
+| Log DNS queries | 关 |
 
 ## About
 

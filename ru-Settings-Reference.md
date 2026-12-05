@@ -81,6 +81,8 @@
 | TLS fragment: что делить, размер части, пауза | Выкл; 100-200 байт, 10-20 мс |
 | Noise packets: размер, пауза | Выкл; 10-20 байт, 10-16 мс |
 | Custom DNS: серверы, IPv4/IPv6 | Выкл; DoH Cloudflare и Google |
+| В Custom DNS: Ignore private-address answers, Always send queries through the server, Direct servers, Fallback servers, Client subnet (ECS), Hosts | Выкл; пусто |
+| Block STUN (WebRTC) | Выкл |
 
 **Find Settings…** под TLS fragment проверяет восемь настроек фрагментации, а также без неё, на активном сервере, каждую дважды через тестовое ядро. Предлагается самая быстрая из прошедших (без фрагментации, если она почти так же быстра); **Use These Settings** применяет её.
 
@@ -106,6 +108,7 @@
 |---|---|
 | Уровень журнала: error, warning, info, debug | warning |
 | Log connections | Выкл |
+| Log DNS queries | Выкл |
 
 ## About
 

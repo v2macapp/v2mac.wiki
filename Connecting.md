@@ -84,6 +84,9 @@ All in Settings → Connection, off by default:
 - **TLS fragment:** splits the TLS hello (or the first packets) into pieces with pauses. Helps on some filtered networks, breaks handshakes on others.
 - **Noise packets:** sends random UDP packets before the connection.
 - **Custom DNS:** your own DNS servers (default Cloudflare and Google DoH) and IPv4/IPv6 preference for the core.
+- **DNS options** (under Custom DNS): **Ignore private-address answers** drops the fake private addresses a poisoned resolver gives for blocked sites (`.local` and `.lan` names keep theirs). **Direct servers** answer the domains your rules and regions send direct; **Fallback servers** are asked only when the main ones fail. **Always send queries through the server** keeps the core's lookups in the tunnel even when a rule would send them direct. **Client subnet (ECS)** tells DNS servers which region to answer for. **Hosts**: one per line, `name = 1.2.3.4` answers a name yourself, `name = server:1.1.1.1` asks that server for it, `*.name` covers subdomains.
+- **Block STUN (WebRTC)** (Privacy): stops websites from learning your real address through WebRTC. It covers everything in TUN mode and UDP from apps using the proxy port. Video calls that use STUN may fail while it is on.
+- **Log DNS queries** (Settings → General → Diagnostics): shows each lookup the core makes in the Logs window.
 - **Allow insecure servers:** for servers whose link says `allowInsecure`. V2Mac pins whatever certificate the server shows at connect time, because Xray no longer skips the check.
 
 ## Cloudflare WARP

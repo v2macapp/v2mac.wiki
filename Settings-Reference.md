@@ -81,6 +81,8 @@ See [Routing](Routing).
 | TLS fragment: split, piece size, pause | Off; 100-200 bytes, 10-20 ms |
 | Noise packets: size, pause | Off; 10-20 bytes, 10-16 ms |
 | Custom DNS: servers, IPv4/IPv6 | Off; Cloudflare and Google DoH |
+| Under custom DNS: Ignore private-address answers, Always send queries through the server, Direct servers, Fallback servers, Client subnet (ECS), Hosts | Off; empty |
+| Block STUN (WebRTC) | Off |
 
 **Find Settings…** under TLS fragment tries eight fragment settings, and none, against the active server, each twice through a test core. It offers the fastest that got through (no fragment when that is almost as fast); **Use These Settings** applies it.
 
@@ -106,6 +108,7 @@ The core that comes with V2Mac, and the one it downloads when a build needs anot
 |---|---|
 | Log level: error, warning, info, debug | warning |
 | Log connections | Off |
+| Log DNS queries | Off |
 
 ## About
 

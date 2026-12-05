@@ -83,6 +83,8 @@
 | TLS fragment: نوع تقسیم، اندازهٔ تکه، مکث | خاموش؛ 100-200 بایت، 10-20 میلی‌ثانیه |
 | Noise packets: اندازه، مکث | خاموش؛ 10-20 بایت، 10-16 میلی‌ثانیه |
 | Custom DNS: سرورها، IPv4/IPv6 | خاموش؛ DoH کلادفلر و گوگل |
+| زیر Custom DNS: ‏Ignore private-address answers، ‏Always send queries through the server، ‏Direct servers، ‏Fallback servers، ‏Client subnet (ECS)، ‏Hosts | خاموش؛ خالی |
+| Block STUN (WebRTC) | خاموش |
 
 **Find Settings…** زیر TLS fragment هشت تنظیم فرگمنت، و حالت بدون فرگمنت، را روی سرور فعال امتحان می‌کند، هر کدام دو بار با یک هستهٔ آزمایشی. سریع‌ترینی که رد شد پیشنهاد می‌شود (اگر بدون فرگمنت تقریباً همان‌قدر سریع باشد، همان)؛ **Use These Settings** آن را اعمال می‌کند.
 
@@ -108,6 +110,7 @@
 |---|---|
 | سطح لاگ: error، warning، info، debug | warning |
 | Log connections | خاموش |
+| Log DNS queries | خاموش |
 
 ## About
 
