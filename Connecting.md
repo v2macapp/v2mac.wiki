@@ -30,14 +30,14 @@ A dot beside the switch shows what the system uses right now: **green** for V2Ma
 
 ## Proxy Manager
 
-Want a browser extension, Telegram or a second browser to follow different rules from the rest of your Mac? Give it a proxy of its own. Open the **Proxy Manager** with the **Proxies** button next to Connections (at the bottom of the sidebar, or in the menu bar panel), click **+** and choose:
+Want a browser extension, Telegram or a second browser to follow different rules from the rest of your Mac? Give it a proxy of its own. Open the **Proxy Manager** with the **Proxies** button under Settings (at the bottom of the sidebar, or in the menu bar panel), click **+** and choose:
 
 - **Port:** where the app connects (SOCKS5 and HTTP on one port). A port that is in use is refused, with a free one offered.
 - **Server:** **Active server** follows your main connection and runs only while it is on. A specific server, or **the fastest in a group**, runs on its own, also while the main connection is off.
 - **Rules:** a rule profile or **Same as main**, a routing mode (for example Bypass Regions) and what happens to **Everything else**. **Edit Rules…** opens the Rules window.
 - **Allow other devices on the network:** lets other devices on your network connect, with an optional username and password.
 
-Point the app at `127.0.0.1:<port>`, and its traffic follows that proxy's rules instead of the main ones. Proxies are kept and come back on when V2Mac starts. Each row shows its state and traffic; the **Connections** window shows which proxy a connection came through.
+Point the app at `127.0.0.1:<port>`, and its traffic follows that proxy's rules instead of the main ones. Proxies are kept and come back on when V2Mac starts. The **Default proxy** (your main connection's port) is always first: its switch connects and disconnects, and its info button opens Settings → Proxy to change its port. Each row shows its state and traffic; the **Connections** window shows which proxy a connection came through.
 
 - The toolbar has **Start All** and **Stop All**; the info button or a double-click opens a proxy's settings.
 - Saving a change to an **Active server** proxy restarts the main connection once, which drops its open connections.
