@@ -39,6 +39,7 @@ Want a browser extension, Telegram or a second browser to follow different rules
 
 Point the app at `127.0.0.1:<port>`, and its traffic follows that proxy's rules instead of the main ones. Proxies are kept and come back on when V2Mac starts. Each row shows its state and traffic; the **Connections** window shows which proxy a connection came through.
 
+- The toolbar has **Start All** and **Stop All**; the info button or a double-click opens a proxy's settings.
 - Saving a change to an **Active server** proxy restarts the main connection once, which drops its open connections.
 - Select servers in the list, right-click and choose **Create Proxy Servers…** (⇧⌘P) to make one proxy per server in one go. A server with a proxy shows its port as a badge.
 - The **Servers** menu has a **Proxies** submenu: copy an address, stop one, or stop all.
