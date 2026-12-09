@@ -12,6 +12,7 @@
 
 - **Group by**（在筛选菜单中，路由筛选下方）：不分组、By Host 或 By Application。相关域名和同一厂商的应用合并为一行；分组显示数量和总流量。
 - **筛选：** All / Open，以及 All / Proxy / Direct / Block / Via；搜索应用和目标。
+- **代理：** Proxy 列显示连接来自主连接还是某个[代理管理器](zh-Connecting#代理管理器)代理，并可通过菜单按代理筛选。
 - **颜色：** 橙色 **App's proxy setting** 表示应用自行设置使用 V2Mac 端口；紫色 **Config fallback** 表示由导入配置自身规则路由的流量。
 - 底部的**事件日志**：每个连接的打开和关闭。
 - **右键**连接：打开应用，或在访达中显示它（命令行工具则显示其确切文件）；在浏览器中打开网站（仅 Web 端口）；将该应用或主机添加到规则（**Add App to Rule**、**Add Host to Rule**）；**Show Rule** 在规则窗口中打开其背后的规则。

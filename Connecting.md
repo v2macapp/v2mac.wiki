@@ -28,14 +28,22 @@ The **Proxy** switch (connection bar), **System Proxy** (menu bar panel) or Sett
 
 A dot beside the switch shows what the system uses right now: **green** for V2Mac's port, **red** for something else, **grey** for no proxy.
 
-## Proxy servers
+## Proxy Manager
 
-Need several apps, each through a different server? Select one or more servers in the list, right-click and choose **Create Proxy Servers…**. Pick the first port (each server gets the next free one), and whether other devices on your network may connect, with an optional username and password. Each server then gets its own local proxy (SOCKS5 and HTTP on one port), next to your main connection.
+Want a browser extension, Telegram or a second browser to follow different rules from the rest of your Mac? Give it a proxy of its own. Open the **Proxy Manager** with the **Proxies** button next to Connections (at the bottom of the sidebar, or in the menu bar panel), click **+** and choose:
 
-- The **Servers** menu in the menu bar always has **Create Proxy Servers…** (⇧⌘P, for the selected servers) and a **Proxy Servers** list of running ones.
-- Running proxies show their port as a badge on the server's row, in the toolbar (with their count) and in the menu bar panel. From there you can copy an address or stop a proxy.
-- All traffic through a proxy goes to its server (Global mode). Fragment, DNS and kill switch settings apply to it too.
-- Proxies stop when V2Mac quits; they are not restarted at launch.
+- **Port:** where the app connects (SOCKS5 and HTTP on one port). A port that is in use is refused, with a free one offered.
+- **Server:** **Active server** follows your main connection and runs only while it is on. A specific server, or **the fastest in a group**, runs on its own, also while the main connection is off.
+- **Rules:** a rule profile or **Same as main**, a routing mode (for example Bypass Regions) and what happens to **Everything else**. **Edit Rules…** opens the Rules window.
+- **Allow other devices on the network:** lets other devices on your network connect, with an optional username and password.
+
+Point the app at `127.0.0.1:<port>`, and its traffic follows that proxy's rules instead of the main ones. Proxies are kept and come back on when V2Mac starts. Each row shows its state and traffic; the **Connections** window shows which proxy a connection came through.
+
+- Saving a change to an **Active server** proxy restarts the main connection once, which drops its open connections.
+- Select servers in the list, right-click and choose **Create Proxy Servers…** (⇧⌘P) to make one proxy per server in one go. A server with a proxy shows its port as a badge.
+- The **Servers** menu has a **Proxies** submenu: copy an address, stop one, or stop all.
+- Fragment, DNS and kill switch settings apply to every proxy. Block QUIC, Block STUN and local network traffic going direct do too.
+- Shortcuts can turn a proxy on or off (**Turn Proxy On or Off**), and so can the command line: `v2mac proxy list`, `v2mac proxy start <name>`.
 
 ## Kill switch
 

@@ -43,7 +43,7 @@
 V2Mac این کارها را به برنامهٔ Shortcuts، Spotlight و Siri اضافه می‌کند:
 
 - Connect · Disconnect · Turn Connection On or Off
-- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
+- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch · Turn Proxy On or Off
 - Get Connection Status (یک خط متن برمی‌گرداند)
 - Connect to Server · Connect to Fastest Server · Test Server Delay (سرورهایی را که پاسخ دادند، از سریع‌ترین، برمی‌گرداند) · Update Subscriptions · Get Exit IP Address
 

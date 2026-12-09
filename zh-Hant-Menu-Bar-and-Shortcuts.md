@@ -41,7 +41,7 @@
 V2Mac 為快捷指令、Spotlight 和 Siri 提供以下操作：
 
 - Connect · Disconnect · Turn Connection On or Off
-- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
+- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch · Turn Proxy On or Off
 - Get Connection Status（返回一行文字）
 - Connect to Server · Connect to Fastest Server · Test Server Delay（按從快到慢返回有響應的伺服器）· Update Subscriptions · Get Exit IP Address
 

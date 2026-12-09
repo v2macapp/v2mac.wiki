@@ -41,7 +41,7 @@ If the kill switch is blocking traffic while nothing is connected, a card says s
 V2Mac adds these actions to the Shortcuts app, Spotlight and Siri:
 
 - Connect · Disconnect · Turn Connection On or Off
-- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
+- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch · Turn Proxy On or Off
 - Get Connection Status (returns a line of text)
 - Connect to Server · Connect to Fastest Server · Test Server Delay (returns the servers that answered, fastest first) · Update Subscriptions · Get Exit IP Address
 

@@ -41,7 +41,7 @@
 V2Mac добавляет в приложение «Команды», Spotlight и Siri действия:
 
 - Connect · Disconnect · Turn Connection On or Off
-- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch
+- Set TUN Mode · Set Routing Mode · Set System Proxy · Set Kill Switch · Turn Proxy On or Off
 - Get Connection Status (возвращает строку текста)
 - Connect to Server · Connect to Fastest Server · Test Server Delay (возвращает ответившие серверы, начиная с самого быстрого) · Update Subscriptions · Get Exit IP Address
 
