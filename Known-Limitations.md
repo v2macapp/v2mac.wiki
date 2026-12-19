@@ -22,6 +22,7 @@ What each mode protects, and what it does not. If V2Mac does worse than this pag
 - DNS (port 53) only to the network's own DNS servers, or 1.1.1.1 and 8.8.8.8 when it has none. macOS's own lookups go out through one system process, so while the tunnel is down, lookups by other apps can still reach those servers. This has not been measured yet.
 - DHCP, and IPv6 only for finding the router and neighbours on the local link.
 - The local network (printers, NAS, AirPlay), unless **Block local network too** is on.
+- While V2Mac checks for a Wi-Fi sign-in page or its window is open: the network's DNS servers and the addresses the check and that page use. Any app can reach those addresses during that time. Turn off **Open Wi-Fi sign-in pages** to never allow this.
 
 Connections that were open before the block are closed when it starts. Settings shows **On** only after V2Mac has read pf back and found the rules in force.
 

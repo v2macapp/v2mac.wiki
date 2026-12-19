@@ -75,6 +75,7 @@ See [Routing](Routing).
 | Outgoing network: Automatic or a network | Automatic |
 | Kill switch | Off |
 | Block local network too | Off |
+| Open Wi-Fi sign-in pages | On |
 | Allow insecure servers | Off |
 | Show where traffic comes out | On |
 | Country badge on the menu bar icon | On |

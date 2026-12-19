@@ -75,6 +75,7 @@
 | Outgoing network: Automatic или сеть | Automatic |
 | Kill switch | Выкл |
 | Block local network too | Выкл |
+| Open Wi-Fi sign-in pages | Вкл |
 | Allow insecure servers | Выкл |
 | Show where traffic comes out | Вкл |
 | Country badge on the menu bar icon | Вкл |

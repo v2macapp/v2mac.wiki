@@ -57,6 +57,12 @@ Settings → Connection → **Kill switch**（默认关闭）。在需要连接�
 - 只有防火墙报告规则已就位时才显示“开启”。若有程序关闭 pf 或更改规则，设置会显示原因，V2Mac 会把规则放回去。
 - 若 V2Mac 意外退出，阻断会保留。下次启动会显示“Kill switch is blocking all traffic”和 **Allow Traffic**。重启 Mac 也会清除。
 
+## Wi-Fi 登录页面
+
+酒店、机场和火车上的网络常常要求先在它们自己的页面上登录，而 VPN 通常会挡住这个页面。在需要连接时，V2Mac 会发现这样的网络并显示“此网络需要登录”。点击 **登录…**，页面会在一个小窗口中打开。只有这个窗口绕过连接；TUN、系统代理和断网保护都保持开启。联网后窗口自动关闭，V2Mac 重新连接。
+
+为了发现这类网络，当网络变化或流量不通时，V2Mac 会直接（不经过服务器）访问 Apple 的一个页面；如果结果不对，再访问 Google 的一个页面。可在 Settings → Connection → **Open Wi-Fi sign-in pages** 中关闭。
+
 ## 出口检测与国家徽标
 
 每次连接和切换服务器后，V2Mac 会**通过服务器**询问公共 IP 服务（ipwho.is、ipinfo.io 或 Cloudflare）流量从哪里出去。然后你会看到：

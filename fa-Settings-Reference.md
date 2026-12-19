@@ -77,6 +77,7 @@
 | Outgoing network: Automatic یا یک شبکه | Automatic |
 | Kill switch | خاموش |
 | Block local network too | خاموش |
+| Open Wi-Fi sign-in pages | روشن |
 | Allow insecure servers | خاموش |
 | Show where traffic comes out | روشن |
 | Country badge on the menu bar icon | روشن |

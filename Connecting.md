@@ -57,6 +57,12 @@ Settings → Connection → **Kill switch** (off by default). While a connection
 - "On" is shown only when the firewall reports the rules in place. If something turns pf off or changes the rules, Settings shows the reason and V2Mac puts the rules back.
 - If V2Mac stopped unexpectedly, the block stays up. The next launch shows "Kill switch is blocking all traffic" with **Allow Traffic**. A reboot also clears it.
 
+## Wi-Fi sign-in pages
+
+Hotels, airports and trains often want you to sign in on their own page first, which a VPN normally hides. V2Mac notices such a network while a connection is wanted and shows "This network needs you to sign in". Click **Sign In…** to open the page in a small window. Only that window goes around the connection; TUN, the system proxy and the kill switch stay on. Once you are online it closes and V2Mac reconnects.
+
+To notice them, V2Mac asks a page of Apple's, and one of Google's if that answer looks wrong, directly and not through the server. It does so when the network changes or nothing passes. Turn it off in Settings → Connection → **Open Wi-Fi sign-in pages**.
+
 ## Exit check and country badge
 
 After every connect and server switch, V2Mac asks a public IP service (ipwho.is, ipinfo.io or Cloudflare) **through the server** where your traffic comes out. You then see:

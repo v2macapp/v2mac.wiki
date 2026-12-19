@@ -75,6 +75,7 @@
 | Outgoing network：Automatic 或某個網路 | Automatic |
 | Kill switch | 關 |
 | Block local network too | 關 |
+| Open Wi-Fi sign-in pages | 開 |
 | Allow insecure servers | 關 |
 | Show where traffic comes out | 開 |
 | Country badge on the menu bar icon | 開 |
