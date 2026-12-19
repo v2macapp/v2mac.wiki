@@ -13,10 +13,11 @@ Click the icon. From top to bottom:
 3. **Subscription:** days left, used / total traffic, Support and Account links (when the provider sends them).
 4. **Recent:** the last three other servers you connected to.
 5. **The active group:** the active server and the fastest tested servers. **Test** re-tests the group.
-6. **Routing mode**, **TUN** and **System Proxy** switches.
-7. Local address with a copy button.
-8. **Update available**, when there is one.
-9. Open V2Mac · Connections · Settings… · Quit.
+6. **Ping:** pick a well-known server (Cloudflare 1.1.1.1, Google 8.8.8.8, Level3 4.2.2.4 and others) to ping it 30 times, once a second, with a live graph, the average and the losses. It measures your own internet line, not the V2Mac server, also in TUN mode. The kill switch blocks it.
+7. **Routing mode**, **TUN** and **System Proxy** switches.
+8. Local address with a copy button.
+9. **Update available**, when there is one.
+10. Open V2Mac · Connections · Settings… · Quit.
 
 If the kill switch is blocking traffic while nothing is connected, a card says so with **Allow Traffic**.
 

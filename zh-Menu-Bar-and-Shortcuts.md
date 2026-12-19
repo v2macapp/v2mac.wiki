@@ -13,10 +13,11 @@
 3. **订阅：** 剩余天数、已用 / 总流量、Support 和 Account 链接（如服务商提供）。
 4. **Recent：** 最近连接过的另外三个服务器。
 5. **当前分组：** 活动服务器和测试最快的服务器。**Test** 重新测试分组。
-6. **路由模式**、**TUN** 和 **System Proxy** 开关。
-7. 本地地址及复制按钮。
-8. **Update available**（如有）。
-9. Open V2Mac · Connections · Settings… · Quit。
+6. **Ping：** 选择一个知名服务器（Cloudflare 1.1.1.1、Google 8.8.8.8、Level3 4.2.2.4 等），每秒 Ping 一次，共 30 次，并显示实时图表、平均值和丢包数。测量的是您自己的网络线路，而不是 V2Mac 服务器，TUN 模式下也一样。Kill Switch 会阻止它。
+7. **路由模式**、**TUN** 和 **System Proxy** 开关。
+8. 本地地址及复制按钮。
+9. **Update available**（如有）。
+10. Open V2Mac · Connections · Settings… · Quit。
 
 若未连接时 Kill Switch 正在阻断流量，会有一张卡片说明并提供 **Allow Traffic**。
 
