@@ -16,7 +16,7 @@
 | Restart core after sleep or network change | 開 |
 | Count traffic usage | 開 |
 | Check for app updates | 開 |
-| Privileged helper：狀態、Enable Helper…、Open Login Items、Remove Helper | 未註冊 |
+| Privileged helper：狀態、Enable Helper…、Update Helper…、Remove Helper | 未啓用 |
 | Store secrets in Apple Keychain | 關（本地加密檔案） |
 | Ask for Touch ID before sharing servers | 關 |
 | Backup：Export Backup…、Restore Backup… | — |

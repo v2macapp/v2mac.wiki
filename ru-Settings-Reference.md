@@ -16,7 +16,7 @@
 | Restart core after sleep or network change | Вкл |
 | Count traffic usage | Вкл |
 | Check for app updates | Вкл |
-| Privileged helper: статус, Enable Helper…, Open Login Items, Remove Helper | Не зарегистрирован |
+| Privileged helper: статус, Enable Helper…, Update Helper…, Remove Helper | Не включён |
 | Store secrets in Apple Keychain | Выкл (зашифрованный локальный файл) |
 | Ask for Touch ID before sharing servers | Выкл |
 | Backup: Export Backup…, Restore Backup… | — |

@@ -7,8 +7,8 @@ There are three ways to send traffic through it:
 | Way | What goes through | Needs |
 |---|---|---|
 | **Manual proxy** | Only apps you point at `127.0.0.1:10808` | Nothing |
-| **System Proxy** | Apps that follow the macOS proxy settings (browsers, most apps) | Helper approval |
-| **TUN** | Every app and every DNS lookup | Helper approval |
+| **System Proxy** | Apps that follow the macOS proxy settings (browsers, most apps) | Usually nothing (see below) |
+| **TUN** | Every app and every DNS lookup | Your password once |
 
 The connection bar's address menu copies `127.0.0.1:10808`, `socks5://…`, `http://…` and `export` lines for a terminal.
 
@@ -17,14 +17,14 @@ The connection bar's address menu copies `127.0.0.1:10808`, `socks5://…`, `htt
 Turn on **TUN** in the connection bar or the menu bar panel. A virtual network interface then carries all traffic of the Mac, including apps without proxy settings and DNS. The choice is remembered; changing it while connected restarts the connection.
 
 - Your servers' configs never run as root. A small, fixed root process (the *forwarder*) passes the tunnel's traffic to the normal core, which runs as you.
-- **Apple-signed builds** use a privileged helper: V2Mac explains it first, then you approve it once in **System Settings → General → Login Items & Extensions**.
-- **Ad-hoc builds** (the DMG and Homebrew) ask for your administrator password once per app session in a macOS dialog. V2Mac never sees or stores the password. If you close the dialog, the TUN switch turns into **Give Access**: click it to be asked again.
+- **The first time**, macOS asks for your administrator password to install a small helper. After that TUN and the kill switch start without a password, also after a restart of the Mac. V2Mac never sees or stores the password. If you close the dialog, the TUN switch turns into **Give Access**: click it to be asked again.
+- You are asked again only when an update changes the helper, or after you remove it in Settings → General → Privileged helper. Builds without an Apple certificate (ones you build yourself) ask each time V2Mac opens.
 - App rules work in TUN mode too, for every app, including command-line tools, Docker and Apple background services. See [Routing](Routing).
 - **If TUN fails** (Settings → Connection): keep the local proxy running (default), or stop the connection.
 
 ## System proxy
 
-The **Proxy** switch (connection bar), **System Proxy** (menu bar panel) or Settings → Proxy points the web, secure web and SOCKS proxies of every network service (Wi-Fi, Ethernet, …) at V2Mac. Local addresses and `*.local` are bypassed. Disconnecting or quitting turns them off again.
+The **Proxy** switch (connection bar), **System Proxy** (menu bar panel) or Settings → Proxy points the web, secure web and SOCKS proxies of every network service (Wi-Fi, Ethernet, …) at V2Mac. Local addresses and `*.local` are bypassed. Disconnecting or quitting turns them off again. The switch is remembered. macOS asks for a password only on a standard account, or when your Mac requires one for system-wide settings; the switch then offers **Give Access**.
 
 A dot beside the switch shows what the system uses right now: **green** for V2Mac's port, **red** for something else, **grey** for no proxy.
 

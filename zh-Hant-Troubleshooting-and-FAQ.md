@@ -32,7 +32,7 @@ Kill Switch 會一直阻斷，直到 V2Mac 解除。打開 V2Mac 點擊 **Allow 
 其他應用修改了系統代理設定。將 **System Proxy** 關閉再打開。
 
 **TUN 每次都要密碼**
-ad-hoc 版本（DMG、Homebrew）每次應用會話詢問一次。Apple 簽名版本使用只需批准一次的助手。
+V2Mac 只在安裝助手時詢問一次。如果仍然每次都問，請檢查 V2Mac 在 **系統設定 → 通用 → 登錄項與擴展** 中是否被允許，並查看 Settings → General → Privileged helper。沒有 Apple 證書的版本始終每次詢問。
 
 **訂閱更新失敗**
 嘗試另一條路線（連線時用 **Update via Proxy**）。Clash YAML 和 sing-box 訂閱可以使用；如果提示沒有伺服器，說明其中的伺服器類型 V2Mac 無法使用（TUIC、WireGuard）。

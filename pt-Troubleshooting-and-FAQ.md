@@ -30,7 +30,7 @@ O bloqueio de emergência mantém o bloqueio até o V2Mac o levantar. Abra o V2M
 Outra aplicação alterou as definições do proxy do sistema. Desative e volte a ativar **Proxy do sistema**.
 
 **O TUN pede a palavra-passe sempre**
-As compilações ad hoc (DMG, Homebrew) pedem uma vez por sessão da aplicação. As compilações assinadas pela Apple usam um auxiliar que autoriza uma vez.
+O V2Mac pede uma vez, para instalar o seu auxiliar. Se continuar a pedir sempre que abre, verifique se o V2Mac está permitido em **Definições do Sistema → Geral → Itens de início e extensões** e consulte Settings → General → Privileged helper. As versões sem certificado da Apple pedem sempre.
 
 **Falha na atualização da subscrição**
 Experimente a outra rota (**Atualizar via proxy** quando ligado). São suportadas subscrições Clash YAML e sing-box; se não aparecerem servidores, os respetivos tipos não são utilizáveis pelo V2Mac (TUIC, WireGuard).

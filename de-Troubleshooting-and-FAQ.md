@@ -30,7 +30,7 @@ Der Kill Switch blockiert weiter, bis V2Mac ihn aufhebt. Öffnen Sie V2Mac und k
 Eine andere App hat die System-Proxy-Einstellungen verändert. Schalten Sie **System-Proxy** aus und wieder ein.
 
 **TUN fragt jedes Mal nach meinem Passwort**
-Ad-hoc-Builds (DMG, Homebrew) fragen einmal pro App-Sitzung. Von Apple signierte Builds verwenden einen einmalig erlaubten Hilfsdienst.
+V2Mac fragt einmal, um seinen Hilfsdienst zu installieren. Fragt es weiterhin bei jedem Öffnen, prüfen Sie, ob V2Mac unter **Systemeinstellungen → Allgemein → Anmeldeobjekte & Erweiterungen** erlaubt ist, und sehen Sie unter Settings → General → Privileged helper nach. Builds ohne Apple-Zertifikat fragen jedes Mal.
 
 **Abonnementupdate fehlgeschlagen**
 Versuchen Sie den anderen Weg, etwa **Über Proxy aktualisieren** bei bestehender Verbindung. Clash-YAML- und sing-box-Abonnements funktionieren. Werden keine Server gemeldet, verwenden sie einen von V2Mac nicht nutzbaren Typ (TUIC, WireGuard).

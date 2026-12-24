@@ -16,7 +16,7 @@ Each tab ends with **Reset to Defaults…**, and General also has **Reset All Se
 | Restart core after sleep or network change | On |
 | Count traffic usage | On |
 | Check for app updates | On |
-| Privileged helper: status, Enable Helper…, Open Login Items, Remove Helper | Not registered |
+| Privileged helper: status, Enable Helper…, Update Helper…, Remove Helper | Not enabled |
 | Store secrets in Apple Keychain | Off (encrypted local file) |
 | Ask for Touch ID before sharing servers | Off |
 | Backup: Export Backup…, Restore Backup… | — |

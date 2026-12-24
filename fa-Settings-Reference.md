@@ -18,7 +18,7 @@
 | Restart core after sleep or network change | روشن |
 | Count traffic usage | روشن |
 | Check for app updates | روشن |
-| Privileged helper: وضعیت، Enable Helper…، Open Login Items، Remove Helper | ثبت‌نشده |
+| Privileged helper: وضعیت، Enable Helper…، Update Helper…، Remove Helper | فعال نشده |
 | Store secrets in Apple Keychain | خاموش (فایل محلی رمزنگاری‌شده) |
 | Ask for Touch ID before sharing servers | خاموش |
 | Backup: Export Backup…، Restore Backup… | — |

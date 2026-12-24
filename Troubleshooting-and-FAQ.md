@@ -32,7 +32,7 @@ The kill switch keeps blocking until V2Mac lifts it. Open V2Mac and click **Allo
 Another app changed the system proxy settings. Turn **System Proxy** off and on again.
 
 **TUN asks for my password every time**
-Ad-hoc builds (DMG, Homebrew) ask once per app session. Apple-signed builds use a helper you approve once.
+V2Mac asks once, to install its helper. If it still asks each time V2Mac opens, check that V2Mac is allowed in **System Settings → General → Login Items & Extensions**, and see Settings → General → Privileged helper. Builds without an Apple certificate always ask each time.
 
 **Subscription update fails**
 Try the other route (**Update via Proxy** while connected). Clash YAML and sing-box subscriptions work; if one reports no servers, its servers are of a kind V2Mac cannot use (TUIC, WireGuard).
