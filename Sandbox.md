@@ -18,7 +18,7 @@ The download goes through V2Mac's connection when you are connected. V2Mac insta
 
 The sidebar lists your mini VMs with their exit status. The toolbar has:
 
-- **Start** / **Stop**: start or stop the sandbox. It also starts by itself when you open a sandbox app, and stops 5 minutes after the last one closes.
+- **Start** / **Stop**: start or stop the sandbox. It also starts by itself when you open a sandbox app, and stops 5 minutes after the last one closes. On an M3 Pro, the sandbox is ready in about 2.4 seconds with one mini VM, and each extra mini VM adds about 0.3 seconds. The very first start takes a few seconds longer.
 - **New Mini VM** (+):
   - **Empty Mini VM**: a new mini VM with no apps.
   - **From a Template**: a mini VM with a ready set of apps from the store.
